@@ -1,0 +1,282 @@
+[
+ {
+  "vp": "1280x720",
+  "href": "#quem-somos",
+  "top": 96,
+  "hdr": 75,
+  "hash": "#quem-somos",
+  "atBottom": false,
+  "hscroll": false,
+  "ok": true
+ },
+ {
+  "vp": "1280x720",
+  "href": "#dados-coletados",
+  "top": 96,
+  "hdr": 75,
+  "hash": "#dados-coletados",
+  "atBottom": false,
+  "hscroll": false,
+  "ok": true
+ },
+ {
+  "vp": "1280x720",
+  "href": "#como-coletamos",
+  "top": 96,
+  "hdr": 75,
+  "hash": "#como-coletamos",
+  "atBottom": false,
+  "hscroll": false,
+  "ok": true
+ },
+ {
+  "vp": "1280x720",
+  "href": "#finalidades-bases-legais",
+  "top": 96,
+  "hdr": 75,
+  "hash": "#finalidades-bases-legais",
+  "atBottom": false,
+  "hscroll": false,
+  "ok": true
+ },
+ {
+  "vp": "1280x720",
+  "href": "#compartilhamento",
+  "top": 96,
+  "hdr": 75,
+  "hash": "#compartilhamento",
+  "atBottom": false,
+  "hscroll": false,
+  "ok": true
+ },
+ {
+  "vp": "1280x720",
+  "href": "#transferencia-internacional",
+  "top": 96,
+  "hdr": 75,
+  "hash": "#transferencia-internacional",
+  "atBottom": false,
+  "hscroll": false,
+  "ok": true
+ },
+ {
+  "vp": "1280x720",
+  "href": "#cookies",
+  "top": 96,
+  "hdr": 75,
+  "hash": "#cookies",
+  "atBottom": false,
+  "hscroll": false,
+  "ok": true
+ },
+ {
+  "vp": "1280x720",
+  "href": "#retencao",
+  "top": 96,
+  "hdr": 75,
+  "hash": "#retencao",
+  "atBottom": false,
+  "hscroll": false,
+  "ok": true
+ },
+ {
+  "vp": "1280x720",
+  "href": "#seguranca",
+  "top": 96,
+  "hdr": 75,
+  "hash": "#seguranca",
+  "atBottom": false,
+  "hscroll": false,
+  "ok": true
+ },
+ {
+  "vp": "1280x720",
+  "href": "#direitos-do-titular",
+  "top": 96,
+  "hdr": 75,
+  "hash": "#direitos-do-titular",
+  "atBottom": false,
+  "hscroll": false,
+  "ok": true
+ },
+ {
+  "vp": "1280x720",
+  "href": "#criancas-adolescentes",
+  "top": 96,
+  "hdr": 75,
+  "hash": "#criancas-adolescentes",
+  "atBottom": false,
+  "hscroll": false,
+  "ok": true
+ },
+ {
+  "vp": "1280x720",
+  "href": "#atualizacoes",
+  "top": 96,
+  "hdr": 75,
+  "hash": "#atualizacoes",
+  "atBottom": false,
+  "hscroll": false,
+  "ok": true
+ },
+ {
+  "vp": "1280x720",
+  "href": "#contato",
+  "top": 96,
+  "hdr": 75,
+  "hash": "#contato",
+  "atBottom": false,
+  "hscroll": false,
+  "ok": true
+ },
+ {
+  "vp": "1280x720",
+  "href": "#politicas-especificas",
+  "top": 96,
+  "hdr": 75,
+  "hash": "#politicas-especificas",
+  "atBottom": false,
+  "hscroll": false,
+  "ok": true
+ },
+ {
+  "vp": "375x667",
+  "href": "#quem-somos",
+  "top": 96,
+  "hdr": 73,
+  "hash": "#quem-somos",
+  "atBottom": false,
+  "hscroll": false,
+  "ok": true
+ },
+ {
+  "vp": "375x667",
+  "href": "#dados-coletados",
+  "top": 96,
+  "hdr": 73,
+  "hash": "#dados-coletados",
+  "atBottom": false,
+  "hscroll": false,
+  "ok": true
+ },
+ {
+  "vp": "375x667",
+  "href": "#como-coletamos",
+  "top": 96,
+  "hdr": 73,
+  "hash": "#como-coletamos",
+  "atBottom": false,
+  "hscroll": false,
+  "ok": true
+ },
+ {
+  "vp": "375x667",
+  "href": "#finalidades-bases-legais",
+  "top": 96,
+  "hdr": 73,
+  "hash": "#finalidades-bases-legais",
+  "atBottom": false,
+  "hscroll": false,
+  "ok": true
+ },
+ {
+  "vp": "375x667",
+  "href": "#compartilhamento",
+  "top": 96,
+  "hdr": 73,
+  "hash": "#compartilhamento",
+  "atBottom": false,
+  "hscroll": false,
+  "ok": true
+ },
+ {
+  "vp": "375x667",
+  "href": "#transferencia-internacional",
+  "top": 96,
+  "hdr": 73,
+  "hash": "#transferencia-internacional",
+  "atBottom": false,
+  "hscroll": false,
+  "ok": true
+ },
+ {
+  "vp": "375x667",
+  "href": "#cookies",
+  "top": 96,
+  "hdr": 73,
+  "hash": "#cookies",
+  "atBottom": false,
+  "hscroll": false,
+  "ok": true
+ },
+ {
+  "vp": "375x667",
+  "href": "#retencao",
+  "top": 96,
+  "hdr": 73,
+  "hash": "#retencao",
+  "atBottom": false,
+  "hscroll": false,
+  "ok": true
+ },
+ {
+  "vp": "375x667",
+  "href": "#seguranca",
+  "top": 96,
+  "hdr": 73,
+  "hash": "#seguranca",
+  "atBottom": false,
+  "hscroll": false,
+  "ok": true
+ },
+ {
+  "vp": "375x667",
+  "href": "#direitos-do-titular",
+  "top": 96,
+  "hdr": 73,
+  "hash": "#direitos-do-titular",
+  "atBottom": false,
+  "hscroll": false,
+  "ok": true
+ },
+ {
+  "vp": "375x667",
+  "href": "#criancas-adolescentes",
+  "top": 96,
+  "hdr": 73,
+  "hash": "#criancas-adolescentes",
+  "atBottom": false,
+  "hscroll": false,
+  "ok": true
+ },
+ {
+  "vp": "375x667",
+  "href": "#atualizacoes",
+  "top": 96,
+  "hdr": 73,
+  "hash": "#atualizacoes",
+  "atBottom": false,
+  "hscroll": false,
+  "ok": true
+ },
+ {
+  "vp": "375x667",
+  "href": "#contato",
+  "top": 96,
+  "hdr": 73,
+  "hash": "#contato",
+  "atBottom": false,
+  "hscroll": false,
+  "ok": true
+ },
+ {
+  "vp": "375x667",
+  "href": "#politicas-especificas",
+  "top": 96,
+  "hdr": 73,
+  "hash": "#politicas-especificas",
+  "atBottom": false,
+  "hscroll": false,
+  "ok": true
+ }
+]

@@ -1,0 +1,534 @@
+[
+ {
+  "page": "about",
+  "vp": "1280x720",
+  "size_base": [
+   1280,
+   7837
+  ],
+  "size_head_fresh": [
+   1280,
+   7837
+  ],
+  "size_atual": [
+   1280,
+   7872
+  ],
+  "above_footer_base_vs_atual": [
+   0,
+   null
+  ],
+  "above_footer_headfresh_vs_atual": [
+   0,
+   null
+  ],
+  "above_footer_base_vs_headfresh": [
+   0,
+   null
+  ],
+  "height_delta": 35
+ },
+ {
+  "page": "about",
+  "vp": "768x1024",
+  "size_base": [
+   768,
+   9901
+  ],
+  "size_head_fresh": [
+   768,
+   9901
+  ],
+  "size_atual": [
+   768,
+   9945
+  ],
+  "above_footer_base_vs_atual": [
+   0,
+   null
+  ],
+  "above_footer_headfresh_vs_atual": [
+   0,
+   null
+  ],
+  "above_footer_base_vs_headfresh": [
+   0,
+   null
+  ],
+  "height_delta": 44
+ },
+ {
+  "page": "about",
+  "vp": "375x667",
+  "size_base": [
+   375,
+   12278
+  ],
+  "size_head_fresh": [
+   375,
+   12278
+  ],
+  "size_atual": [
+   375,
+   12322
+  ],
+  "above_footer_base_vs_atual": [
+   0,
+   null
+  ],
+  "above_footer_headfresh_vs_atual": [
+   0,
+   null
+  ],
+  "above_footer_base_vs_headfresh": [
+   0,
+   null
+  ],
+  "height_delta": 44
+ },
+ {
+  "page": "contact",
+  "vp": "1280x720",
+  "size_base": [
+   1280,
+   1679
+  ],
+  "size_head_fresh": [
+   1280,
+   1679
+  ],
+  "size_atual": [
+   1280,
+   1714
+  ],
+  "above_footer_base_vs_atual": [
+   0,
+   null
+  ],
+  "above_footer_headfresh_vs_atual": [
+   0,
+   null
+  ],
+  "above_footer_base_vs_headfresh": [
+   0,
+   null
+  ],
+  "height_delta": 35
+ },
+ {
+  "page": "contact",
+  "vp": "768x1024",
+  "size_base": [
+   768,
+   2538
+  ],
+  "size_head_fresh": [
+   768,
+   2538
+  ],
+  "size_atual": [
+   768,
+   2582
+  ],
+  "above_footer_base_vs_atual": [
+   0,
+   null
+  ],
+  "above_footer_headfresh_vs_atual": [
+   0,
+   null
+  ],
+  "above_footer_base_vs_headfresh": [
+   0,
+   null
+  ],
+  "height_delta": 44
+ },
+ {
+  "page": "contact",
+  "vp": "375x667",
+  "size_base": [
+   375,
+   2709
+  ],
+  "size_head_fresh": [
+   375,
+   2709
+  ],
+  "size_atual": [
+   375,
+   2753
+  ],
+  "above_footer_base_vs_atual": [
+   0,
+   null
+  ],
+  "above_footer_headfresh_vs_atual": [
+   0,
+   null
+  ],
+  "above_footer_base_vs_headfresh": [
+   0,
+   null
+  ],
+  "height_delta": 44
+ },
+ {
+  "page": "index",
+  "vp": "1280x720",
+  "size_base": [
+   1280,
+   4333
+  ],
+  "size_head_fresh": [
+   1280,
+   4333
+  ],
+  "size_atual": [
+   1280,
+   4368
+  ],
+  "above_footer_base_vs_atual": [
+   0,
+   null
+  ],
+  "above_footer_headfresh_vs_atual": [
+   0,
+   null
+  ],
+  "above_footer_base_vs_headfresh": [
+   0,
+   null
+  ],
+  "height_delta": 35
+ },
+ {
+  "page": "index",
+  "vp": "768x1024",
+  "size_base": [
+   768,
+   5997
+  ],
+  "size_head_fresh": [
+   768,
+   5997
+  ],
+  "size_atual": [
+   768,
+   6041
+  ],
+  "above_footer_base_vs_atual": [
+   0,
+   null
+  ],
+  "above_footer_headfresh_vs_atual": [
+   0,
+   null
+  ],
+  "above_footer_base_vs_headfresh": [
+   0,
+   null
+  ],
+  "height_delta": 44
+ },
+ {
+  "page": "index",
+  "vp": "375x667",
+  "size_base": [
+   375,
+   6979
+  ],
+  "size_head_fresh": [
+   375,
+   6979
+  ],
+  "size_atual": [
+   375,
+   7023
+  ],
+  "above_footer_base_vs_atual": [
+   0,
+   null
+  ],
+  "above_footer_headfresh_vs_atual": [
+   8990,
+   [
+    140,
+    4406,
+    236,
+    4502
+   ]
+  ],
+  "above_footer_base_vs_headfresh": [
+   8990,
+   [
+    140,
+    4406,
+    236,
+    4502
+   ]
+  ],
+  "height_delta": 44
+ },
+ {
+  "page": "portfolio",
+  "vp": "1280x720",
+  "size_base": [
+   1280,
+   2077
+  ],
+  "size_head_fresh": [
+   1280,
+   2077
+  ],
+  "size_atual": [
+   1280,
+   2112
+  ],
+  "above_footer_base_vs_atual": [
+   0,
+   null
+  ],
+  "above_footer_headfresh_vs_atual": [
+   0,
+   null
+  ],
+  "above_footer_base_vs_headfresh": [
+   0,
+   null
+  ],
+  "height_delta": 35
+ },
+ {
+  "page": "portfolio",
+  "vp": "768x1024",
+  "size_base": [
+   768,
+   2888
+  ],
+  "size_head_fresh": [
+   768,
+   2888
+  ],
+  "size_atual": [
+   768,
+   2932
+  ],
+  "above_footer_base_vs_atual": [
+   0,
+   null
+  ],
+  "above_footer_headfresh_vs_atual": [
+   0,
+   null
+  ],
+  "above_footer_base_vs_headfresh": [
+   0,
+   null
+  ],
+  "height_delta": 44
+ },
+ {
+  "page": "portfolio",
+  "vp": "375x667",
+  "size_base": [
+   375,
+   3410
+  ],
+  "size_head_fresh": [
+   375,
+   3410
+  ],
+  "size_atual": [
+   375,
+   3454
+  ],
+  "above_footer_base_vs_atual": [
+   0,
+   null
+  ],
+  "above_footer_headfresh_vs_atual": [
+   0,
+   null
+  ],
+  "above_footer_base_vs_headfresh": [
+   0,
+   null
+  ],
+  "height_delta": 44
+ },
+ {
+  "page": "solutions",
+  "vp": "1280x720",
+  "size_base": [
+   1280,
+   3977
+  ],
+  "size_head_fresh": [
+   1280,
+   3977
+  ],
+  "size_atual": [
+   1280,
+   4012
+  ],
+  "above_footer_base_vs_atual": [
+   0,
+   null
+  ],
+  "above_footer_headfresh_vs_atual": [
+   0,
+   null
+  ],
+  "above_footer_base_vs_headfresh": [
+   0,
+   null
+  ],
+  "height_delta": 35
+ },
+ {
+  "page": "solutions",
+  "vp": "768x1024",
+  "size_base": [
+   768,
+   5861
+  ],
+  "size_head_fresh": [
+   768,
+   5861
+  ],
+  "size_atual": [
+   768,
+   5905
+  ],
+  "above_footer_base_vs_atual": [
+   0,
+   null
+  ],
+  "above_footer_headfresh_vs_atual": [
+   0,
+   null
+  ],
+  "above_footer_base_vs_headfresh": [
+   0,
+   null
+  ],
+  "height_delta": 44
+ },
+ {
+  "page": "solutions",
+  "vp": "375x667",
+  "size_base": [
+   375,
+   6195
+  ],
+  "size_head_fresh": [
+   375,
+   6195
+  ],
+  "size_atual": [
+   375,
+   6239
+  ],
+  "above_footer_base_vs_atual": [
+   0,
+   null
+  ],
+  "above_footer_headfresh_vs_atual": [
+   0,
+   null
+  ],
+  "above_footer_base_vs_headfresh": [
+   0,
+   null
+  ],
+  "height_delta": 44
+ },
+ {
+  "page": "team",
+  "vp": "1280x720",
+  "size_base": [
+   1280,
+   2818
+  ],
+  "size_head_fresh": [
+   1280,
+   2818
+  ],
+  "size_atual": [
+   1280,
+   2853
+  ],
+  "above_footer_base_vs_atual": [
+   0,
+   null
+  ],
+  "above_footer_headfresh_vs_atual": [
+   0,
+   null
+  ],
+  "above_footer_base_vs_headfresh": [
+   0,
+   null
+  ],
+  "height_delta": 35
+ },
+ {
+  "page": "team",
+  "vp": "768x1024",
+  "size_base": [
+   768,
+   3256
+  ],
+  "size_head_fresh": [
+   768,
+   3256
+  ],
+  "size_atual": [
+   768,
+   3300
+  ],
+  "above_footer_base_vs_atual": [
+   0,
+   null
+  ],
+  "above_footer_headfresh_vs_atual": [
+   0,
+   null
+  ],
+  "above_footer_base_vs_headfresh": [
+   0,
+   null
+  ],
+  "height_delta": 44
+ },
+ {
+  "page": "team",
+  "vp": "375x667",
+  "size_base": [
+   375,
+   3780
+  ],
+  "size_head_fresh": [
+   375,
+   3780
+  ],
+  "size_atual": [
+   375,
+   3824
+  ],
+  "above_footer_base_vs_atual": [
+   0,
+   null
+  ],
+  "above_footer_headfresh_vs_atual": [
+   0,
+   null
+  ],
+  "above_footer_base_vs_headfresh": [
+   0,
+   null
+  ],
+  "height_delta": 44
+ }
+]

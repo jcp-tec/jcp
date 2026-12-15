@@ -21,6 +21,9 @@ EXCLUDES=(
   --exclude 'deploy.sh'
   --exclude 'stamp-assets.sh'
   --exclude '/README.md'
+  --exclude '/CLAUDE.md'
+  --exclude '/docs'
+  --exclude '/.claude'
 )
 
 APPLY=0; PRUNE=0

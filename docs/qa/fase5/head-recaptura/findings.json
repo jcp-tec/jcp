@@ -1,0 +1,1221 @@
+{
+  "info": {
+    "browser": "159.0.8154.6",
+    "date": "2026-12-11T18:23:00.195Z",
+    "base": "http://127.0.0.1:8811",
+    "pages": [
+      "about",
+      "contact",
+      "index",
+      "portfolio",
+      "solutions",
+      "team"
+    ],
+    "viewports": [
+      [
+        1280,
+        720
+      ],
+      [
+        768,
+        1024
+      ],
+      [
+        375,
+        667
+      ]
+    ],
+    "langs": [
+      "en",
+      "pt",
+      "de"
+    ]
+  },
+  "console": [],
+  "http": [],
+  "failed": [],
+  "links": [
+    {
+      "page": "about",
+      "href": "index.html",
+      "text": "JCP\n        Just Code PeopleSpecialized "
+    },
+    {
+      "page": "about",
+      "href": "index.html",
+      "text": "Home"
+    },
+    {
+      "page": "about",
+      "href": "solutions.html",
+      "text": "Solutions"
+    },
+    {
+      "page": "about",
+      "href": "team.html",
+      "text": "Team"
+    },
+    {
+      "page": "about",
+      "href": "about.html",
+      "text": "About Us"
+    },
+    {
+      "page": "about",
+      "href": "contact.html",
+      "text": "Contact"
+    },
+    {
+      "page": "about",
+      "href": "contact.html",
+      "text": "Get Started"
+    },
+    {
+      "page": "about",
+      "href": "solutions.html",
+      "text": "Learn more →"
+    },
+    {
+      "page": "about",
+      "href": "solutions.html",
+      "text": "Learn more →"
+    },
+    {
+      "page": "about",
+      "href": "solutions.html",
+      "text": "Learn more →"
+    },
+    {
+      "page": "about",
+      "href": "solutions.html",
+      "text": "Learn more →"
+    },
+    {
+      "page": "about",
+      "href": "solutions.html",
+      "text": "DEV\n          \n            Feature devel"
+    },
+    {
+      "page": "about",
+      "href": "contact.html",
+      "text": "Talk to our team"
+    },
+    {
+      "page": "about",
+      "href": "index.html",
+      "text": "JCP\n          Just Code People"
+    },
+    {
+      "page": "about",
+      "href": "mailto:info@justcodepeople.com",
+      "text": "info@justcodepeople.com"
+    },
+    {
+      "page": "about",
+      "href": "https://wa.me/4915754436602",
+      "text": "+49 157 54436602"
+    },
+    {
+      "page": "about",
+      "href": "https://www.justcodepeople.com",
+      "text": "www.justcodepeople.com"
+    },
+    {
+      "page": "about",
+      "href": "https://www.instagram.com/just.code.people/",
+      "text": "@just.code.people"
+    },
+    {
+      "page": "about",
+      "href": "https://www.linkedin.com/company/just-code-people/",
+      "text": "Just Code People"
+    },
+    {
+      "page": "about",
+      "href": "https://wa.me/4915754436602?text=Hello!%20I%20would%20like%20to%20know%20more%20about%20Just%20Code%20People's%20Salesforce%20solutions.",
+      "text": "WhatsApp"
+    },
+    {
+      "page": "contact",
+      "href": "index.html",
+      "text": "JCP\n        Just Code PeopleSpecialized "
+    },
+    {
+      "page": "contact",
+      "href": "index.html",
+      "text": "Home"
+    },
+    {
+      "page": "contact",
+      "href": "solutions.html",
+      "text": "Solutions"
+    },
+    {
+      "page": "contact",
+      "href": "team.html",
+      "text": "Team"
+    },
+    {
+      "page": "contact",
+      "href": "about.html",
+      "text": "About Us"
+    },
+    {
+      "page": "contact",
+      "href": "contact.html",
+      "text": "Contact"
+    },
+    {
+      "page": "contact",
+      "href": "contact.html",
+      "text": "Get Started"
+    },
+    {
+      "page": "contact",
+      "href": "https://wa.me/4915754436602",
+      "text": "+49 157 54436602"
+    },
+    {
+      "page": "contact",
+      "href": "mailto:info@justcodepeople.com",
+      "text": "info@justcodepeople.com"
+    },
+    {
+      "page": "contact",
+      "href": "https://www.linkedin.com/company/just-code-people/",
+      "text": ""
+    },
+    {
+      "page": "contact",
+      "href": "https://www.instagram.com/just.code.people/",
+      "text": ""
+    },
+    {
+      "page": "contact",
+      "href": "index.html",
+      "text": "JCP\n          Just Code People"
+    },
+    {
+      "page": "contact",
+      "href": "mailto:info@justcodepeople.com",
+      "text": "info@justcodepeople.com"
+    },
+    {
+      "page": "contact",
+      "href": "https://wa.me/4915754436602",
+      "text": "+49 157 54436602"
+    },
+    {
+      "page": "contact",
+      "href": "https://www.justcodepeople.com",
+      "text": "www.justcodepeople.com"
+    },
+    {
+      "page": "contact",
+      "href": "https://www.instagram.com/just.code.people/",
+      "text": "@just.code.people"
+    },
+    {
+      "page": "contact",
+      "href": "https://www.linkedin.com/company/just-code-people/",
+      "text": "Just Code People"
+    },
+    {
+      "page": "contact",
+      "href": "https://wa.me/4915754436602?text=Hello!%20I%20would%20like%20to%20know%20more%20about%20Just%20Code%20People's%20Salesforce%20solutions.",
+      "text": "WhatsApp"
+    },
+    {
+      "page": "index",
+      "href": "index.html",
+      "text": "JCP\n        Just Code PeopleSpecialized "
+    },
+    {
+      "page": "index",
+      "href": "index.html",
+      "text": "Home"
+    },
+    {
+      "page": "index",
+      "href": "solutions.html",
+      "text": "Solutions"
+    },
+    {
+      "page": "index",
+      "href": "team.html",
+      "text": "Team"
+    },
+    {
+      "page": "index",
+      "href": "about.html",
+      "text": "About Us"
+    },
+    {
+      "page": "index",
+      "href": "contact.html",
+      "text": "Contact"
+    },
+    {
+      "page": "index",
+      "href": "contact.html",
+      "text": "Get Started"
+    },
+    {
+      "page": "index",
+      "href": "solutions.html",
+      "text": "Explore Our Solutions →"
+    },
+    {
+      "page": "index",
+      "href": "contact.html",
+      "text": "Contact Us"
+    },
+    {
+      "page": "index",
+      "href": "solutions.html",
+      "text": "Learn more →"
+    },
+    {
+      "page": "index",
+      "href": "solutions.html",
+      "text": "Learn more →"
+    },
+    {
+      "page": "index",
+      "href": "solutions.html",
+      "text": "Learn more →"
+    },
+    {
+      "page": "index",
+      "href": "solutions.html",
+      "text": "Learn more →"
+    },
+    {
+      "page": "index",
+      "href": "portfolio.html#ohland-botanica",
+      "text": "See project →"
+    },
+    {
+      "page": "index",
+      "href": "portfolio.html#maria-cafareli",
+      "text": "See project →"
+    },
+    {
+      "page": "index",
+      "href": "portfolio.html#crm-change",
+      "text": "See project →"
+    },
+    {
+      "page": "index",
+      "href": "portfolio.html",
+      "text": "View full portfolio →"
+    },
+    {
+      "page": "index",
+      "href": "contact.html",
+      "text": "Contact"
+    },
+    {
+      "page": "index",
+      "href": "index.html",
+      "text": "JCP\n          Just Code People"
+    },
+    {
+      "page": "index",
+      "href": "mailto:info@justcodepeople.com",
+      "text": "info@justcodepeople.com"
+    },
+    {
+      "page": "index",
+      "href": "https://wa.me/4915754436602",
+      "text": "+49 157 54436602"
+    },
+    {
+      "page": "index",
+      "href": "https://www.justcodepeople.com",
+      "text": "www.justcodepeople.com"
+    },
+    {
+      "page": "index",
+      "href": "https://www.instagram.com/just.code.people/",
+      "text": "@just.code.people"
+    },
+    {
+      "page": "index",
+      "href": "https://www.linkedin.com/company/just-code-people/",
+      "text": "Just Code People"
+    },
+    {
+      "page": "index",
+      "href": "https://wa.me/4915754436602?text=Hello!%20I%20would%20like%20to%20know%20more%20about%20Just%20Code%20People's%20Salesforce%20solutions.",
+      "text": "WhatsApp"
+    },
+    {
+      "page": "portfolio",
+      "href": "index.html",
+      "text": "JCP\n        Just Code PeopleSpecialized "
+    },
+    {
+      "page": "portfolio",
+      "href": "index.html",
+      "text": "Home"
+    },
+    {
+      "page": "portfolio",
+      "href": "solutions.html",
+      "text": "Solutions"
+    },
+    {
+      "page": "portfolio",
+      "href": "team.html",
+      "text": "Team"
+    },
+    {
+      "page": "portfolio",
+      "href": "about.html",
+      "text": "About Us"
+    },
+    {
+      "page": "portfolio",
+      "href": "contact.html",
+      "text": "Contact"
+    },
+    {
+      "page": "portfolio",
+      "href": "contact.html",
+      "text": "Get Started"
+    },
+    {
+      "page": "portfolio",
+      "href": "https://www.ohlandbotanica.com/",
+      "text": "Visit website ↗"
+    },
+    {
+      "page": "portfolio",
+      "href": "https://mariacafareli.com.br/",
+      "text": "Visit website ↗"
+    },
+    {
+      "page": "portfolio",
+      "href": "https://crm.justcodepeople.com/",
+      "text": "Visit website ↗"
+    },
+    {
+      "page": "portfolio",
+      "href": "index.html",
+      "text": "← Back to home"
+    },
+    {
+      "page": "portfolio",
+      "href": "contact.html",
+      "text": "Contact"
+    },
+    {
+      "page": "portfolio",
+      "href": "index.html",
+      "text": "JCP\n          Just Code People"
+    },
+    {
+      "page": "portfolio",
+      "href": "mailto:info@justcodepeople.com",
+      "text": "info@justcodepeople.com"
+    },
+    {
+      "page": "portfolio",
+      "href": "https://wa.me/4915754436602",
+      "text": "+49 157 54436602"
+    },
+    {
+      "page": "portfolio",
+      "href": "https://www.justcodepeople.com",
+      "text": "www.justcodepeople.com"
+    },
+    {
+      "page": "portfolio",
+      "href": "https://www.instagram.com/just.code.people/",
+      "text": "@just.code.people"
+    },
+    {
+      "page": "portfolio",
+      "href": "https://www.linkedin.com/company/just-code-people/",
+      "text": "Just Code People"
+    },
+    {
+      "page": "portfolio",
+      "href": "https://wa.me/4915754436602?text=Hello!%20I%20would%20like%20to%20know%20more%20about%20Just%20Code%20People's%20Salesforce%20solutions.",
+      "text": "WhatsApp"
+    },
+    {
+      "page": "solutions",
+      "href": "index.html",
+      "text": "JCP\n        Just Code PeopleSpecialized "
+    },
+    {
+      "page": "solutions",
+      "href": "index.html",
+      "text": "Home"
+    },
+    {
+      "page": "solutions",
+      "href": "solutions.html",
+      "text": "Solutions"
+    },
+    {
+      "page": "solutions",
+      "href": "team.html",
+      "text": "Team"
+    },
+    {
+      "page": "solutions",
+      "href": "about.html",
+      "text": "About Us"
+    },
+    {
+      "page": "solutions",
+      "href": "contact.html",
+      "text": "Contact"
+    },
+    {
+      "page": "solutions",
+      "href": "contact.html",
+      "text": "Get Started"
+    },
+    {
+      "page": "solutions",
+      "href": "contact.html",
+      "text": "Contact Us"
+    },
+    {
+      "page": "solutions",
+      "href": "contact.html",
+      "text": "Contact Us"
+    },
+    {
+      "page": "solutions",
+      "href": "contact.html",
+      "text": "Contact Us"
+    },
+    {
+      "page": "solutions",
+      "href": "contact.html",
+      "text": "Contact Us"
+    },
+    {
+      "page": "solutions",
+      "href": "contact.html",
+      "text": "Contact"
+    },
+    {
+      "page": "solutions",
+      "href": "index.html",
+      "text": "JCP\n          Just Code People"
+    },
+    {
+      "page": "solutions",
+      "href": "mailto:info@justcodepeople.com",
+      "text": "info@justcodepeople.com"
+    },
+    {
+      "page": "solutions",
+      "href": "https://wa.me/4915754436602",
+      "text": "+49 157 54436602"
+    },
+    {
+      "page": "solutions",
+      "href": "https://www.justcodepeople.com",
+      "text": "www.justcodepeople.com"
+    },
+    {
+      "page": "solutions",
+      "href": "https://www.instagram.com/just.code.people/",
+      "text": "@just.code.people"
+    },
+    {
+      "page": "solutions",
+      "href": "https://www.linkedin.com/company/just-code-people/",
+      "text": "Just Code People"
+    },
+    {
+      "page": "solutions",
+      "href": "https://wa.me/4915754436602?text=Hello!%20I%20would%20like%20to%20know%20more%20about%20Just%20Code%20People's%20Salesforce%20solutions.",
+      "text": "WhatsApp"
+    },
+    {
+      "page": "team",
+      "href": "index.html",
+      "text": "JCP\n        Just Code PeopleSpecialized "
+    },
+    {
+      "page": "team",
+      "href": "index.html",
+      "text": "Home"
+    },
+    {
+      "page": "team",
+      "href": "solutions.html",
+      "text": "Solutions"
+    },
+    {
+      "page": "team",
+      "href": "team.html",
+      "text": "Team"
+    },
+    {
+      "page": "team",
+      "href": "about.html",
+      "text": "About Us"
+    },
+    {
+      "page": "team",
+      "href": "contact.html",
+      "text": "Contact"
+    },
+    {
+      "page": "team",
+      "href": "contact.html",
+      "text": "Get Started"
+    },
+    {
+      "page": "team",
+      "href": "index.html",
+      "text": "JCP\n          Just Code People"
+    },
+    {
+      "page": "team",
+      "href": "mailto:info@justcodepeople.com",
+      "text": "info@justcodepeople.com"
+    },
+    {
+      "page": "team",
+      "href": "https://wa.me/4915754436602",
+      "text": "+49 157 54436602"
+    },
+    {
+      "page": "team",
+      "href": "https://www.justcodepeople.com",
+      "text": "www.justcodepeople.com"
+    },
+    {
+      "page": "team",
+      "href": "https://www.instagram.com/just.code.people/",
+      "text": "@just.code.people"
+    },
+    {
+      "page": "team",
+      "href": "https://www.linkedin.com/company/just-code-people/",
+      "text": "Just Code People"
+    },
+    {
+      "page": "team",
+      "href": "https://wa.me/4915754436602?text=Hello!%20I%20would%20like%20to%20know%20more%20about%20Just%20Code%20People's%20Salesforce%20solutions.",
+      "text": "WhatsApp"
+    }
+  ],
+  "metrics": [
+    {
+      "page": "about",
+      "lang": "en",
+      "vp": "1280x720",
+      "sw": 1280,
+      "iw": 1280,
+      "title": "About Us | Just Code People",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "about",
+      "lang": "en",
+      "vp": "768x1024",
+      "sw": 768,
+      "iw": 768,
+      "title": "About Us | Just Code People",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "about",
+      "lang": "en",
+      "vp": "375x667",
+      "sw": 375,
+      "iw": 375,
+      "title": "About Us | Just Code People",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "about",
+      "lang": "pt-BR",
+      "vp": "1280x720",
+      "sw": 1280,
+      "iw": 1280,
+      "title": "Sobre Nós | Just Code People",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "about",
+      "lang": "pt-BR",
+      "vp": "768x1024",
+      "sw": 768,
+      "iw": 768,
+      "title": "Sobre Nós | Just Code People",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "about",
+      "lang": "pt-BR",
+      "vp": "375x667",
+      "sw": 375,
+      "iw": 375,
+      "title": "Sobre Nós | Just Code People",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "about",
+      "lang": "de",
+      "vp": "1280x720",
+      "sw": 1280,
+      "iw": 1280,
+      "title": "Über uns | Just Code People",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "about",
+      "lang": "de",
+      "vp": "768x1024",
+      "sw": 768,
+      "iw": 768,
+      "title": "Über uns | Just Code People",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "about",
+      "lang": "de",
+      "vp": "375x667",
+      "sw": 375,
+      "iw": 375,
+      "title": "Über uns | Just Code People",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "contact",
+      "lang": "en",
+      "vp": "1280x720",
+      "sw": 1280,
+      "iw": 1280,
+      "title": "Contact Us | Just Code People",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "contact",
+      "lang": "en",
+      "vp": "768x1024",
+      "sw": 768,
+      "iw": 768,
+      "title": "Contact Us | Just Code People",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "contact",
+      "lang": "en",
+      "vp": "375x667",
+      "sw": 375,
+      "iw": 375,
+      "title": "Contact Us | Just Code People",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "contact",
+      "lang": "pt-BR",
+      "vp": "1280x720",
+      "sw": 1280,
+      "iw": 1280,
+      "title": "Fale Conosco | Just Code People",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "contact",
+      "lang": "pt-BR",
+      "vp": "768x1024",
+      "sw": 768,
+      "iw": 768,
+      "title": "Fale Conosco | Just Code People",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "contact",
+      "lang": "pt-BR",
+      "vp": "375x667",
+      "sw": 375,
+      "iw": 375,
+      "title": "Fale Conosco | Just Code People",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "contact",
+      "lang": "de",
+      "vp": "1280x720",
+      "sw": 1280,
+      "iw": 1280,
+      "title": "Kontakt | Just Code People",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "contact",
+      "lang": "de",
+      "vp": "768x1024",
+      "sw": 768,
+      "iw": 768,
+      "title": "Kontakt | Just Code People",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "contact",
+      "lang": "de",
+      "vp": "375x667",
+      "sw": 375,
+      "iw": 375,
+      "title": "Kontakt | Just Code People",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "index",
+      "lang": "en",
+      "vp": "1280x720",
+      "sw": 1280,
+      "iw": 1280,
+      "title": "Just Code People | Specialized Salesforce Solutions",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "index",
+      "lang": "en",
+      "vp": "768x1024",
+      "sw": 768,
+      "iw": 768,
+      "title": "Just Code People | Specialized Salesforce Solutions",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "index",
+      "lang": "en",
+      "vp": "375x667",
+      "sw": 375,
+      "iw": 375,
+      "title": "Just Code People | Specialized Salesforce Solutions",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "index",
+      "lang": "pt-BR",
+      "vp": "1280x720",
+      "sw": 1280,
+      "iw": 1280,
+      "title": "Just Code People | Soluções Salesforce Especializadas",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "index",
+      "lang": "pt-BR",
+      "vp": "768x1024",
+      "sw": 768,
+      "iw": 768,
+      "title": "Just Code People | Soluções Salesforce Especializadas",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "index",
+      "lang": "pt-BR",
+      "vp": "375x667",
+      "sw": 375,
+      "iw": 375,
+      "title": "Just Code People | Soluções Salesforce Especializadas",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "index",
+      "lang": "de",
+      "vp": "1280x720",
+      "sw": 1280,
+      "iw": 1280,
+      "title": "Just Code People | Spezialisierte Salesforce-Lösungen",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "index",
+      "lang": "de",
+      "vp": "768x1024",
+      "sw": 768,
+      "iw": 768,
+      "title": "Just Code People | Spezialisierte Salesforce-Lösungen",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "index",
+      "lang": "de",
+      "vp": "375x667",
+      "sw": 375,
+      "iw": 375,
+      "title": "Just Code People | Spezialisierte Salesforce-Lösungen",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "portfolio",
+      "lang": "en",
+      "vp": "1280x720",
+      "sw": 1280,
+      "iw": 1280,
+      "title": "Portfolio | Just Code People",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "portfolio",
+      "lang": "en",
+      "vp": "768x1024",
+      "sw": 768,
+      "iw": 768,
+      "title": "Portfolio | Just Code People",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "portfolio",
+      "lang": "en",
+      "vp": "375x667",
+      "sw": 375,
+      "iw": 375,
+      "title": "Portfolio | Just Code People",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "portfolio",
+      "lang": "pt-BR",
+      "vp": "1280x720",
+      "sw": 1280,
+      "iw": 1280,
+      "title": "Portfólio | Just Code People",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "portfolio",
+      "lang": "pt-BR",
+      "vp": "768x1024",
+      "sw": 768,
+      "iw": 768,
+      "title": "Portfólio | Just Code People",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "portfolio",
+      "lang": "pt-BR",
+      "vp": "375x667",
+      "sw": 375,
+      "iw": 375,
+      "title": "Portfólio | Just Code People",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "portfolio",
+      "lang": "de",
+      "vp": "1280x720",
+      "sw": 1280,
+      "iw": 1280,
+      "title": "Portfolio | Just Code People",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "portfolio",
+      "lang": "de",
+      "vp": "768x1024",
+      "sw": 768,
+      "iw": 768,
+      "title": "Portfolio | Just Code People",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "portfolio",
+      "lang": "de",
+      "vp": "375x667",
+      "sw": 375,
+      "iw": 375,
+      "title": "Portfolio | Just Code People",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "solutions",
+      "lang": "en",
+      "vp": "1280x720",
+      "sw": 1280,
+      "iw": 1280,
+      "title": "Solutions | Just Code People",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "solutions",
+      "lang": "en",
+      "vp": "768x1024",
+      "sw": 768,
+      "iw": 768,
+      "title": "Solutions | Just Code People",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "solutions",
+      "lang": "en",
+      "vp": "375x667",
+      "sw": 375,
+      "iw": 375,
+      "title": "Solutions | Just Code People",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "solutions",
+      "lang": "pt-BR",
+      "vp": "1280x720",
+      "sw": 1280,
+      "iw": 1280,
+      "title": "Soluções | Just Code People",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "solutions",
+      "lang": "pt-BR",
+      "vp": "768x1024",
+      "sw": 768,
+      "iw": 768,
+      "title": "Soluções | Just Code People",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "solutions",
+      "lang": "pt-BR",
+      "vp": "375x667",
+      "sw": 375,
+      "iw": 375,
+      "title": "Soluções | Just Code People",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "solutions",
+      "lang": "de",
+      "vp": "1280x720",
+      "sw": 1280,
+      "iw": 1280,
+      "title": "Lösungen | Just Code People",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "solutions",
+      "lang": "de",
+      "vp": "768x1024",
+      "sw": 768,
+      "iw": 768,
+      "title": "Lösungen | Just Code People",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "solutions",
+      "lang": "de",
+      "vp": "375x667",
+      "sw": 375,
+      "iw": 375,
+      "title": "Lösungen | Just Code People",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "team",
+      "lang": "en",
+      "vp": "1280x720",
+      "sw": 1280,
+      "iw": 1280,
+      "title": "Meet the Team that Drives JCP | Just Code People",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "team",
+      "lang": "en",
+      "vp": "768x1024",
+      "sw": 768,
+      "iw": 768,
+      "title": "Meet the Team that Drives JCP | Just Code People",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "team",
+      "lang": "en",
+      "vp": "375x667",
+      "sw": 375,
+      "iw": 375,
+      "title": "Meet the Team that Drives JCP | Just Code People",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "team",
+      "lang": "pt-BR",
+      "vp": "1280x720",
+      "sw": 1280,
+      "iw": 1280,
+      "title": "Conheça o Time que Move a JCP | Just Code People",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "team",
+      "lang": "pt-BR",
+      "vp": "768x1024",
+      "sw": 768,
+      "iw": 768,
+      "title": "Conheça o Time que Move a JCP | Just Code People",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "team",
+      "lang": "pt-BR",
+      "vp": "375x667",
+      "sw": 375,
+      "iw": 375,
+      "title": "Conheça o Time que Move a JCP | Just Code People",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "team",
+      "lang": "de",
+      "vp": "1280x720",
+      "sw": 1280,
+      "iw": 1280,
+      "title": "Das Team hinter JCP | Just Code People",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "team",
+      "lang": "de",
+      "vp": "768x1024",
+      "sw": 768,
+      "iw": 768,
+      "title": "Das Team hinter JCP | Just Code People",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    },
+    {
+      "page": "team",
+      "lang": "de",
+      "vp": "375x667",
+      "sw": 375,
+      "iw": 375,
+      "title": "Das Team hinter JCP | Just Code People",
+      "font": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "h1": 1,
+      "hscroll": false
+    }
+  ],
+  "brokenLinks": [],
+  "external": [
+    "https://wa.me/4915754436602",
+    "https://www.justcodepeople.com",
+    "https://www.instagram.com/just.code.people/",
+    "https://www.linkedin.com/company/just-code-people/",
+    "https://wa.me/4915754436602?text=Hello!%20I%20would%20like%20to%20know%20more%20about%20Just%20Code%20People's%20Salesforce%20solutions.",
+    "https://www.ohlandbotanica.com/",
+    "https://mariacafareli.com.br/",
+    "https://crm.justcodepeople.com/"
+  ]
+}
