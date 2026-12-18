@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" />
-  <link rel="stylesheet" href="assets/css/style.css?v=7c9384b7" />
+  <link rel="stylesheet" href="assets/css/style.css?v=757194ff" />
 </head>
 <body>
 
@@ -59,31 +59,29 @@
       <section class="policy-section" id="what-it-is">
         <h2>What the tool is and what it is for</h2>
         <p>The Social Posting Tool is an internal Just Code People tool.</p>
-        <p>Our team uses it to request, approve and publish posts on social media accounts used by the company.</p>
-        <p>It works through Slack and an automation platform that we operate.</p>
-        <p>The tool publishes on LinkedIn (personal profile) and on the Just Code People Facebook Page.</p>
-        <p>Instagram is not in use yet.</p>
-        <p>The company's LinkedIn page is not included at this time.</p>
+        <p>Our team uses it, through Slack and an automation platform that we operate, to request, approve and publish posts on the company's LinkedIn page, on the Just Code People Facebook Page and on Instagram.</p>
         <p>The tool is for internal use by our team. Visitors to our website do not use it.</p>
-        <p>[PREENCHER: confirmar com o responsável técnico que o uso é exclusivamente interno]</p>
+        <p>The posts it publishes are public on the social media accounts where they appear.</p>
       </section>
 
       <section class="policy-section" id="data-and-subjects">
-        <h2>Personal data processed and whose data it is</h2>
+        <h2>Personal data, purpose and legal basis</h2>
         <p>The tool processes the following personal data.</p>
-        <p>Post content: the text and images of each post request. They may show or mention people. [PREENCHER: confirmar se textos e imagens incluem dados pessoais de terceiros e como a autorização é obtida]</p>
-        <p>This data concerns people who are mentioned or shown in the content.</p>
-        <p>Team identification: the Slack name or username of who requests a post and of who approves it. [PREENCHER: confirmar se o aplicativo do Slack lê e-mails ou perfis dos membros do workspace]</p>
-        <p>Operation records: history of events, status and errors of each request.</p>
-        <p>This data concerns members of our team, including the team member whose personal LinkedIn profile is connected to the tool. [PREENCHER: base legal e ciência dessa pessoa para uso do perfil pessoal]</p>
-        <p>Published posts are public on the social network where they appear.</p>
-      </section>
-
-      <section class="policy-section" id="purpose-legal-basis">
-        <h2>Purpose and legal basis</h2>
-        <p>We process this data to request, approve and publish posts on our social media.</p>
-        <p>We also keep records to follow the status of each request and to find errors.</p>
-        <p>Legal basis (LGPD, art. 7): [PREENCHER: base legal a ser definida pelo jurídico/DPO]</p>
+        <ul>
+          <li>Post content: the text and images of each post request. They may show or mention people. This data concerns those people, who authorize the use of their image and name formally, by email.</li>
+          <li>Team identification: the Slack name or username of who requests a post and of who approves it. The Slack app also reads the name, username and email address of the members of the workspace.</li>
+          <li>The Slack app receives, in real time, the post requests written in the private channel #redes-sociais. This lets it validate the request (network, date, character limit), send the approval message and publish at the scheduled time.</li>
+          <li>The tool does not read the earlier history of the channel and does not read other channels.</li>
+          <li>Messages that do not start with "REDE:", replies in threads and messages from bots are discarded at once. They do not go to the queue or the log.</li>
+          <li>Request queue: for each request, we keep the author, the social network, the text, the media link, the scheduled time, the status, the approver and any error.</li>
+          <li>Event log: we record the date and time, the request identifier, the event, the user and a detail of each event.</li>
+          <li>n8n keeps a technical copy of what each flow processed in its execution history. This includes the messages discarded at triage, the downloaded images and the temporary access token of the Facebook Page.</li>
+          <li>Attached images are downloaded from Slack only during publication, to be sent to the social network. The tool does not keep them permanently, but a copy may stay in the n8n execution history until it is cleaned. After publication, they stay on the Facebook Page and on Instagram.</li>
+        </ul>
+        <p>Team identification, the request queue and the event log concern members of our team.</p>
+        <h3 id="purpose-legal-basis">Purpose and legal basis</h3>
+        <p>We process this data to request, approve and publish posts on our social media, and we keep records to follow the status of each request and to find errors.</p>
+        <p>Legal basis: legitimate interest (LGPD, art. 7, IX). The processing is needed for the company's internal communication work and uses only the minimum necessary. The people involved are team members who write in the channel by their own choice for this purpose.</p>
       </section>
 
       <section class="policy-section" id="sharing">
@@ -92,44 +90,42 @@
         <ul>
           <li>Slack: receives requests and approvals and sends notifications.</li>
           <li>Automation platform (n8n): runs the flow, and keeps the queue, the records and the access credentials. It runs on our own instance, hosted on contracted infrastructure (Hostinger, to be confirmed).</li>
-          <li>LinkedIn: receives the posts published on the personal profile.</li>
-          <li>Meta (Facebook and Instagram): receives the posts published on the Facebook Page and, when Instagram is in production, on Instagram.</li>
+          <li>LinkedIn: receives the posts published on the company page.</li>
+          <li>Meta (Facebook and Instagram): receives the posts published on the Facebook Page and on Instagram.</li>
+          <li>To publish on Instagram, the photos are first sent to the Facebook Page. They are not published there, but they stay in the photo library of the Page, and the tool does not delete them. The public address of each photo is then used to publish the post on Instagram.</li>
         </ul>
-        <p>International transfer: [PREENCHER: país/região dos servidores do n8n/Hostinger, Slack, LinkedIn e Meta, e mecanismo de transferência]</p>
-        <p>Data processing agreements with these providers: [PREENCHER: confirmar existência de contratos de operador (DPA)]</p>
+        <p>We do not send the texts to third parties other than the social networks where the post is published.</p>
+        <p>International transfer and agreements with these providers: [PREENCHER: país/região dos servidores do n8n/Hostinger, Slack, LinkedIn e Meta; mecanismo de transferência; e confirmar existência de contratos de operador (DPA)]</p>
       </section>
 
       <section class="policy-section" id="retention">
         <h2>Retention and deletion</h2>
-        <p>The tool keeps a request queue, an event log and the automation platform's execution history.</p>
-        <p>Retention period: [PREENCHER: prazo de retenção da fila, do log e das execuções]</p>
-        <p>Deletion policy: [PREENCHER: política e procedimento de exclusão]</p>
+        <p>The tool does not delete anything automatically. The rows of the request queue and of the event log stay until someone deletes them.</p>
+        <p>Retention period for executions: about 14 days, after which n8n deletes them automatically. Slack messages and files: kept for 30 days, then deleted.</p>
+        <p>Deletion policy: deletion is manual, in each place where the data stayed: the request and approval messages in Slack, the rows of the queue and of the log, the n8n executions, and the posts on each social network (including the photo library of the Facebook Page).</p>
         <p>Posts already published are public and are kept by each social network under its own rules.</p>
       </section>
 
       <section class="policy-section" id="security">
-        <h2>Security and access control</h2>
-        <p>Publication depends on approval by authorized people. [PREENCHER: confirmar como os aprovadores são identificados e validados]</p>
-        <p>Requests are made in a private Slack channel.</p>
-        <p>We use access credentials to connect the tool to the social networks. [PREENCHER: confirmar como as credenciais e os registros de execução da plataforma são protegidos e quem tem acesso]</p>
-        <p>[PREENCHER: quem tem acesso à plataforma de automação e aos registros, e com quais permissões]</p>
+        <h2>Security and access</h2>
+        <p>Publication depends on approval by three authorized people of our team. No post is published without approval. The system checks the name or username of who clicked Approve.</p>
+        <p>We use access credentials to connect the tool to the social networks. Passwords and keys stay only in the n8n credentials, stored encrypted. The access token of the Facebook Page appears in the execution data, so access to the executions is restricted.</p>
+        <p>Access to the data in n8n is restricted to the team.</p>
+        <p>Whoever signs in to the n8n project can see the queue and log tables and the execution history.</p>
       </section>
 
       <section class="policy-section" id="rights-contact">
-        <h2>Your rights and contact</h2>
+        <h2>Your rights, contact and updates</h2>
         <p>Under the LGPD, you have rights over your personal data, such as access, correction and deletion.</p>
         <p>Our General Privacy Policy explains all rights and how to exercise them.</p>
         <p><a class="btn-link" href="privacy.html">Read the General Privacy Policy.</a></p>
         <p>To exercise your rights or ask questions about this tool, contact us at info@justcodepeople.com.</p>
-        <p>Data Protection Officer (DPO): [PREENCHER: nome e canal de contato do Encarregado]</p>
-        <p>Controller: Just Code People, CNPJ 67.097.293/0001-48, R. Heitor Stockler de França, 396, Unidade 411, Centro Cívico, Curitiba/PR, CEP 80030-030. Legal name: [PREENCHER: razão social]</p>
-      </section>
-
-      <section class="policy-section" id="updates">
-        <h2>Updates to this policy</h2>
+        <p>Data Protection Officer (DPO): Wiliam Aquino. Contact: info@justcodepeople.com</p>
+        <p>Controller: Just Code People, CNPJ 67.097.293/0001-48, R. Heitor Stockler de França, 396, Unidade 411, Centro Cívico, Curitiba/PR, CEP 80030-030. Legal name: JCP - JUST CODE PEOPLE LTDA</p>
+        <h3 id="updates">Updates to this policy</h3>
         <p>We may update this policy.</p>
-        <p>Effective date: [PREENCHER: data de vigência]</p>
-        <p>Last update: [PREENCHER: data]</p>
+        <p>Effective date: December 16, 2026</p>
+        <p>Last update: December 16, 2026</p>
         <p>[AVALIAR GDPR: o site tem foco em empresas europeias; o jurídico deve avaliar se a ferramenta trata dados de pessoas na UE (ex.: pessoas citadas/retratadas em posts) e se isso exige base e informações adicionais. Nada afirmado aqui.]</p>
       </section>
 
@@ -169,14 +165,14 @@
   </footer>
 
   <!-- Floating WhatsApp button (same block on every page). The company number appears in 2 places:
-       the footer link and this button's href (assets/js/main.js?v=ff0e9f71 rebuilds the href per language
+       the footer link and this button's href (assets/js/main.js?v=6062f836 rebuilds the href per language
        from this one; keep both in sync when changing the number). -->
   <a class="whatsapp-float" href="https://wa.me/4915754436602?text=Hello%21%20I%20would%20like%20to%20know%20more%20about%20Just%20Code%20People%27s%20Salesforce%20solutions." data-wa-number="4915754436602" data-wa-text="Hello! I would like to know more about Just Code People's Salesforce solutions." target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp" title="Chat with us on WhatsApp">
     <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.23-8.22 8.23zm4.52-6.16c-.25-.12-1.47-.73-1.7-.82-.23-.08-.39-.12-.56.12-.17.25-.64.82-.78.98-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.23-.16-.48-.29z"/></svg>
     <span class="whatsapp-float-label" translate="no">WhatsApp</span>
   </a>
 
-  <script src="assets/js/i18n.js?v=e27aee79"></script>
-  <script src="assets/js/main.js?v=ff0e9f71"></script>
+  <script src="assets/js/i18n.js?v=7a269e64"></script>
+  <script src="assets/js/main.js?v=6062f836"></script>
 </body>
 </html>

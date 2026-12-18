@@ -358,7 +358,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if (!hero) return;
   const glows = [...hero.querySelectorAll('.hero-glow')];
   if (!glows.length) return;
-  import('./hero-motion.js?v=ce94de1b')
+  import('./hero-motion.js?v=0653bbd8')
     .then((m) => m.attachMotion(() => ({ hero, glows })))
     .catch(() => {});
 });
