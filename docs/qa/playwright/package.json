@@ -1,0 +1,16 @@
+{
+  "name": "jcp-qa",
+  "private": true,
+  "description": "Testes de QA do site (Playwright + axe). Fora da raiz do site e nao publicado pelo deploy.",
+  "scripts": {
+    "test": "playwright test",
+    "lighthouse": "node run-lighthouse.mjs",
+    "report": "node summarize-axe.cjs && node summarize-layout.cjs"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1",
+    "chrome-launcher": "^1.2.3",
+    "lighthouse": "^13.9.0"
+  }
+}
