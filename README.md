@@ -1,4 +1,4 @@
-De<p align="center">
+<p align="center">
   <img src="assets/images/logo-jcp.svg" alt="Just Code People" width="480" />
 </p>
 
@@ -23,6 +23,7 @@ Produção: [justcodepeople.com](https://www.justcodepeople.com). Este repositó
 ├── index.html  solutions.html  team.html  about.html  portfolio.html  contact.html
 ├── privacy.html                       # Política de Privacidade geral
 ├── privacy-social-posting-tool.html   # Política da Ferramenta de Postagem
+├── partials/                         # head, header, footer e WhatsApp (fonte única)
 ├── assets/
 │   ├── css/style.css                  # Todo o estilo do site
 │   ├── js/i18n.js                     # Traduções EN / PT-BR / DE
@@ -30,6 +31,7 @@ Produção: [justcodepeople.com](https://www.justcodepeople.com). Este repositó
 │   ├── js/hero-motion.js              # Movimento de cor no hero
 │   └── images/                        # Logo, sede, projetos, equipe, tecnologias
 ├── deploy.sh                          # Publicação via rsync
+├── sync-partials.sh                   # Grava partials/ dentro das páginas
 ├── stamp-assets.sh                    # Versão (?v=hash) de CSS e JS
 └── docs/                              # Documentação interna (não é publicada)
 ```
@@ -41,6 +43,14 @@ python3 -m http.server 8080
 ```
 
 Acesse `http://localhost:8080`. Use um servidor, não `file://`.
+
+## Como editar header/footer/WhatsApp/head
+
+Esses blocos aparecem nas 8 páginas e vivem em `partials/` (`head-start`, `head-end`, `header`, `footer`, `whatsapp`). Cada página continua sendo um `.html` completo na raiz, com o bloco entre marcadores `<!-- @partial X -->` e `<!-- @end X -->`.
+
+1. Edite o arquivo em `partials/`, nunca o trecho entre os marcadores nas páginas.
+2. Rode `./sync-partials.sh` para gravar a mudança nas páginas (`./sync-partials.sh --check` só confere, sem gravar).
+3. Rode `./stamp-assets.sh`.
 
 ## Como funciona a tradução
 
@@ -69,12 +79,13 @@ O link fica na área **Legal & Privacy**, no rodapé de todas as páginas. `priv
 ## Cache e deploy
 
 ```bash
+./sync-partials.sh      # rode depois de editar algo em partials/
 ./stamp-assets.sh        # rode depois de mudar style.css, i18n.js ou main.js
 ./deploy.sh              # simulação (não envia nada)
 ./deploy.sh --apply      # publica
 ```
 
-O `deploy.sh` nunca envia `.git`, `docs/`, `CLAUDE.md`, `.claude/` nem o README.
+O `deploy.sh` roda `sync-partials.sh` e `stamp-assets.sh` antes de publicar e nunca envia `.git`, `docs/`, `partials/`, `CLAUDE.md`, `.claude/` nem o README.
 
 ## Formulário de contato
 

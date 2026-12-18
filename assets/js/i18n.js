@@ -803,3 +803,117 @@ window.JCP_I18N = {
     'Back to Privacy Policies': 'Zurück zu den Datenschutzrichtlinien'
   }
 };
+
+
+/* About page: PT/DE strings for the redesigned sections. Merged into window.JCP_I18N
+   right after the dictionary above; keys that already exist are never overwritten. */
+(function () {
+  var I = window.JCP_I18N;
+  if (!I) return;
+  // [English source text, PT-BR, DE]
+  var rows = [
+    ['Get to know Just Code People', 'Conheça a Just Code People', 'Lernen Sie Just Code People kennen'],
+    ['Brazilian technology company specialized in Salesforce, built to work without borders.', 'Empresa brasileira de tecnologia especializada em Salesforce, pensada para atuar sem fronteiras.', 'Brasilianisches Technologieunternehmen, spezialisiert auf Salesforce und grenzenlos ausgerichtet.'],
+    ['01 · Who we are', '01 · Quem somos', '01 · Wer wir sind'],
+    ['We are a Brazilian technology company based in Curitiba, Paraná, specialized in Salesforce solutions and committed to the digital transformation of businesses in Brazil and abroad. We combine technical expertise, innovation and a bilingual team to deliver tailored solutions that meet each client\'s needs.', 'Somos uma empresa brasileira de tecnologia, com sede em Curitiba, Paraná, especializada em soluções Salesforce e comprometida com a transformação digital de negócios no Brasil e no exterior. Combinamos conhecimento técnico, inovação e uma equipe bilíngue para oferecer soluções personalizadas que atendam às necessidades de cada cliente.', 'Wir sind ein brasilianisches Technologieunternehmen mit Sitz in Curitiba, Paraná, spezialisiert auf Salesforce-Lösungen und der digitalen Transformation von Unternehmen in Brasilien und im Ausland verpflichtet. Wir verbinden technisches Know-how, Innovation und ein zweisprachiges Team, um maßgeschneiderte Lösungen für die Bedürfnisse jedes Kunden zu liefern.'],
+    ['Our work ranges from implementing Salesforce solutions to custom development, always focused on efficiency, scalability and results. More than implementing technology, we build lasting partnerships and drive the sustainable growth of your business.', 'Nossa atuação abrange desde a implementação de soluções Salesforce até o desenvolvimento sob medida, sempre com foco em eficiência, escalabilidade e resultados. Mais do que implementar tecnologia, buscamos construir parcerias duradouras e impulsionar o crescimento sustentável do seu negócio.', 'Unsere Arbeit reicht von der Implementierung von Salesforce-Lösungen bis zur individuellen Entwicklung, stets mit Fokus auf Effizienz, Skalierbarkeit und Ergebnisse. Mehr als nur Technologie einzuführen, bauen wir langfristige Partnerschaften auf und fördern das nachhaltige Wachstum Ihres Unternehmens.'],
+    ['Headquarters in Paraná', 'Sede física no Paraná', 'Hauptsitz in Paraná'],
+    ['Technical specialization', 'Especialização técnica', 'Technische Spezialisierung'],
+    ['Without borders', 'Sem fronteiras', 'Ohne Grenzen'],
+    ['Brazil and abroad', 'Brasil e exterior', 'Brasilien und Ausland'],
+    ['Who leads us', 'Quem nos lidera', 'Wer uns führt'],
+    ['Go to photo', 'Ir para a foto', 'Gehe zu Foto'],
+    ['Our leadership', 'Nossa liderança', 'Unsere Führung'],
+    ['Our leadership connects our clients\' needs with the company\'s organization and evolution.', 'Nossa liderança atua para conectar as necessidades de nossos clientes à organização e à evolução da empresa.', 'Unsere Führung verbindet die Bedürfnisse unserer Kunden mit der Organisation und Weiter\u00ADentwicklung des Unternehmens.'],
+    ['Responsible for operational management, process efficiency and strategic alignment of Just Code People\'s activities. Focuses on organizing operations and the quality of execution.', 'Responsável pela gestão operacional, eficiência dos processos e alinhamento estratégico das atividades da Just Code People. Sua atuação concentra-se na organização da operação e na qualidade da execução.', 'Verantwortlich für das operative Management, die Prozesseffizienz und die strategische Ausrichtung der Aktivitäten von Just Code People. Fokus auf Organisation des Betriebs und Qualität der Umsetzung.'],
+    ['Responsible for marketing strategy, brand positioning and market expansion, helping bring the company closer to international clients and partners.', 'Responsável pela estratégia de marketing, posicionamento da marca e expansão de mercado, contribuindo para aproximar a empresa de clientes e parceiros internacionais.', 'Verantwortlich für Marketingstrategie, Markenpositionierung und Marktexpansion und trägt dazu bei, das Unternehmen internationalen Kunden und Partnern näherzubringen.'],
+    ['Borderless service', 'Atendimento sem fronteiras', 'Service ohne Grenzen'],
+    ['A bilingual team, close to your business.', 'Uma equipe bilíngue, próxima do seu negócio.', 'Ein zweisprachiges Team, nah an Ihrem Geschäft.'],
+    ['We have a bilingual team to make communication with international clients easier. This closeness helps us understand requirements, keep decisions transparent and follow deliveries from start to finish.', 'Contamos com uma equipe bilíngue para facilitar a comunicação com clientes internacionais. Essa proximidade contribui para o entendimento dos requisitos, a transparência nas decisões e o acompanhamento das entregas do início ao fim.', 'Unser zweisprachiges Team erleichtert die Kommunikation mit internationalen Kunden. Diese Nähe hilft uns, Anforderungen zu verstehen, Entscheidungen transparent zu halten und Lieferungen von Anfang bis Ende zu begleiten.'],
+    ['Borderless communication', 'Comunicação sem fronteiras', 'Kommunikation ohne Grenzen'],
+    ['Portuguese and English throughout the whole project.', 'Português e inglês ao longo de todo o projeto.', 'Portugiesisch und Englisch während des gesamten Projekts.'],
+    ['Closeness and transparency', 'Proximidade e transparência', 'Nähe und Transparenz'],
+    ['Shared decisions and continuous follow-up.', 'Decisões compartilhadas e acompanhamento contínuo.', 'Gemeinsame Entscheidungen und kontinuierliche Begleitung.'],
+    ['Two speech bubbles on a desk, one blue saying "Hello" and one yellow saying "Hallo!", next to notebooks and a coffee cup.', 'Dois balões de fala sobre uma mesa, um azul dizendo "Hello" e um amarelo dizendo "Hallo!", ao lado de cadernos e uma xícara de café.', 'Zwei Sprechblasen auf einem Schreibtisch, eine blaue mit „Hello“ und eine gelbe mit „Hallo!“, neben Notizbüchern und einer Kaffeetasse.'],
+    ['Get to know our workplace', 'Conheça nosso ambiente', 'Lernen Sie unser Umfeld kennen'],
+    ['Collaboration and professionalism are part of how we work.', 'Colaboração e profissionalismo fazem parte da nossa forma de trabalhar.', 'Zusammen\u00ADarbeit und Profes\u00ADsionalität gehören zu unserer Arbeitsweise.'],
+    ['We value knowledge sharing, teamwork and clear communication. Our environment is oriented to collaboration across specialties, continuous learning and care for the quality of every delivery.', 'Valorizamos a troca de conhecimento, o trabalho em equipe e a comunicação clara. Nosso ambiente é orientado à colaboração entre especialidades, ao aprendizado contínuo e ao cuidado com a qualidade de cada entrega.', 'Wir schätzen Wissensaustausch, Teamarbeit und klare Kommunikation. Unser Umfeld ist auf Zusammen\u00ADarbeit zwischen den Fachbereichen, kontinuierliches Lernen und Sorgfalt bei jeder Lieferung ausgerichtet.'],
+    ['Knowledge exchange', 'Troca de conhecimento', 'Wissensaustausch'],
+    ['Continuous learning across specialties.', 'Aprendizado contínuo entre especialidades.', 'Kontinuierliches Lernen zwischen Fachbereichen.'],
+    ['Quality in every delivery', 'Qualidade em cada entrega', 'Qualität in jeder Lieferung'],
+    ['Organization, clarity and accountability.', 'Organização, clareza e responsabilidade.', 'Organisation, Klarheit und Verantwortung.'],
+    ['Our headquarters', 'Nossa sede', 'Unser Hauptsitz'],
+    ['Headquarters', 'Sede física', 'Hauptsitz'],
+    ['PR • Brazil', 'PR • Brasil', 'PR • Brasilien'],
+    ['Photo of our headquarters coming soon', 'Foto da nossa sede em breve', 'Foto unseres Hauptsitzes folgt'],
+    ['Previous photo', 'Foto anterior', 'Vorheriges Foto'],
+    ['Next photo', 'Próxima foto', 'Nächstes Foto'],
+    ['Choose a photo', 'Escolha uma foto', 'Foto auswählen'],
+    ['Our development team', 'Nosso time de desenvolvimento', 'Unser Entwicklungsteam'],
+    ['Different specialties. One goal: delivering the right solution.', 'Diferentes especialidades. Um único objetivo: entregar a solução certa.', 'Verschiedene Fachgebiete. Ein Ziel: die richtige Lösung liefern.'],
+    ['Development team member (photo coming soon)', 'Integrante do time de desenvolvimento (foto em breve)', 'Mitglied des Entwicklungsteams (Foto folgt)'],
+    ['Project Manager / Product Owner', 'Project Manager / Product Owner', 'Project Manager / Product Owner'],
+    ['Project Management', 'Gestão de Projetos', 'Projektmanagement'],
+    ['Organizes priorities, deadlines and deliveries.', 'Organiza prioridades, prazos e entregas.', 'Organisiert Prioritäten, Fristen und Lieferungen.'],
+    ['Business Analysis', 'Análise de Negócios', 'Geschäftsanalyse'],
+    ['Translates challenges into clear requirements.', 'Traduz desafios em requisitos claros.', 'Übersetzt Heraus\u00ADforderungen in klare Anforderungen.'],
+    ['Software Architecture', 'Arquitetura de Software', 'Software\u00ADarchitektur'],
+    ['Structures sustainable, scalable solutions.', 'Estrutura soluções sustentáveis e escaláveis.', 'Strukturiert nachhaltige, skalierbare Lösungen.'],
+    ['Salesforce Development', 'Desenvolvimento Salesforce', 'Salesforce-Entwicklung'],
+    ['Builds features, customizations and integrations.', 'Cria funcionalidades, personalizações e integrações.', 'Entwickelt Funktionen, Anpassungen und Integrationen.'],
+    ['Quality Assurance', 'Quality Assurance', 'Qualitäts\u00ADsicherung'],
+    ['Tests and validates deliveries.', 'Testa e valida as entregas.', 'Testet und validiert Lieferungen.'],
+    ['DevOps and Infrastructure', 'DevOps e Infraestrutura', 'DevOps und Infrastruktur'],
+    ['Supports deployment and environment stability.', 'Apoia implantação e estabilidade dos ambientes.', 'Unterstützt Bereitstellung und Stabilität der Umgebungen.'],
+    ['What we do', 'O que fazemos', 'Was wir tun'],
+    ['End-to-end Salesforce solutions.', 'Soluções Salesforce de ponta a ponta.', 'Salesforce-Lösungen von A bis Z.'],
+    ['We adapt technology to each client\'s processes and goals.', 'Adaptamos a tecnologia aos processos e objetivos de cada cliente.', 'Wir passen die Technologie an die Prozesse und Ziele jedes Kunden an.'],
+    ['Implementation & customization', 'Implementação e personalização', 'Implementierung & Anpassung'],
+    ['Custom configuration and development for the client\'s processes.', 'Configuração e desenvolvimento sob medida para os processos do cliente.', 'Maßgeschneiderte Konfiguration und Entwicklung für die Prozesse des Kunden.'],
+    ['Systems integration', 'Integração de sistemas', 'Systemintegration'],
+    ['Connecting Salesforce with existing tools and platforms.', 'Conexão do Salesforce com ferramentas e plataformas existentes.', 'Anbindung von Salesforce an bestehende Tools und Plattformen.'],
+    ['Support & administration', 'Suporte e administração', 'Support & Administration'],
+    ['Maintenance, follow-up and continuous evolution of the Salesforce environment.', 'Manutenção, acompanhamento e evolução contínua do ambiente Salesforce.', 'Wartung, Betreuung und kontinuierliche Weiter\u00ADentwicklung der Salesforce-Umgebung.'],
+    ['Training & capacity building', 'Treinamento e capacitação', 'Schulung & Befähigung'],
+    ['Training teams to make better use of the platform.', 'Capacitação das equipes para utilizar melhor a plataforma.', 'Schulung der Teams für eine bessere Nutzung der Plattform.'],
+    ['Feature development', 'Desenvolvimento de funcionalidades', 'Funktions\u00ADentwicklung'],
+    ['Creating features, customizations, automations and integrations that turn specific needs into efficient, scalable Salesforce solutions.', 'Criação de funcionalidades, personalizações, automações e integrações que transformam necessidades específicas em soluções Salesforce eficientes e escaláveis.', 'Entwicklung von Funktionen, Anpassungen, Automatisierungen und Integrationen, die spezifische Anforderungen in effiziente, skalierbare Salesforce-Lösungen verwandeln.'],
+    ['How we work', 'Como trabalhamos', 'Wie wir arbeiten'],
+    ['A clear, collaborative, quality-driven process.', 'Um processo claro, colaborativo e orientado à qualidade.', 'Ein klarer, kollaborativer und qualitätsorientierter Prozess.'],
+    ['We understand the challenge', 'Entendemos o desafio', 'Wir verstehen die Heraus\u00ADforderung'],
+    ['Understanding the needs.', 'Entendimento das necessidades.', 'Verständnis der Anforderungen.'],
+    ['We plan the solution', 'Planejamos a solução', 'Wir planen die Lösung'],
+    ['Scope, priorities and architecture.', 'Escopo, prioridades e arquitetura.', 'Umfang, Prioritäten und Architektur.'],
+    ['We build', 'Desenvolvemos', 'Wir entwickeln'],
+    ['Features and integrations.', 'Funcionalidades e integrações.', 'Funktionen und Integrationen.'],
+    ['We validate', 'Validamos', 'Wir validieren'],
+    ['Testing and validation of deliveries.', 'Testes e validação das entregas.', 'Tests und Validierung der Lieferungen.'],
+    ['We support the evolution', 'Apoiamos a evolução', 'Wir begleiten die Weiter\u00ADentwicklung'],
+    ['Delivery, support and continuous improvement.', 'Entrega, suporte e melhoria contínua.', 'Lieferung, Support und kontinuierliche Verbesserung.'],
+    ['Why Just Code People?', 'Por que a Just Code People?', 'Warum Just Code People?'],
+    ['Technical specialization with human closeness.', 'Especialização técnica com proximidade humana.', 'Technische Spezialisierung mit menschlicher Nähe.'],
+    ['We combine Salesforce focus, diverse technical skills, bilingual service and an agile, collaborative approach. We aim to build relationships of trust and solutions consistent with each client\'s real needs.', 'Combinamos foco em Salesforce, diferentes competências técnicas, atendimento bilíngue e uma abordagem ágil e colaborativa. Buscamos construir relações de confiança e soluções coerentes com as necessidades reais de cada cliente.', 'Wir verbinden Salesforce-Fokus, vielfältige technische Kompetenzen, zweisprachigen Service und einen agilen, kollaborativen Ansatz. Wir möchten Vertrauensbeziehungen und Lösungen aufbauen, die den tatsächlichen Bedürfnissen jedes Kunden entsprechen.'],
+    ['Salesforce specialization', 'Especialização Salesforce', 'Salesforce-Spezialisierung'],
+    ['Technical knowledge focused on the platform.', 'Conhecimento técnico focado na plataforma.', 'Technisches Wissen mit Fokus auf die Plattform.'],
+    ['Multidisciplinary team', 'Equipe multidisciplinar', 'Multi\u00ADdisziplinäres Team'],
+    ['Management, analysis, architecture, development and quality.', 'Gestão, análise, arquitetura, desenvolvimento e qualidade.', 'Management, Analyse, Architektur, Entwicklung und Qualität.'],
+    ['Bilingual service', 'Atendimento bilíngue', 'Zweisprachiger Service'],
+    ['Close communication with international clients.', 'Comunicação próxima com clientes internacionais.', 'Enge Kommunikation mit internationalen Kunden.'],
+    ['Quality and goals', 'Qualidade e objetivos', 'Qualität und Ziele'],
+    ['Solutions consistent with real business needs.', 'Soluções coerentes com necessidades reais do negócio.', 'Lösungen, die zu den tatsächlichen Geschäfts\u00ADanforderungen passen.'],
+    ['Our commitment to you', 'Nosso compromisso com você', 'Unser Versprechen an Sie'],
+    ['Your challenge is the starting point. The solution is built together.', 'Seu desafio é o ponto de partida. A solução é construída em conjunto.', 'Ihre Heraus\u00ADforderung ist der Ausgangspunkt. Die Lösung entsteht gemeinsam.'],
+    ['Our commitment is to deliver technology with purpose, transparent communication and attention to quality, developing solutions that contribute to your business\'s efficiency and growth.', 'Nosso compromisso é oferecer tecnologia com propósito, comunicação transparente e atenção à qualidade, desenvolvendo soluções que contribuam para a eficiência e o crescimento do seu negócio.', 'Unser Versprechen ist Technologie mit Sinn, transparente Kommunikation und Liebe zur Qualität – Lösungen, die zur Effizienz und zum Wachstum Ihres Unternehmens beitragen.'],
+    ['Talk to our team', 'Fale com nosso time', 'Sprechen Sie mit unserem Team']
+  ];
+  rows.forEach(function (r) {
+    if (!(r[0] in I.pt)) I.pt[r[0]] = r[1];
+    if (!(r[0] in I.de)) I.de[r[0]] = r[2];
+  });
+  I.meta = I.meta || {};
+  var d = 'Just Code People is a Brazilian technology company based in Curitiba, specialized in Salesforce solutions and built to work without borders.';
+  if (!I.meta[d]) I.meta[d] = {
+    pt: 'A Just Code People é uma empresa brasileira de tecnologia sediada em Curitiba, especializada em soluções Salesforce e pensada para atuar sem fronteiras.',
+    de: 'Just Code People ist ein brasilianisches Technologieunternehmen mit Sitz in Curitiba, spezialisiert auf Salesforce-Lösungen und grenzenlos ausgerichtet.'
+  };
+})();

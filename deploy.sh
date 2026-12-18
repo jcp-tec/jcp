@@ -20,6 +20,8 @@ EXCLUDES=(
   --exclude '.DS_Store'
   --exclude 'deploy.sh'
   --exclude 'stamp-assets.sh'
+  --exclude 'sync-partials.sh'
+  --exclude '/partials'
   --exclude '/README.md'
   --exclude '/CLAUDE.md'
   --exclude '/docs'
@@ -52,8 +54,9 @@ if git rev-parse --abbrev-ref --symbolic-full-name '@{u}' >/dev/null 2>&1; then
 fi
 
 # --- Versao dos assets ------------------------------------------------------
-# Sem ?v=<hash> na URL, o cache de 7 dias do servidor entrega CSS velho junto
+# Antes, grava partials/ nas paginas. Sem ?v=<hash> na URL, o cache de 7 dias do servidor entrega CSS velho junto
 # com HTML novo. Carimba e aborta se isso gerou mudanca ainda nao commitada.
+./sync-partials.sh >/dev/null
 ./stamp-assets.sh >/dev/null
 if [[ -n "$(git status --porcelain -- '*.html' assets/js/main.js)" ]]; then
   echo "ERRO: a versao dos assets estava desatualizada e acabou de ser corrigida."

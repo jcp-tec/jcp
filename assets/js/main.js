@@ -362,3 +362,19 @@ document.addEventListener('DOMContentLoaded', () => {
     .then((m) => m.attachMotion(() => ({ hero, glows })))
     .catch(() => {});
 });
+
+/* Abre o <details> que contem o elemento do hash da URL ------------------------
+   Ex.: privacy.html#internal-tools abre o grupo expansivel correspondente.
+   Generico: vale para qualquer pagina com <details>. Sem JS os grupos seguem
+   funcionando por clique. */
+document.addEventListener('DOMContentLoaded', () => {
+  const openFromHash = () => {
+    let id = '';
+    try { id = decodeURIComponent(location.hash.slice(1)); } catch (e) { id = ''; }
+    const target = id ? document.getElementById(id) : null;
+    const group = target && target.closest('details');
+    if (group) group.open = true;
+  };
+  openFromHash();
+  window.addEventListener('hashchange', openFromHash);
+});

@@ -39,6 +39,13 @@
   --radius-full: 9999px;
   --shadow-card: 0 1px 3px rgba(15, 23, 42, 0.08), 0 1px 2px rgba(15, 23, 42, 0.04);
   --shadow-lift: 0 20px 40px -12px rgba(15, 23, 42, 0.25);
+
+  /* On-dark e variantes AA (antes num segundo :root, na secao About) */
+  --color-on-dark-muted: #cbd5e1;   /* texto secundario sobre fundo escuro (igual ao lead do hero) */
+  --accent-blue-strong: #1d4ed8;    /* azul AA (>= 4.5:1) para texto sobre #dbeafe */
+  --accent-green-strong: #15803d;   /* verde AA (4.57:1) para texto sobre #dcfce7 */
+  --accent-orange-strong: #c2410c;  /* laranja AA (4.52:1) para texto sobre #ffedd5 */
+  --color-on-dark-accent: #93c5fd;  /* eyebrow sobre fundo escuro (igual ao hero-eyebrow) */
 }
 
 /* Reset ------------------------------------------------------------------ */
@@ -196,7 +203,7 @@ h1, h2, h3, h4 { margin: 0 0 0.5em; font-weight: 700; letter-spacing: -0.02em; }
 }
 .hero-inner { max-width: 760px; }
 .hero h1 { font-size: clamp(2.2rem, 6.2vw, 3.75rem); line-height: 1.1; letter-spacing: -0.02em; margin-bottom: 0.6em; text-wrap: pretty; }
-.hero p.lead { font-size: clamp(1rem, 2.2vw, 1.2rem); line-height: 1.7; color: #cbd5e1; margin-bottom: 2rem; max-width: 620px; }
+.hero p.lead { font-size: clamp(1rem, 2.2vw, 1.2rem); line-height: 1.7; color: var(--color-on-dark-muted); margin-bottom: 2rem; max-width: 620px; }
 .hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; }
 
 
@@ -237,6 +244,8 @@ h1, h2, h3, h4 { margin: 0 0 0.5em; font-weight: 700; letter-spacing: -0.02em; }
 
 /* Advantage / feature list ------------------------------------------------ */
 .advantage { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; }
+/* Mais especifico que `.section h2` (mobile): mantem o tamanho que o titulo tinha quando era inline */
+.advantage .advantage-title { font-size: 2.5rem; margin-bottom: 2rem; }
 .feature-list { display: flex; flex-direction: column; gap: 1.5rem; }
 .feature-item { display: flex; gap: 1rem; align-items: flex-start; }
 .feature-check {
@@ -268,7 +277,7 @@ h1, h2, h3, h4 { margin: 0 0 0.5em; font-weight: 700; letter-spacing: -0.02em; }
   color: #fff;
 }
 .media-caption strong { display: block; font-size: 1.2rem; }
-.media-caption span { font-size: 0.9rem; color: #cbd5e1; }
+.media-caption span { font-size: 0.9rem; color: var(--color-on-dark-muted); }
 
 /* CTA band ------------------------------------------------------------------ */
 .cta-band {
@@ -284,13 +293,13 @@ h1, h2, h3, h4 { margin: 0 0 0.5em; font-weight: 700; letter-spacing: -0.02em; }
 .cta-band p { color: #dbeafe; font-size: 1.1rem; margin-bottom: 2rem; }
 
 /* Footer ------------------------------------------------------------------ */
-.site-footer { background: var(--color-primary-darker); color: #cbd5e1; }
+.site-footer { background: var(--color-primary-darker); color: var(--color-on-dark-muted); }
 .footer-top { padding-block: 64px 40px; /* nao zerar o padding lateral do .container */ display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 2.5rem; }
 .footer-brand .logo-badge { background: rgba(255,255,255,0.15); }
 .footer-brand .logo-text strong { color: #fff; }
-.footer-brand .logo-text small { color: #93c5fd; }
+.footer-brand .logo-text small { color: var(--color-on-dark-accent); }
 .footer-brand p.tagline { margin: 1rem 0 0.5rem; color: #bfdbfe; }
-.footer-brand .cnpj { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.85rem; color: #93c5fd; }
+.footer-brand .cnpj { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.85rem; color: var(--color-on-dark-accent); }
 .site-footer h4 { color: #fff; font-size: 1rem; margin-bottom: 1.1rem; }
 .footer-list { display: flex; flex-direction: column; gap: 0.75rem; }
 .footer-list li { display: flex; align-items: center; gap: 0.6rem; font-size: 0.92rem; }
@@ -302,7 +311,7 @@ h1, h2, h3, h4 { margin: 0 0 0.5em; font-weight: 700; letter-spacing: -0.02em; }
   padding: 22px 0;
   text-align: center;
   font-size: 0.85rem;
-  color: #93c5fd;
+  color: var(--color-on-dark-accent);
 }
 
 /* Solutions page detail rows ------------------------------------------------ */
@@ -328,6 +337,7 @@ h1, h2, h3, h4 { margin: 0 0 0.5em; font-weight: 700; letter-spacing: -0.02em; }
 
 /* Team page ------------------------------------------------------------------ */
 .team-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.75rem; }
+.section-head .section-title--sm { font-size: 1.9rem; }
 .team-card { text-align: center; }
 .team-card img { width: 100%; aspect-ratio: 1/1; object-fit: cover; border-radius: var(--radius-md); margin-bottom: 1rem; }
 .team-card h4 { margin: 0 0 0.15rem; font-size: 1.05rem; }
@@ -390,6 +400,8 @@ h1, h2, h3, h4 { margin: 0 0 0.5em; font-weight: 700; letter-spacing: -0.02em; }
 .form-field textarea { min-height: 140px; resize: vertical; }
 .form-status { margin-top: 1rem; font-size: 0.9rem; color: var(--accent-green); display: none; }
 .form-status.visible { display: block; }
+/* Isca anti-bot: fora da tela para pessoas, preenchida por robos (ver main.js) */
+.form-honeypot { position: absolute; left: -9999px; }
 
 .contact-card { background: var(--color-bg-alt); border-radius: var(--radius-md); padding: 2rem; margin-bottom: 1.5rem; }
 .contact-card h3 { font-size: 1.05rem; margin-bottom: 0.4rem; }
@@ -816,7 +828,7 @@ h1, h2, h3 { overflow-wrap: break-word; }
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: #93c5fd;
+  color: var(--color-on-dark-accent);
   margin-bottom: 1rem;
 }
 
@@ -875,7 +887,7 @@ h1, h2, h3 { overflow-wrap: break-word; }
    ========================================================================== */
 
 .solution-media--network {
-  background: radial-gradient(circle at 50% 45%, #0b2545 0%, #0b1220 72%);
+  background: radial-gradient(circle at 50% 45%, #0b2545 0%, var(--color-hero) 72%);
 }
 .solution-media--network svg {
   display: block;
@@ -889,8 +901,20 @@ h1, h2, h3 { overflow-wrap: break-word; }
 @keyframes jcpBreath  { 0%, 100% { transform: scale(1); }      50% { transform: scale(1.12); } }
 @keyframes jcpGlow    { 0%, 100% { opacity: .25; }             50% { opacity: .75; } }
 @keyframes jcpRipple  { 0% { transform: scale(.86); opacity: .5; } 100% { transform: scale(1.2); opacity: 0; } }
-@keyframes jcpHue     { 0%, 100% { stop-color: #22d3ee; }      50% { stop-color: #16a34a; } }
-@keyframes jcpHueEdge { 0%, 100% { stop-color: #9333ea; }      50% { stop-color: #3b82f6; } }
+@keyframes jcpHue     { 0%, 100% { stop-color: #22d3ee; }      50% { stop-color: var(--accent-green); } }
+@keyframes jcpHueEdge { 0%, 100% { stop-color: var(--accent-purple); }      50% { stop-color: #3b82f6; } }
+
+/* Animacao por classe; o atraso de cada elemento vem de .jcp-step-N (passo de .25s nas linhas, .4s nos brilhos e nos nodes) */
+.jcp-anim-dash      { animation: jcpDash 2.4s linear infinite; animation-delay: calc(var(--step, 0) * 0.25s); }
+.jcp-anim-ring-dash { animation: jcpRingDash 5s linear infinite; }
+.jcp-anim-spin      { animation: jcpSpin 24s linear infinite; }
+.jcp-anim-ripple    { animation: jcpRipple 3.2s ease-out infinite; }
+.jcp-anim-glow      { animation: jcpGlow 3.6s ease-in-out infinite; animation-delay: calc(var(--step, 0) * 0.4s); }
+.jcp-anim-breath    { animation: jcpBreath 3.6s ease-in-out infinite; animation-delay: calc(var(--step, 0) * 0.4s); }
+.jcp-anim-hue       { animation: jcpHue 6s ease-in-out infinite; }
+.jcp-anim-hue-edge  { animation: jcpHueEdge 6s ease-in-out infinite; }
+.jcp-step-1 { --step: 1; } .jcp-step-2 { --step: 2; } .jcp-step-3 { --step: 3; } .jcp-step-4 { --step: 4; }
+.jcp-step-5 { --step: 5; } .jcp-step-6 { --step: 6; } .jcp-step-7 { --step: 7; } .jcp-step-8 { --step: 8; }
 
 /* Os nodes escalam a partir do proprio centro, nao do canto do viewBox */
 .solution-media--network circle { transform-box: fill-box; transform-origin: center; }
@@ -903,8 +927,8 @@ h1, h2, h3 { overflow-wrap: break-word; }
 .solution-media--network .jcp-node:hover        { transform: scale(1.5); }
 .solution-media--network .jcp-node--blue:hover  { fill: #3b82f6; }
 .solution-media--network .jcp-node--cyan:hover  { fill: #22d3ee; }
-.solution-media--network .jcp-node--purple:hover{ fill: #9333ea; }
-.solution-media--network .jcp-node--green:hover { fill: #16a34a; }
+.solution-media--network .jcp-node--purple:hover{ fill: var(--accent-purple); }
+.solution-media--network .jcp-node--green:hover { fill: var(--accent-green); }
 
 @media (prefers-reduced-motion: reduce) {
   .solution-media--network * { animation: none !important; }
@@ -914,14 +938,6 @@ h1, h2, h3 { overflow-wrap: break-word; }
 /* ==========================================================================
    About page (redesign) — somente classes novas, escopo da pagina About
    ========================================================================== */
-
-:root {
-  --color-on-dark-muted: #cbd5e1;   /* texto secundario sobre fundo escuro (igual ao lead do hero) */
-  --accent-blue-strong: #1d4ed8;    /* azul AA (>= 4.5:1) para texto sobre #dbeafe */
-  --accent-green-strong: #15803d;   /* verde AA (4.57:1) para texto sobre #dcfce7 */
-  --accent-orange-strong: #c2410c;  /* laranja AA (4.52:1) para texto sobre #ffedd5 */
-  --color-on-dark-accent: #93c5fd;  /* eyebrow sobre fundo escuro (igual ao hero-eyebrow) */
-}
 
 /* Texto longo / alemao: quebra em vez de estourar a coluna */
 /* Hifenizacao so manual (&shy; em palavras longas conhecidas do DE) */
