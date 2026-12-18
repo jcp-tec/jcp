@@ -1,0 +1,70 @@
+{
+  "page": "team",
+  "lang": "en",
+  "width": 1280,
+  "medidos": 57,
+  "falhas": [],
+  "secoesEscuras": 23,
+  "piorEscura": [
+    {
+      "el": "div.quote-banner",
+      "text": "\"We are ready to take your business to t",
+      "section": "div.quote-banner",
+      "large": true,
+      "fs": 28,
+      "ratio": 4.84,
+      "bestRatio": 8.72,
+      "fg": "rgb(255,255,255)",
+      "bg": "rgb(49,108,223)",
+      "req": 3
+    },
+    {
+      "el": "p.cnpj",
+      "text": "CNPJ: 67.097.293/0001-48",
+      "section": "footer.site-footer",
+      "large": false,
+      "fs": 13.6,
+      "ratio": 4.84,
+      "bestRatio": 4.84,
+      "fg": "rgb(147,197,253)",
+      "bg": "rgb(30,64,175)",
+      "req": 4.5
+    },
+    {
+      "el": "div.footer-bottom",
+      "text": "© 2026 Just Code People. All rights rese",
+      "section": "footer.site-footer",
+      "large": false,
+      "fs": 13.6,
+      "ratio": 4.84,
+      "bestRatio": 4.84,
+      "fg": "rgb(147,197,253)",
+      "bg": "rgb(30,64,175)",
+      "req": 4.5
+    },
+    {
+      "el": "li",
+      "text": "✉️",
+      "section": "footer.site-footer",
+      "large": false,
+      "fs": 14.72,
+      "ratio": 5.87,
+      "bestRatio": 5.87,
+      "fg": "rgb(203,213,225)",
+      "bg": "rgb(30,64,175)",
+      "req": 4.5
+    },
+    {
+      "el": "a",
+      "text": "info@justcodepeople.com",
+      "section": "footer.site-footer",
+      "large": false,
+      "fs": 14.72,
+      "ratio": 5.87,
+      "bestRatio": 5.87,
+      "fg": "rgb(203,213,225)",
+      "bg": "rgb(30,64,175)",
+      "req": 4.5
+    }
+  ]
+}

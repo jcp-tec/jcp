@@ -1,0 +1,233 @@
+{
+  "page": "contact",
+  "lang": "pt",
+  "htmlLang": "pt-BR",
+  "title": "Fale Conosco | Just Code People",
+  "desc": "Pronto para começar seu projeto? Fale com a Just Code People hoje mesmo.",
+  "h1": [
+    "Fale Conosco"
+  ],
+  "headingSkips": [
+    "h1->h3"
+  ],
+  "landmarks": {
+    "main": 1,
+    "header": 1,
+    "nav": 1,
+    "footer": 1
+  },
+  "imgs": [],
+  "imgsSemAlt": 0,
+  "imgsAltVazio": 0,
+  "links": [
+    {
+      "text": "JCP Just Code PeopleSoluções Salesforce Especializadas",
+      "href": "index.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Início",
+      "href": "index.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Soluções",
+      "href": "solutions.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Time",
+      "href": "team.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Sobre Nós",
+      "href": "about.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Contato",
+      "href": "contact.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Começar",
+      "href": "contact.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "+49 157 54436602",
+      "href": "https://wa.me/4915754436602",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "info@justcodepeople.com",
+      "href": "mailto:info@justcodepeople.com",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "LinkedIn",
+      "href": "https://www.linkedin.com/company/just-code-people/",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": true,
+      "ariaLabel": "LinkedIn",
+      "title": null
+    },
+    {
+      "text": "Instagram",
+      "href": "https://www.instagram.com/just.code.people/",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": true,
+      "ariaLabel": "Instagram",
+      "title": null
+    },
+    {
+      "text": "JCP Just Code People",
+      "href": "index.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "info@justcodepeople.com",
+      "href": "mailto:info@justcodepeople.com",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "+49 157 54436602",
+      "href": "https://wa.me/4915754436602",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "www.justcodepeople.com",
+      "href": "https://www.justcodepeople.com",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "@just.code.people",
+      "href": "https://www.instagram.com/just.code.people/",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Just Code People",
+      "href": "https://www.linkedin.com/company/just-code-people/",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Política de Privacidade",
+      "href": "privacy.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Fale conosco pelo WhatsApp",
+      "href": "https://wa.me/4915754436602?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20as%20solu%C3%A7%C3%B5es%20Salesforce%20da%20Just%20Code%20People.",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "hasImgOnly": false,
+      "ariaLabel": "Fale conosco pelo WhatsApp",
+      "title": "Fale conosco pelo WhatsApp"
+    }
+  ],
+  "linksSemNome": 0,
+  "blank": [
+    {
+      "text": "Fale conosco pelo WhatsApp",
+      "href": "https://wa.me/4915754436602?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20as%20solu%C3%A7%C3%B5es%20Salesforce%20da%20Just%20Code%20People.",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "hasImgOnly": false,
+      "ariaLabel": "Fale conosco pelo WhatsApp",
+      "title": "Fale conosco pelo WhatsApp"
+    }
+  ],
+  "blankSemNoopener": [],
+  "externosSemTargetBlank": 5,
+  "formControlsSemLabel": [],
+  "scripts": [
+    {
+      "src": "assets/js/i18n.js?v=49f10d1a",
+      "defer": false,
+      "async": false,
+      "inHead": false
+    },
+    {
+      "src": "assets/js/main.js?v=d493c8ce",
+      "defer": false,
+      "async": false,
+      "inHead": false
+    }
+  ],
+  "linksGenericos": [],
+  "console": [],
+  "pageErrors": [],
+  "respostas4xx5xx": [],
+  "requisicoesFalhas": [],
+  "hostsRequisitados": [
+    "fonts.googleapis.com",
+    "fonts.gstatic.com"
+  ]
+}

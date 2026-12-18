@@ -1,0 +1,465 @@
+{
+  "page": "about",
+  "lang": "de",
+  "htmlLang": "de",
+  "title": "Über uns | Just Code People",
+  "desc": "Just Code People ist ein brasilianisches Technologieunternehmen mit Sitz in Curitiba, spezialisiert auf Salesforce-Lösungen und grenzenlos ausgerichtet.",
+  "h1": [
+    "Lernen Sie Just Code People kennen"
+  ],
+  "headingSkips": [
+    "h2->h4"
+  ],
+  "landmarks": {
+    "main": 1,
+    "header": 1,
+    "nav": 1,
+    "footer": 1
+  },
+  "imgs": [
+    {
+      "src": "assets/images/team/christian-michael-lemke.jpg",
+      "alt": "Christian Michael Lemke",
+      "hasWH": false,
+      "aspectCss": "1 / 1",
+      "loading": "lazy",
+      "fetchpriority": null,
+      "natW": 800,
+      "natH": 800,
+      "loaded": true,
+      "dispW": 316,
+      "dispH": 316,
+      "top": 1623,
+      "fit": "cover",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/team/wiliam-martins-aquino.jpg",
+      "alt": "Wiliam Martins Aquino",
+      "hasWH": false,
+      "aspectCss": "1 / 1",
+      "loading": "lazy",
+      "fetchpriority": null,
+      "natW": 800,
+      "natH": 800,
+      "loaded": true,
+      "dispW": 316,
+      "dispH": 316,
+      "top": 1623,
+      "fit": "cover",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/bilingual.jpg",
+      "alt": "Zwei Sprechblasen auf einem Schreibtisch, eine blaue mit „Hello“ und eine gelbe mit „Hallo!“, neben Notizbüchern und einer Kaffeetasse.",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": "lazy",
+      "fetchpriority": null,
+      "natW": 0,
+      "natH": 0,
+      "loaded": false,
+      "dispW": 538,
+      "dispH": 360,
+      "top": 2370,
+      "fit": "cover",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/hq/hq-01.jpg",
+      "alt": "Drei Barhocker aus Holz an einer Küchentheke, mit Glasschiebetüren zum Garten.",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": null,
+      "fetchpriority": null,
+      "natW": 1600,
+      "natH": 1067,
+      "loaded": true,
+      "dispW": 538,
+      "dispH": 359,
+      "top": 2991,
+      "fit": "cover",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/hq/hq-02.jpg",
+      "alt": "Ein Laptop auf einem Beistelltisch neben einem schwarzen geflochtenen Sessel und Topfpflanzen auf der Terrasse.",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": "lazy",
+      "fetchpriority": null,
+      "natW": 0,
+      "natH": 0,
+      "loaded": false,
+      "dispW": 538,
+      "dispH": 359,
+      "top": 2991,
+      "fit": "cover",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/hq/hq-03.jpg",
+      "alt": "Terrasse mit schwarzem Sessel, Beistelltisch und Topfpflanzen neben einem Glasgeländer.",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": "lazy",
+      "fetchpriority": null,
+      "natW": 0,
+      "natH": 0,
+      "loaded": false,
+      "dispW": 538,
+      "dispH": 359,
+      "top": 2991,
+      "fit": "cover",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/hq/hq-04.jpg",
+      "alt": "Lounge-Bereich mit beigem Sofa, einem kleinen weißen Beistelltisch und einer strukturierten grauen Wand.",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": "lazy",
+      "fetchpriority": null,
+      "natW": 0,
+      "natH": 0,
+      "loaded": false,
+      "dispW": 538,
+      "dispH": 359,
+      "top": 2991,
+      "fit": "cover",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/hq/hq-05.jpg",
+      "alt": "Holzlamellen und eine Steintreppe, die zum Lounge-Bereich führt.",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": "lazy",
+      "fetchpriority": null,
+      "natW": 0,
+      "natH": 0,
+      "loaded": false,
+      "dispW": 538,
+      "dispH": 359,
+      "top": 2991,
+      "fit": "cover",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/hq/hq-06.jpg",
+      "alt": "Steintreppe mit Holzlamellen neben einem Raum mit Glaswänden und einem Sessel.",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": "lazy",
+      "fetchpriority": null,
+      "natW": 0,
+      "natH": 0,
+      "loaded": false,
+      "dispW": 538,
+      "dispH": 359,
+      "top": 2991,
+      "fit": "cover",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/team/christian-michael-lemke.jpg",
+      "alt": "Christian Michael Lemke",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": "lazy",
+      "fetchpriority": null,
+      "natW": 800,
+      "natH": 800,
+      "loaded": false,
+      "dispW": 160,
+      "dispH": 160,
+      "top": 3800,
+      "fit": "cover",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/team/wiliam-martins-aquino.jpg",
+      "alt": "Wiliam Martins Aquino",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": "lazy",
+      "fetchpriority": null,
+      "natW": 800,
+      "natH": 800,
+      "loaded": false,
+      "dispW": 160,
+      "dispH": 160,
+      "top": 3800,
+      "fit": "cover",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/team/ronald-roderjan.jpg",
+      "alt": "Ronald Roderjan",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": "lazy",
+      "fetchpriority": null,
+      "natW": 0,
+      "natH": 0,
+      "loaded": false,
+      "dispW": 160,
+      "dispH": 160,
+      "top": 3800,
+      "fit": "cover",
+      "srcset": false
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1594810205183-18a8b0ce6c13?auto=format&fit=crop&w=900&q=",
+      "alt": "Europäische Union",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": "lazy",
+      "fetchpriority": null,
+      "natW": 0,
+      "natH": 0,
+      "loaded": false,
+      "dispW": 538,
+      "dispH": 360,
+      "top": 6086,
+      "fit": "cover",
+      "srcset": false
+    }
+  ],
+  "imgsSemAlt": 0,
+  "imgsAltVazio": 0,
+  "links": [
+    {
+      "text": "JCP Just Code PeopleSpezialisierte Salesforce-Lösungen",
+      "href": "index.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Startseite",
+      "href": "index.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Lösungen",
+      "href": "solutions.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Team",
+      "href": "team.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Über uns",
+      "href": "about.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Kontakt",
+      "href": "contact.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Jetzt starten",
+      "href": "contact.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Mehr erfahren →",
+      "href": "solutions.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Mehr erfahren →",
+      "href": "solutions.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Mehr erfahren →",
+      "href": "solutions.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Mehr erfahren →",
+      "href": "solutions.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "DEV Funktions­entwicklung Entwicklung von Funktionen, Anpass",
+      "href": "solutions.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Sprechen Sie mit unserem Team",
+      "href": "contact.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "JCP Just Code People",
+      "href": "index.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "info@justcodepeople.com",
+      "href": "mailto:info@justcodepeople.com",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "+49 157 54436602",
+      "href": "https://wa.me/4915754436602",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "www.justcodepeople.com",
+      "href": "https://www.justcodepeople.com",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "@just.code.people",
+      "href": "https://www.instagram.com/just.code.people/",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Just Code People",
+      "href": "https://www.linkedin.com/company/just-code-people/",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Datenschutzerklärung",
+      "href": "privacy.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Schreiben Sie uns per WhatsApp",
+      "href": "https://wa.me/4915754436602?text=Hallo!%20Ich%20m%C3%B6chte%20mehr%20%C3%BCber%20die%20Salesforce-L%C3%B6sungen%20von%20Just%20Code%20People%20erfahren.",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "hasImgOnly": false,
+      "ariaLabel": "Schreiben Sie uns per WhatsApp",
+      "title": "Schreiben Sie uns per WhatsApp"
+    }
+  ],
+  "linksSemNome": 0,
+  "blank": [
+    {
+      "text": "Schreiben Sie uns per WhatsApp",
+      "href": "https://wa.me/4915754436602?text=Hallo!%20Ich%20m%C3%B6chte%20mehr%20%C3%BCber%20die%20Salesforce-L%C3%B6sungen%20von%20Just%20Code%20People%20erfahren.",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "hasImgOnly": false,
+      "ariaLabel": "Schreiben Sie uns per WhatsApp",
+      "title": "Schreiben Sie uns per WhatsApp"
+    }
+  ],
+  "blankSemNoopener": [],
+  "externosSemTargetBlank": 3,
+  "formControlsSemLabel": [],
+  "scripts": [
+    {
+      "src": "assets/js/i18n.js?v=49f10d1a",
+      "defer": false,
+      "async": false,
+      "inHead": false
+    },
+    {
+      "src": "assets/js/main.js?v=d493c8ce",
+      "defer": false,
+      "async": false,
+      "inHead": false
+    }
+  ],
+  "linksGenericos": [
+    "Mehr erfahren → -> solutions.html",
+    "Mehr erfahren → -> solutions.html",
+    "Mehr erfahren → -> solutions.html",
+    "Mehr erfahren → -> solutions.html"
+  ],
+  "console": [],
+  "pageErrors": [],
+  "respostas4xx5xx": [],
+  "requisicoesFalhas": [],
+  "hostsRequisitados": [
+    "fonts.googleapis.com",
+    "fonts.gstatic.com"
+  ]
+}

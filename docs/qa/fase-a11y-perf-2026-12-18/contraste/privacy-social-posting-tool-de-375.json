@@ -1,0 +1,70 @@
+{
+  "page": "privacy-social-posting-tool",
+  "lang": "de",
+  "width": 375,
+  "medidos": 81,
+  "falhas": [],
+  "secoesEscuras": 22,
+  "piorEscura": [
+    {
+      "el": "p.cnpj",
+      "text": "CNPJ: 67.097.293/0001-48",
+      "section": "footer.site-footer",
+      "large": false,
+      "fs": 13.6,
+      "ratio": 4.84,
+      "bestRatio": 4.84,
+      "fg": "rgb(147,197,253)",
+      "bg": "rgb(30,64,175)",
+      "req": 4.5
+    },
+    {
+      "el": "div.footer-bottom",
+      "text": "© 2026 Just Code People. Alle Rechte vor",
+      "section": "footer.site-footer",
+      "large": false,
+      "fs": 13.6,
+      "ratio": 4.84,
+      "bestRatio": 4.84,
+      "fg": "rgb(147,197,253)",
+      "bg": "rgb(30,64,175)",
+      "req": 4.5
+    },
+    {
+      "el": "li",
+      "text": "✉️",
+      "section": "footer.site-footer",
+      "large": false,
+      "fs": 14.72,
+      "ratio": 5.87,
+      "bestRatio": 5.87,
+      "fg": "rgb(203,213,225)",
+      "bg": "rgb(30,64,175)",
+      "req": 4.5
+    },
+    {
+      "el": "a",
+      "text": "info@justcodepeople.com",
+      "section": "footer.site-footer",
+      "large": false,
+      "fs": 14.72,
+      "ratio": 5.87,
+      "bestRatio": 5.87,
+      "fg": "rgb(203,213,225)",
+      "bg": "rgb(30,64,175)",
+      "req": 4.5
+    },
+    {
+      "el": "li",
+      "text": "📞",
+      "section": "footer.site-footer",
+      "large": false,
+      "fs": 14.72,
+      "ratio": 5.87,
+      "bestRatio": 5.87,
+      "fg": "rgb(203,213,225)",
+      "bg": "rgb(30,64,175)",
+      "req": 4.5
+    }
+  ]
+}

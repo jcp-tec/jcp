@@ -1,0 +1,402 @@
+{
+  "375-en": {
+    "fechado": [
+      {
+        "el": "a.btn-link",
+        "text": "+49 157 54436602",
+        "w": 147.8,
+        "h": 20,
+        "inline": false,
+        "below24": true
+      },
+      {
+        "el": "a.btn-link",
+        "text": "info@justcodepeople.com",
+        "w": 203.7,
+        "h": 20,
+        "inline": false,
+        "below24": true
+      }
+    ],
+    "menuAberto": [
+      {
+        "el": "a.btn-link",
+        "text": "+49 157 54436602",
+        "w": 147.8,
+        "h": 20,
+        "inline": false,
+        "below24": true
+      },
+      {
+        "el": "a.btn-link",
+        "text": "info@justcodepeople.com",
+        "w": 203.7,
+        "h": 20,
+        "inline": false,
+        "below24": true
+      }
+    ],
+    "idiomaAberto": [
+      {
+        "el": "li",
+        "text": "🇺🇸 English",
+        "w": 176.8,
+        "h": 39.4,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "li",
+        "text": "🇧🇷 Português (BR)",
+        "w": 176.8,
+        "h": 39.4,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "li",
+        "text": "🇩🇪 Deutsch",
+        "w": 176.8,
+        "h": 39.4,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "a.btn-link",
+        "text": "+49 157 54436602",
+        "w": 147.8,
+        "h": 20,
+        "inline": false,
+        "below24": true
+      },
+      {
+        "el": "a.btn-link",
+        "text": "info@justcodepeople.com",
+        "w": 203.7,
+        "h": 20,
+        "inline": false,
+        "below24": true
+      }
+    ]
+  },
+  "375-de": {
+    "fechado": [
+      {
+        "el": "a.btn-link",
+        "text": "+49 157 54436602",
+        "w": 147.8,
+        "h": 20,
+        "inline": false,
+        "below24": true
+      },
+      {
+        "el": "a.btn-link",
+        "text": "info@justcodepeople.com",
+        "w": 203.7,
+        "h": 20,
+        "inline": false,
+        "below24": true
+      }
+    ],
+    "menuAberto": [
+      {
+        "el": "a.btn-link",
+        "text": "+49 157 54436602",
+        "w": 147.8,
+        "h": 20,
+        "inline": false,
+        "below24": true
+      },
+      {
+        "el": "a.btn-link",
+        "text": "info@justcodepeople.com",
+        "w": 203.7,
+        "h": 20,
+        "inline": false,
+        "below24": true
+      }
+    ],
+    "idiomaAberto": [
+      {
+        "el": "li",
+        "text": "🇺🇸 English",
+        "w": 176.8,
+        "h": 39.4,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "li",
+        "text": "🇧🇷 Português (BR)",
+        "w": 176.8,
+        "h": 39.4,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "li",
+        "text": "🇩🇪 Deutsch",
+        "w": 176.8,
+        "h": 39.4,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "a.btn-link",
+        "text": "+49 157 54436602",
+        "w": 147.8,
+        "h": 20,
+        "inline": false,
+        "below24": true
+      },
+      {
+        "el": "a.btn-link",
+        "text": "info@justcodepeople.com",
+        "w": 203.7,
+        "h": 20,
+        "inline": false,
+        "below24": true
+      }
+    ]
+  },
+  "414-en": {
+    "fechado": [
+      {
+        "el": "a.btn-link",
+        "text": "+49 157 54436602",
+        "w": 147.8,
+        "h": 20,
+        "inline": false,
+        "below24": true
+      },
+      {
+        "el": "a.btn-link",
+        "text": "info@justcodepeople.com",
+        "w": 203.7,
+        "h": 20,
+        "inline": false,
+        "below24": true
+      }
+    ],
+    "menuAberto": [
+      {
+        "el": "a.btn-link",
+        "text": "+49 157 54436602",
+        "w": 147.8,
+        "h": 20,
+        "inline": false,
+        "below24": true
+      },
+      {
+        "el": "a.btn-link",
+        "text": "info@justcodepeople.com",
+        "w": 203.7,
+        "h": 20,
+        "inline": false,
+        "below24": true
+      }
+    ],
+    "idiomaAberto": [
+      {
+        "el": "li",
+        "text": "🇺🇸 English",
+        "w": 176.8,
+        "h": 39.4,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "li",
+        "text": "🇧🇷 Português (BR)",
+        "w": 176.8,
+        "h": 39.4,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "li",
+        "text": "🇩🇪 Deutsch",
+        "w": 176.8,
+        "h": 39.4,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "a.btn-link",
+        "text": "+49 157 54436602",
+        "w": 147.8,
+        "h": 20,
+        "inline": false,
+        "below24": true
+      },
+      {
+        "el": "a.btn-link",
+        "text": "info@justcodepeople.com",
+        "w": 203.7,
+        "h": 20,
+        "inline": false,
+        "below24": true
+      }
+    ]
+  },
+  "768-en": {
+    "fechado": [
+      {
+        "el": "a.btn-link",
+        "text": "+49 157 54436602",
+        "w": 147.8,
+        "h": 20,
+        "inline": false,
+        "below24": true
+      },
+      {
+        "el": "a.btn-link",
+        "text": "info@justcodepeople.com",
+        "w": 203.7,
+        "h": 20,
+        "inline": false,
+        "below24": true
+      }
+    ],
+    "menuAberto": [
+      {
+        "el": "a.btn-link",
+        "text": "+49 157 54436602",
+        "w": 147.8,
+        "h": 20,
+        "inline": false,
+        "below24": true
+      },
+      {
+        "el": "a.btn-link",
+        "text": "info@justcodepeople.com",
+        "w": 203.7,
+        "h": 20,
+        "inline": false,
+        "below24": true
+      }
+    ],
+    "idiomaAberto": [
+      {
+        "el": "li",
+        "text": "🇺🇸 English",
+        "w": 176.8,
+        "h": 39.4,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "li",
+        "text": "🇧🇷 Português (BR)",
+        "w": 176.8,
+        "h": 39.4,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "li",
+        "text": "🇩🇪 Deutsch",
+        "w": 176.8,
+        "h": 39.4,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "a.btn-link",
+        "text": "+49 157 54436602",
+        "w": 147.8,
+        "h": 20,
+        "inline": false,
+        "below24": true
+      },
+      {
+        "el": "a.btn-link",
+        "text": "info@justcodepeople.com",
+        "w": 203.7,
+        "h": 20,
+        "inline": false,
+        "below24": true
+      }
+    ]
+  },
+  "960-en": {
+    "fechado": [
+      {
+        "el": "a.btn-link",
+        "text": "+49 157 54436602",
+        "w": 147.8,
+        "h": 20,
+        "inline": false,
+        "below24": true
+      },
+      {
+        "el": "a.btn-link",
+        "text": "info@justcodepeople.com",
+        "w": 203.7,
+        "h": 20,
+        "inline": false,
+        "below24": true
+      }
+    ],
+    "menuAberto": [
+      {
+        "el": "a.btn-link",
+        "text": "+49 157 54436602",
+        "w": 147.8,
+        "h": 20,
+        "inline": false,
+        "below24": true
+      },
+      {
+        "el": "a.btn-link",
+        "text": "info@justcodepeople.com",
+        "w": 203.7,
+        "h": 20,
+        "inline": false,
+        "below24": true
+      }
+    ],
+    "idiomaAberto": [
+      {
+        "el": "li",
+        "text": "🇺🇸 English",
+        "w": 176.8,
+        "h": 39.4,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "li",
+        "text": "🇧🇷 Português (BR)",
+        "w": 176.8,
+        "h": 39.4,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "li",
+        "text": "🇩🇪 Deutsch",
+        "w": 176.8,
+        "h": 39.4,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "a.btn-link",
+        "text": "+49 157 54436602",
+        "w": 147.8,
+        "h": 20,
+        "inline": false,
+        "below24": true
+      },
+      {
+        "el": "a.btn-link",
+        "text": "info@justcodepeople.com",
+        "w": 203.7,
+        "h": 20,
+        "inline": false,
+        "below24": true
+      }
+    ]
+  }
+}

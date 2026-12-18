@@ -1,0 +1,287 @@
+{
+  "page": "privacy",
+  "lang": "en",
+  "htmlLang": "en",
+  "title": "Privacy Policy | Just Code People",
+  "desc": "How Just Code People handles personal data on this website, and links to our specific privacy policies.",
+  "h1": [
+    "Privacy Policy"
+  ],
+  "headingSkips": [
+    "h2->h4"
+  ],
+  "landmarks": {
+    "main": 1,
+    "header": 1,
+    "nav": 2,
+    "footer": 1
+  },
+  "imgs": [],
+  "imgsSemAlt": 0,
+  "imgsAltVazio": 0,
+  "links": [
+    {
+      "text": "JCP Just Code PeopleSpecialized Salesforce Solutions",
+      "href": "index.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Home",
+      "href": "index.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Solutions",
+      "href": "solutions.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Team",
+      "href": "team.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "About Us",
+      "href": "about.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Contact",
+      "href": "contact.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Get Started",
+      "href": "contact.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "1. Who we are and how to contact us",
+      "href": "#quem-somos",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "2. Data we collect and how",
+      "href": "#dados-coletados",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "3. Why we use data, and the legal basis",
+      "href": "#finalidades-bases-legais",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "4. Who we share data with, and international transfers",
+      "href": "#compartilhamento",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "5. Cookies and local storage",
+      "href": "#cookies",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "6. How long we keep data, and security",
+      "href": "#retencao",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "7. Your rights",
+      "href": "#direitos-do-titular",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "8. Children, changes and dates",
+      "href": "#atualizacoes",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "9. Specific policies",
+      "href": "#politicas-especificas",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Social Posting Tool",
+      "href": "privacy-social-posting-tool.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "JCP Just Code People",
+      "href": "index.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "info@justcodepeople.com",
+      "href": "mailto:info@justcodepeople.com",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "+49 157 54436602",
+      "href": "https://wa.me/4915754436602",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "www.justcodepeople.com",
+      "href": "https://www.justcodepeople.com",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "@just.code.people",
+      "href": "https://www.instagram.com/just.code.people/",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Just Code People",
+      "href": "https://www.linkedin.com/company/just-code-people/",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Privacy Policy",
+      "href": "privacy.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Chat with us on WhatsApp",
+      "href": "https://wa.me/4915754436602?text=Hello!%20I%20would%20like%20to%20know%20more%20about%20Just%20Code%20People's%20Salesforce%20solutions.",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "hasImgOnly": false,
+      "ariaLabel": "Chat with us on WhatsApp",
+      "title": "Chat with us on WhatsApp"
+    }
+  ],
+  "linksSemNome": 0,
+  "blank": [
+    {
+      "text": "Chat with us on WhatsApp",
+      "href": "https://wa.me/4915754436602?text=Hello!%20I%20would%20like%20to%20know%20more%20about%20Just%20Code%20People's%20Salesforce%20solutions.",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "hasImgOnly": false,
+      "ariaLabel": "Chat with us on WhatsApp",
+      "title": "Chat with us on WhatsApp"
+    }
+  ],
+  "blankSemNoopener": [],
+  "externosSemTargetBlank": 3,
+  "formControlsSemLabel": [],
+  "scripts": [
+    {
+      "src": "assets/js/i18n.js?v=49f10d1a",
+      "defer": false,
+      "async": false,
+      "inHead": false
+    },
+    {
+      "src": "assets/js/main.js?v=d493c8ce",
+      "defer": false,
+      "async": false,
+      "inHead": false
+    }
+  ],
+  "linksGenericos": [],
+  "console": [],
+  "pageErrors": [],
+  "respostas4xx5xx": [],
+  "requisicoesFalhas": [],
+  "hostsRequisitados": [
+    "fonts.googleapis.com",
+    "fonts.gstatic.com"
+  ]
+}

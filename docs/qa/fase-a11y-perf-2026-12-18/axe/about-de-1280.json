@@ -1,0 +1,339 @@
+{
+  "page": "about",
+  "lang": "de",
+  "width": 1280,
+  "state": "padrao",
+  "axeVersion": "4.14.1",
+  "url": "http://127.0.0.1:4173/about.html",
+  "violations": [
+    {
+      "id": "aria-allowed-role",
+      "impact": "minor",
+      "help": "ARIA role should be appropriate for the element",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=playwright",
+      "tags": [
+        "best-practice"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "figure[aria-label=\"1 / 6\"]"
+          ],
+          "html": "<figure class=\"carousel-slide\" role=\"group\" aria-label=\"1 / 6\" aria-hidden=\"false\">",
+          "summary": "Fix any of the following:\n  ARIA role group is not allowed for given element"
+        }
+      ]
+    },
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+      "tags": [
+        "wcag2aa",
+        "wcag143"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".whatsapp-float-label"
+          ],
+          "html": "<span class=\"whatsapp-float-label\" translate=\"no\">WhatsApp</span>",
+          "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.13 (foreground color: #ffffff, background color: #128c7e, font size: 11.4pt (15.2px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "data": {
+            "contrastRatio": 4.13,
+            "fg": "#ffffff",
+            "bg": "#128c7e",
+            "expected": "4.5:1",
+            "fontSize": "11.4pt (15.2px)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "heading-order",
+      "impact": "moderate",
+      "help": "Heading levels should only increase by one",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=playwright",
+      "tags": [
+        "best-practice"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "div:nth-child(2) > h4"
+          ],
+          "html": "<h4>Kontaktinformationen</h4>",
+          "summary": "Fix any of the following:\n  Heading order invalid",
+          "data": null
+        }
+      ]
+    },
+    {
+      "id": "label-content-name-mismatch",
+      "impact": "serious",
+      "help": "Elements must have their visible text as part of their accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+      "tags": [
+        "wcag21a",
+        "wcag253"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".lang-switch"
+          ],
+          "html": "<button class=\"lang-switch\" type=\"button\" aria-haspopup=\"listbox\" aria-expanded=\"false\" aria-label=\"Language / Idioma / Sprache\"><span>🇩🇪 DE</span><span class=\"lang-caret\" aria-hidden=\"true\">▾</span></button>",
+          "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name",
+          "data": null
+        }
+      ]
+    },
+    {
+      "id": "region",
+      "impact": "moderate",
+      "help": "All page content should be contained by landmarks",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=playwright",
+      "tags": [
+        "best-practice"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".whatsapp-float"
+          ],
+          "html": "<a class=\"whatsapp-float\" href=\"https://wa.me/491575...\" data-wa-number=\"4915754436602\" data-wa-text=\"Hello! I would like ...\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Schreiben Sie uns pe...\" title=\"Schreib",
+          "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        }
+      ]
+    }
+  ],
+  "incomplete": [
+    {
+      "id": "aria-allowed-role",
+      "impact": "minor",
+      "help": "ARIA role should be appropriate for the element",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=playwright",
+      "tags": [
+        "best-practice"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "figure[aria-label=\"2 / 6\"]"
+          ],
+          "html": "<figure class=\"carousel-slide\" role=\"group\" aria-label=\"2 / 6\" aria-hidden=\"true\">",
+          "summary": "Fix any of the following:\n  ARIA role group must be removed when the element is made visible, as it is not allowed for the element"
+        },
+        {
+          "target": [
+            "figure[aria-label=\"3 / 6\"]"
+          ],
+          "html": "<figure class=\"carousel-slide\" role=\"group\" aria-label=\"3 / 6\" aria-hidden=\"true\">",
+          "summary": "Fix any of the following:\n  ARIA role group must be removed when the element is made visible, as it is not allowed for the element"
+        },
+        {
+          "target": [
+            "figure[aria-label=\"4 / 6\"]"
+          ],
+          "html": "<figure class=\"carousel-slide\" role=\"group\" aria-label=\"4 / 6\" aria-hidden=\"true\">",
+          "summary": "Fix any of the following:\n  ARIA role group must be removed when the element is made visible, as it is not allowed for the element"
+        },
+        {
+          "target": [
+            "figure[aria-label=\"5 / 6\"]"
+          ],
+          "html": "<figure class=\"carousel-slide\" role=\"group\" aria-label=\"5 / 6\" aria-hidden=\"true\">",
+          "summary": "Fix any of the following:\n  ARIA role group must be removed when the element is made visible, as it is not allowed for the element"
+        },
+        {
+          "target": [
+            "figure[aria-label=\"6 / 6\"]"
+          ],
+          "html": "<figure class=\"carousel-slide\" role=\"group\" aria-label=\"6 / 6\" aria-hidden=\"true\">",
+          "summary": "Fix any of the following:\n  ARIA role group must be removed when the element is made visible, as it is not allowed for the element"
+        }
+      ]
+    },
+    {
+      "id": "aria-prohibited-attr",
+      "impact": "serious",
+      "help": "Elements must only use permitted ARIA attributes",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=playwright",
+      "tags": [
+        "wcag2a",
+        "wcag412"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".carousel-dots"
+          ],
+          "html": "<div class=\"carousel-dots\" aria-label=\"Foto auswählen\">",
+          "summary": "Fix all of the following:\n  aria-label attribute is not well supported on \"div\" elements with no valid role attribute."
+        }
+      ]
+    },
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+      "tags": [
+        "wcag2aa",
+        "wcag143"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".header-inner > .logo[href=\"index.html\"] > .logo-text > strong"
+          ],
+          "html": "<strong>Just Code People</strong>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "target": [
+            "small"
+          ],
+          "html": "<small>Spezialisierte Salesforce-Lösungen</small>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "target": [
+            "nav > a[href=\"index.html\"]"
+          ],
+          "html": "<a href=\"index.html\">Startseite</a>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "target": [
+            "nav > a[href$=\"solutions.html\"]"
+          ],
+          "html": "<a href=\"solutions.html\">Lösungen</a>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "target": [
+            "a[href$=\"team.html\"]"
+          ],
+          "html": "<a href=\"team.html\">Team</a>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "target": [
+            ".active"
+          ],
+          "html": "<a href=\"about.html\" class=\"active\">Über uns</a>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "target": [
+            ".lang-caret"
+          ],
+          "html": "<span class=\"lang-caret\" aria-hidden=\"true\">▾</span>",
+          "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+        },
+        {
+          "target": [
+            ".hero-eyebrow"
+          ],
+          "html": "<span class=\"hero-eyebrow\">Über uns</span>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "target": [
+            "h1"
+          ],
+          "html": "<h1>Lernen Sie Just Code People kennen</h1>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "target": [
+            ".lead"
+          ],
+          "html": "<p class=\"lead\">Brasilianisches Technologieunternehmen, spezialisiert auf Salesforce und grenzenlos ausgerichtet.</p>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "target": [
+            ".about-copy:nth-child(2) > p:nth-child(1)"
+          ],
+          "html": "<p>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "target": [
+            "figure[aria-label=\"1 / 6\"] > figcaption > strong"
+          ],
+          "html": "<strong>Offene Küchentheke</strong>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "target": [
+            "figure[aria-label=\"2 / 6\"] > figcaption > strong"
+          ],
+          "html": "<strong>Arbeitsecke auf der Terrasse</strong>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "target": [
+            "figure[aria-label=\"3 / 6\"] > figcaption > strong"
+          ],
+          "html": "<strong>Terrasse</strong>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "target": [
+            "figure[aria-label=\"4 / 6\"] > figcaption > strong"
+          ],
+          "html": "<strong>Lounge-Bereich</strong>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "target": [
+            "figure[aria-label=\"5 / 6\"] > figcaption > strong"
+          ],
+          "html": "<strong>Treppe</strong>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "target": [
+            "figure[aria-label=\"6 / 6\"] > figcaption > strong"
+          ],
+          "html": "<strong>Treppe und Glas</strong>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "target": [
+            ".container > .eyebrow"
+          ],
+          "html": "<span class=\"eyebrow\">Unser Versprechen an Sie</span>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "target": [
+            ".container > h2"
+          ],
+          "html": "<h2>Ihre Heraus­forderung ist der Ausgangspunkt. Die Lösung entsteht gemeinsam.</h2>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "target": [
+            ".cta-band > .container > p"
+          ],
+          "html": "<p>Unser Versprechen ist Technologie mit Sinn, transparente Kommunikation und Liebe zur Qualität – Lösungen, die zur Effizienz und zum Wachstum Ihres Unternehmens beitragen.</p>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "target": [
+            ".btn"
+          ],
+          "html": "<a href=\"contact.html\" class=\"btn btn-white\">Sprechen Sie mit unserem Team</a>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        }
+      ]
+    }
+  ],
+  "passes": 40,
+  "inapplicable": 50
+}

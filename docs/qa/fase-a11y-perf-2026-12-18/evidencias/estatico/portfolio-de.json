@@ -1,0 +1,479 @@
+{
+  "page": "portfolio",
+  "lang": "de",
+  "htmlLang": "de",
+  "title": "Portfolio | Just Code People",
+  "desc": "Referenzprojekte von Unternehmen, mit denen Just Code People zusammengearbeitet hat.",
+  "h1": [
+    "Unsere Referenzprojekte"
+  ],
+  "headingSkips": [
+    "h1->h3",
+    "h2->h4"
+  ],
+  "landmarks": {
+    "main": 1,
+    "header": 1,
+    "nav": 1,
+    "footer": 1
+  },
+  "imgs": [
+    {
+      "src": "assets/images/projects/previews/ohland-botanica-1.webp",
+      "alt": "Startseite von Ohland Botânica mit einem Banner zu saisonalen Blumenarrangements",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": null,
+      "fetchpriority": null,
+      "natW": 1200,
+      "natH": 675,
+      "loaded": true,
+      "dispW": 299,
+      "dispH": 187,
+      "top": 734,
+      "fit": "cover",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/projects/previews/ohland-botanica-2.webp",
+      "alt": "Pflanzenseite von Ohland Botânica mit Topfpflanzen und Tischdekorationen",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": "lazy",
+      "fetchpriority": null,
+      "natW": 1200,
+      "natH": 675,
+      "loaded": true,
+      "dispW": 299,
+      "dispH": 187,
+      "top": 734,
+      "fit": "cover",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/projects/previews/ohland-botanica-3.webp",
+      "alt": "Produktseite von Ohland Botânica für einen Philodendron im Keramiktopf",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": "lazy",
+      "fetchpriority": null,
+      "natW": 1200,
+      "natH": 675,
+      "loaded": true,
+      "dispW": 299,
+      "dispH": 187,
+      "top": 734,
+      "fit": "cover",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/projects/previews/ohland-botanica-4.webp",
+      "alt": "Landschaftsgestaltungs-Seite von Ohland Botânica mit einer Glasvase voller roter Blumen",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": "lazy",
+      "fetchpriority": null,
+      "natW": 1200,
+      "natH": 675,
+      "loaded": true,
+      "dispW": 299,
+      "dispH": 187,
+      "top": 734,
+      "fit": "cover",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/projects/ohland-botanica-crop.png",
+      "alt": "Logo von Ohland Botânica",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": "lazy",
+      "fetchpriority": null,
+      "natW": 1078,
+      "natH": 1058,
+      "loaded": true,
+      "dispW": 64,
+      "dispH": 64,
+      "top": 889,
+      "fit": "contain",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/projects/previews/maria-cafareli-1.webp",
+      "alt": "Startseite von Maria Cafareli Cerâmica mit einem Keramikkrug und einer Schale auf einem Tisch",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": null,
+      "fetchpriority": null,
+      "natW": 1200,
+      "natH": 675,
+      "loaded": true,
+      "dispW": 299,
+      "dispH": 187,
+      "top": 734,
+      "fit": "cover",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/projects/previews/maria-cafareli-2.webp",
+      "alt": "Shopseite von Maria Cafareli Cerâmica mit Kategoriefiltern und Keramikvasen",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": "lazy",
+      "fetchpriority": null,
+      "natW": 1200,
+      "natH": 675,
+      "loaded": true,
+      "dispW": 299,
+      "dispH": 187,
+      "top": 734,
+      "fit": "cover",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/projects/previews/maria-cafareli-3.webp",
+      "alt": "Produktseite von Maria Cafareli Cerâmica für die Vase Lotus G",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": "lazy",
+      "fetchpriority": null,
+      "natW": 1200,
+      "natH": 675,
+      "loaded": true,
+      "dispW": 299,
+      "dispH": 187,
+      "top": 734,
+      "fit": "cover",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/projects/maria-cafareli.jpg",
+      "alt": "Logo von Maria Cafareli Cerâmica",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": "lazy",
+      "fetchpriority": null,
+      "natW": 500,
+      "natH": 500,
+      "loaded": true,
+      "dispW": 64,
+      "dispH": 64,
+      "top": 889,
+      "fit": "cover",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/projects/previews/crm-change-1.webp",
+      "alt": "Startseite von CRM Change mit der Überschrift, ein CRM-Projekt vor der Anbieterauswahl zu beginnen",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": null,
+      "fetchpriority": null,
+      "natW": 1200,
+      "natH": 675,
+      "loaded": true,
+      "dispW": 299,
+      "dispH": 187,
+      "top": 734,
+      "fit": "cover",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/projects/previews/crm-change-2.webp",
+      "alt": "Leistungsbereich von CRM Change mit drei Readiness-Check-Paketen",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": "lazy",
+      "fetchpriority": null,
+      "natW": 1200,
+      "natH": 675,
+      "loaded": true,
+      "dispW": 299,
+      "dispH": 187,
+      "top": 734,
+      "fit": "cover",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/projects/previews/crm-change-3.webp",
+      "alt": "Bereich von CRM Change mit drei Gründen für die Zusammenarbeit",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": "lazy",
+      "fetchpriority": null,
+      "natW": 1200,
+      "natH": 675,
+      "loaded": true,
+      "dispW": 299,
+      "dispH": 187,
+      "top": 734,
+      "fit": "cover",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/projects/crm-change-badge.svg",
+      "alt": "Logo von CRM Change",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": "lazy",
+      "fetchpriority": null,
+      "natW": 96,
+      "natH": 96,
+      "loaded": true,
+      "dispW": 64,
+      "dispH": 64,
+      "top": 889,
+      "fit": "contain",
+      "srcset": false
+    }
+  ],
+  "imgsSemAlt": 0,
+  "imgsAltVazio": 0,
+  "links": [
+    {
+      "text": "JCP Just Code PeopleSpezialisierte Salesforce-Lösungen",
+      "href": "index.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Startseite",
+      "href": "index.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Lösungen",
+      "href": "solutions.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Team",
+      "href": "team.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Über uns",
+      "href": "about.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Kontakt",
+      "href": "contact.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Jetzt starten",
+      "href": "contact.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Website besuchen ↗",
+      "href": "https://www.ohlandbotanica.com/",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Website besuchen ↗",
+      "href": "https://mariacafareli.com.br/",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Website besuchen ↗",
+      "href": "https://crm.justcodepeople.com/",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "← Zurück zur Startseite",
+      "href": "index.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Kontakt",
+      "href": "contact.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "JCP Just Code People",
+      "href": "index.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "info@justcodepeople.com",
+      "href": "mailto:info@justcodepeople.com",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "+49 157 54436602",
+      "href": "https://wa.me/4915754436602",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "www.justcodepeople.com",
+      "href": "https://www.justcodepeople.com",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "@just.code.people",
+      "href": "https://www.instagram.com/just.code.people/",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Just Code People",
+      "href": "https://www.linkedin.com/company/just-code-people/",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Datenschutzerklärung",
+      "href": "privacy.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Schreiben Sie uns per WhatsApp",
+      "href": "https://wa.me/4915754436602?text=Hallo!%20Ich%20m%C3%B6chte%20mehr%20%C3%BCber%20die%20Salesforce-L%C3%B6sungen%20von%20Just%20Code%20People%20erfahren.",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "hasImgOnly": false,
+      "ariaLabel": "Schreiben Sie uns per WhatsApp",
+      "title": "Schreiben Sie uns per WhatsApp"
+    }
+  ],
+  "linksSemNome": 0,
+  "blank": [
+    {
+      "text": "Website besuchen ↗",
+      "href": "https://www.ohlandbotanica.com/",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Website besuchen ↗",
+      "href": "https://mariacafareli.com.br/",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Website besuchen ↗",
+      "href": "https://crm.justcodepeople.com/",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Schreiben Sie uns per WhatsApp",
+      "href": "https://wa.me/4915754436602?text=Hallo!%20Ich%20m%C3%B6chte%20mehr%20%C3%BCber%20die%20Salesforce-L%C3%B6sungen%20von%20Just%20Code%20People%20erfahren.",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "hasImgOnly": false,
+      "ariaLabel": "Schreiben Sie uns per WhatsApp",
+      "title": "Schreiben Sie uns per WhatsApp"
+    }
+  ],
+  "blankSemNoopener": [],
+  "externosSemTargetBlank": 3,
+  "formControlsSemLabel": [],
+  "scripts": [
+    {
+      "src": "assets/js/i18n.js?v=49f10d1a",
+      "defer": false,
+      "async": false,
+      "inHead": false
+    },
+    {
+      "src": "assets/js/main.js?v=d493c8ce",
+      "defer": false,
+      "async": false,
+      "inHead": false
+    }
+  ],
+  "linksGenericos": [],
+  "console": [],
+  "pageErrors": [],
+  "respostas4xx5xx": [],
+  "requisicoesFalhas": [],
+  "hostsRequisitados": [
+    "fonts.googleapis.com",
+    "fonts.gstatic.com"
+  ]
+}

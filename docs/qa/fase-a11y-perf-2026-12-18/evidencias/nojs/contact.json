@@ -1,0 +1,63 @@
+{
+  "375": {
+    "status": 200,
+    "h1": 1,
+    "h1Visivel": true,
+    "bodyTextLen": 649,
+    "lang": "en",
+    "navLinksTotal": 5,
+    "navLinksVisiveis": 0,
+    "hamburguerVisivel": true,
+    "langSwitchVisivel": false,
+    "langSwitchTexto": "🇺🇸 EN",
+    "linksInternosVisiveis": 3,
+    "carrosselControlesMortos": 0,
+    "carrosselDotsGerados": 0,
+    "form": {
+      "action": null,
+      "method": null
+    }
+  },
+  "1280": {
+    "status": 200,
+    "h1": 1,
+    "h1Visivel": true,
+    "bodyTextLen": 713,
+    "lang": "en",
+    "navLinksTotal": 5,
+    "navLinksVisiveis": 5,
+    "hamburguerVisivel": false,
+    "langSwitchVisivel": true,
+    "langSwitchTexto": "🇺🇸 EN",
+    "linksInternosVisiveis": 9,
+    "carrosselControlesMortos": 0,
+    "carrosselDotsGerados": 0,
+    "form": {
+      "action": null,
+      "method": null
+    },
+    "navegacao": [
+      {
+        "href": "index.html",
+        "status": 200
+      },
+      {
+        "href": "solutions.html",
+        "status": 200
+      },
+      {
+        "href": "team.html",
+        "status": 200
+      },
+      {
+        "href": "about.html",
+        "status": 200
+      },
+      {
+        "href": "contact.html",
+        "status": 200
+      }
+    ],
+    "cliqueNav": true
+  }
+}

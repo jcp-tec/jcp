@@ -1,0 +1,95 @@
+{
+  "page": "about",
+  "lang": "en",
+  "width": 375,
+  "medidos": 144,
+  "falhas": [
+    {
+      "el": "span.eyebrow",
+      "text": "Our commitment to you",
+      "section": "section.cta-band.cta-band--about",
+      "large": false,
+      "fs": 12,
+      "ratio": 3.11,
+      "bestRatio": 4.84,
+      "fg": "rgb(147,197,253)",
+      "bg": "rgb(44,97,210)",
+      "req": 4.5
+    },
+    {
+      "el": "p",
+      "text": "Our commitment is to deliver technology ",
+      "section": "section.cta-band.cta-band--about",
+      "large": false,
+      "fs": 17.6,
+      "ratio": 3.97,
+      "bestRatio": 7.17,
+      "fg": "rgb(219,234,254)",
+      "bg": "rgb(50,108,222)",
+      "req": 4.5
+    }
+  ],
+  "secoesEscuras": 43,
+  "piorEscura": [
+    {
+      "el": "span.eyebrow",
+      "text": "Our commitment to you",
+      "section": "section.cta-band.cta-band--about",
+      "large": false,
+      "fs": 12,
+      "ratio": 3.11,
+      "bestRatio": 4.84,
+      "fg": "rgb(147,197,253)",
+      "bg": "rgb(44,97,210)",
+      "req": 4.5
+    },
+    {
+      "el": "p",
+      "text": "Our commitment is to deliver technology ",
+      "section": "section.cta-band.cta-band--about",
+      "large": false,
+      "fs": 17.6,
+      "ratio": 3.97,
+      "bestRatio": 7.17,
+      "fg": "rgb(219,234,254)",
+      "bg": "rgb(50,108,222)",
+      "req": 4.5
+    },
+    {
+      "el": "h2",
+      "text": "Your challenge is the starting point. Th",
+      "section": "section.cta-band.cta-band--about",
+      "large": true,
+      "fs": 24,
+      "ratio": 4.55,
+      "bestRatio": 8.75,
+      "fg": "rgb(255,255,255)",
+      "bg": "rgb(52,113,227)",
+      "req": 3
+    },
+    {
+      "el": "p.cnpj",
+      "text": "CNPJ: 67.097.293/0001-48",
+      "section": "footer.site-footer",
+      "large": false,
+      "fs": 13.6,
+      "ratio": 4.84,
+      "bestRatio": 4.84,
+      "fg": "rgb(147,197,253)",
+      "bg": "rgb(30,64,175)",
+      "req": 4.5
+    },
+    {
+      "el": "div.footer-bottom",
+      "text": "© 2026 Just Code People. All rights rese",
+      "section": "footer.site-footer",
+      "large": false,
+      "fs": 13.6,
+      "ratio": 4.84,
+      "bestRatio": 4.84,
+      "fg": "rgb(147,197,253)",
+      "bg": "rgb(30,64,175)",
+      "req": 4.5
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "page": "solutions",
+  "mode": "mobile",
+  "lighthouse": "13.9.0",
+  "runWarnings": [],
+  "finalUrl": "http://127.0.0.1:4174/solutions.html",
+  "scores": {
+    "performance": 98,
+    "accessibility": 98,
+    "best-practices": 100,
+    "seo": 100
+  },
+  "metrics": {
+    "LCP_ms": 2086,
+    "FCP_ms": 1709,
+    "CLS": 0,
+    "TBT_ms": 0,
+    "SI_ms": 1709,
+    "TTI_ms": 2110
+  },
+  "totalBytes": 469048,
+  "requests": 10,
+  "externalHosts": [
+    "fonts.googleapis.com",
+    "images.unsplash.com",
+    "fonts.gstatic.com"
+  ],
+  "issues": [
+    {
+      "id": "heading-order",
+      "title": "Heading elements are not in a sequentially-descending order",
+      "score": 0,
+      "displayValue": "",
+      "items": 2,
+      "sample": [
+        "<h3>",
+        "<h4>"
+      ]
+    },
+    {
+      "id": "unminified-css",
+      "title": "Minify CSS",
+      "score": 0.5,
+      "displayValue": "Est savings of 18 KiB",
+      "items": 1,
+      "sample": [
+        "http://127.0.0.1:4174/assets/css/style.css?v=f604b70c"
+      ]
+    },
+    {
+      "id": "unminified-javascript",
+      "title": "Minify JavaScript",
+      "score": 0.5,
+      "displayValue": "Est savings of 6 KiB",
+      "items": 1,
+      "sample": [
+        "http://127.0.0.1:4174/assets/js/main.js?v=d493c8ce"
+      ]
+    },
+    {
+      "id": "unused-css-rules",
+      "title": "Reduce unused CSS",
+      "score": 0.5,
+      "displayValue": "Est savings of 44 KiB",
+      "items": 1,
+      "sample": [
+        "http://127.0.0.1:4174/assets/css/style.css?v=f604b70c"
+      ]
+    },
+    {
+      "id": "document-latency-insight",
+      "title": "Document request latency",
+      "score": 0.5,
+      "displayValue": "Est savings of 15 KiB",
+      "items": 0,
+      "sample": []
+    },
+    {
+      "id": "image-delivery-insight",
+      "title": "Improve image delivery",
+      "score": 0.5,
+      "displayValue": "Est savings of 63 KiB",
+      "items": 1,
+      "sample": [
+        "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=900&q=80"
+      ]
+    },
+    {
+      "id": "lcp-discovery-insight",
+      "title": "LCP request discovery",
+      "score": 0,
+      "displayValue": "",
+      "items": 2,
+      "sample": []
+    },
+    {
+      "id": "network-dependency-tree-insight",
+      "title": "Network dependency tree",
+      "score": 0,
+      "displayValue": "",
+      "items": 3,
+      "sample": []
+    },
+    {
+      "id": "render-blocking-insight",
+      "title": "Render-blocking requests",
+      "score": 0,
+      "displayValue": "Est savings of 770 ms",
+      "items": 2,
+      "sample": [
+        "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap",
+        "http://127.0.0.1:4174/assets/css/style.css?v=f604b70c"
+      ]
+    }
+  ]
+}

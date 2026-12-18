@@ -1,0 +1,156 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\ronal\\OneDrive\\Documentos\\jcp\\docs\\qa\\playwright\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/images.spec.mjs"
+    ],
+    "configFile": "C:\\Users\\ronal\\OneDrive\\Documentos\\jcp\\docs\\qa\\playwright\\playwright.config.mjs",
+    "rootDir": "C:/Users/ronal/OneDrive/Documentos/jcp/docs/qa/playwright/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/ronal/OneDrive/Documentos/jcp/docs/qa/fase-a11y-perf-2026-12-18/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "C:/Users/ronal/OneDrive/Documentos/jcp/docs/qa/playwright/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 180000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\ronal\\OneDrive\\Documentos\\jcp\\docs\\qa\\fase-a11y-perf-2026-12-18\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "C:\\Users\\ronal\\OneDrive\\Documentos\\jcp\\docs\\qa\\playwright\\tests",
+        "snapshotDir": "C:\\Users\\ronal\\OneDrive\\Documentos\\jcp\\docs\\qa\\playwright\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 180000,
+        "use": {
+          "baseURL": "http://127.0.0.1:4173",
+          "channel": "chrome",
+          "headless": true,
+          "reducedMotion": "reduce",
+          "locale": "en-US",
+          "serviceWorkers": "block"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "C:\\Users\\ronal\\OneDrive\\Documentos\\jcp\\docs\\qa\\fase-a11y-perf-2026-12-18\\evidencias\\playwright-report.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.1",
+    "workers": 4,
+    "webServer": {
+      "command": "node server.mjs",
+      "cwd": "C:\\Users\\ronal\\OneDrive\\Documentos\\jcp\\docs\\qa\\playwright",
+      "port": 4173,
+      "reuseExistingServer": false,
+      "timeout": 20000
+    }
+  },
+  "suites": [
+    {
+      "title": "images.spec.mjs",
+      "file": "images.spec.mjs",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "imagens carregam em todas as paginas",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6612,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-18T17:34:15.946Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7039f8cdbc42434b6c83-71c3cc34223ff6f2fb61",
+          "file": "images.spec.mjs",
+          "line": 5,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-18T17:34:15.327Z",
+    "duration": 7618.8189999999995,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

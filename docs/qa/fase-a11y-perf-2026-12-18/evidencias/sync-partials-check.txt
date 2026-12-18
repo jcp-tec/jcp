@@ -1,0 +1,1 @@
+sync-partials --check: ok

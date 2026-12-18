@@ -1,0 +1,979 @@
+[
+  {
+    "page": "index",
+    "mode": "mobile",
+    "chromeLang": "de-DE",
+    "lighthouse": "13.9.0",
+    "runWarnings": [],
+    "finalUrl": "http://127.0.0.1:4174/index.html",
+    "scores": {
+      "performance": 96,
+      "accessibility": 98,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "metrics": {
+      "LCP_ms": 1709,
+      "FCP_ms": 1709,
+      "CLS": 0.097,
+      "TBT_ms": 0,
+      "SI_ms": 1709,
+      "TTI_ms": 1709
+    },
+    "totalBytes": 602082,
+    "requests": 11,
+    "externalHosts": [
+      "fonts.googleapis.com",
+      "images.unsplash.com",
+      "fonts.gstatic.com"
+    ],
+    "issues": [
+      {
+        "id": "unsized-images",
+        "title": "Image elements do not have explicit `width` and `height`",
+        "score": 0.5,
+        "displayValue": "",
+        "items": 10,
+        "sample": [
+          "http://127.0.0.1:4174/assets/images/projects/ohland-botanica-crop.png",
+          "http://127.0.0.1:4174/assets/images/tech/salesforce.svg",
+          "http://127.0.0.1:4174/assets/images/tech/sap.svg",
+          "http://127.0.0.1:4174/assets/images/tech/salesforce.svg"
+        ]
+      },
+      {
+        "id": "heading-order",
+        "title": "Heading elements are not in a sequentially-descending order",
+        "score": 0,
+        "displayValue": "",
+        "items": 2,
+        "sample": [
+          "<h4>",
+          "<h4>"
+        ]
+      },
+      {
+        "id": "unminified-css",
+        "title": "Minify CSS",
+        "score": 0.5,
+        "displayValue": "Est savings of 18 KiB",
+        "items": 1,
+        "sample": [
+          "http://127.0.0.1:4174/assets/css/style.css?v=f604b70c"
+        ]
+      },
+      {
+        "id": "unminified-javascript",
+        "title": "Minify JavaScript",
+        "score": 0.5,
+        "displayValue": "Est savings of 6 KiB",
+        "items": 1,
+        "sample": [
+          "http://127.0.0.1:4174/assets/js/main.js?v=d493c8ce"
+        ]
+      },
+      {
+        "id": "unused-css-rules",
+        "title": "Reduce unused CSS",
+        "score": 0.5,
+        "displayValue": "Est savings of 40 KiB",
+        "items": 1,
+        "sample": [
+          "http://127.0.0.1:4174/assets/css/style.css?v=f604b70c"
+        ]
+      },
+      {
+        "id": "document-latency-insight",
+        "title": "Document request latency",
+        "score": 0.5,
+        "displayValue": "Est savings of 13 KiB",
+        "items": 0,
+        "sample": []
+      },
+      {
+        "id": "image-delivery-insight",
+        "title": "Improve image delivery",
+        "score": 0.5,
+        "displayValue": "Est savings of 287 KiB",
+        "items": 2,
+        "sample": [
+          "http://127.0.0.1:4174/assets/images/projects/ohland-botanica-crop.png",
+          "https://images.unsplash.com/photo-1622675205169-901710ac8643?auto=format&fit=crop&w=1000&q=80"
+        ]
+      },
+      {
+        "id": "network-dependency-tree-insight",
+        "title": "Network dependency tree",
+        "score": 0,
+        "displayValue": "",
+        "items": 3,
+        "sample": []
+      },
+      {
+        "id": "render-blocking-insight",
+        "title": "Render-blocking requests",
+        "score": 0,
+        "displayValue": "Est savings of 760 ms",
+        "items": 2,
+        "sample": [
+          "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap",
+          "http://127.0.0.1:4174/assets/css/style.css?v=f604b70c"
+        ]
+      }
+    ]
+  },
+  {
+    "page": "solutions",
+    "mode": "mobile",
+    "chromeLang": "de-DE",
+    "lighthouse": "13.9.0",
+    "runWarnings": [],
+    "finalUrl": "http://127.0.0.1:4174/solutions.html",
+    "scores": {
+      "performance": 98,
+      "accessibility": 98,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "metrics": {
+      "LCP_ms": 2007,
+      "FCP_ms": 1676,
+      "CLS": 0,
+      "TBT_ms": 0,
+      "SI_ms": 1676,
+      "TTI_ms": 2023
+    },
+    "totalBytes": 469047,
+    "requests": 10,
+    "externalHosts": [
+      "fonts.googleapis.com",
+      "images.unsplash.com",
+      "fonts.gstatic.com"
+    ],
+    "issues": [
+      {
+        "id": "heading-order",
+        "title": "Heading elements are not in a sequentially-descending order",
+        "score": 0,
+        "displayValue": "",
+        "items": 2,
+        "sample": [
+          "<h3>",
+          "<h4>"
+        ]
+      },
+      {
+        "id": "unminified-css",
+        "title": "Minify CSS",
+        "score": 0.5,
+        "displayValue": "Est savings of 18 KiB",
+        "items": 1,
+        "sample": [
+          "http://127.0.0.1:4174/assets/css/style.css?v=f604b70c"
+        ]
+      },
+      {
+        "id": "unminified-javascript",
+        "title": "Minify JavaScript",
+        "score": 0.5,
+        "displayValue": "Est savings of 6 KiB",
+        "items": 1,
+        "sample": [
+          "http://127.0.0.1:4174/assets/js/main.js?v=d493c8ce"
+        ]
+      },
+      {
+        "id": "unused-css-rules",
+        "title": "Reduce unused CSS",
+        "score": 0.5,
+        "displayValue": "Est savings of 44 KiB",
+        "items": 1,
+        "sample": [
+          "http://127.0.0.1:4174/assets/css/style.css?v=f604b70c"
+        ]
+      },
+      {
+        "id": "document-latency-insight",
+        "title": "Document request latency",
+        "score": 0.5,
+        "displayValue": "Est savings of 15 KiB",
+        "items": 0,
+        "sample": []
+      },
+      {
+        "id": "image-delivery-insight",
+        "title": "Improve image delivery",
+        "score": 0.5,
+        "displayValue": "Est savings of 63 KiB",
+        "items": 1,
+        "sample": [
+          "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=900&q=80"
+        ]
+      },
+      {
+        "id": "lcp-discovery-insight",
+        "title": "LCP request discovery",
+        "score": 0,
+        "displayValue": "",
+        "items": 2,
+        "sample": []
+      },
+      {
+        "id": "network-dependency-tree-insight",
+        "title": "Network dependency tree",
+        "score": 0,
+        "displayValue": "",
+        "items": 3,
+        "sample": []
+      },
+      {
+        "id": "render-blocking-insight",
+        "title": "Render-blocking requests",
+        "score": 0,
+        "displayValue": "Est savings of 750 ms",
+        "items": 2,
+        "sample": [
+          "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap",
+          "http://127.0.0.1:4174/assets/css/style.css?v=f604b70c"
+        ]
+      }
+    ]
+  },
+  {
+    "page": "team",
+    "mode": "mobile",
+    "chromeLang": "de-DE",
+    "lighthouse": "13.9.0",
+    "runWarnings": [],
+    "finalUrl": "http://127.0.0.1:4174/team.html",
+    "scores": {
+      "performance": 93,
+      "accessibility": 98,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "metrics": {
+      "LCP_ms": 2929,
+      "FCP_ms": 2253,
+      "CLS": 0.002,
+      "TBT_ms": 0,
+      "SI_ms": 2253,
+      "TTI_ms": 2951
+    },
+    "totalBytes": 431831,
+    "requests": 9,
+    "externalHosts": [
+      "fonts.googleapis.com",
+      "fonts.gstatic.com"
+    ],
+    "issues": [
+      {
+        "id": "first-contentful-paint",
+        "title": "First Contentful Paint",
+        "score": 0.76,
+        "displayValue": "2.3 s",
+        "items": 0,
+        "sample": []
+      },
+      {
+        "id": "largest-contentful-paint",
+        "title": "Largest Contentful Paint",
+        "score": 0.8,
+        "displayValue": "2.9 s",
+        "items": 0,
+        "sample": []
+      },
+      {
+        "id": "heading-order",
+        "title": "Heading elements are not in a sequentially-descending order",
+        "score": 0,
+        "displayValue": "",
+        "items": 3,
+        "sample": [
+          "<h4>",
+          "<h4>",
+          "<h4>"
+        ]
+      },
+      {
+        "id": "unminified-css",
+        "title": "Minify CSS",
+        "score": 0,
+        "displayValue": "Est savings of 18 KiB",
+        "items": 1,
+        "sample": [
+          "http://127.0.0.1:4174/assets/css/style.css?v=f604b70c"
+        ]
+      },
+      {
+        "id": "unminified-javascript",
+        "title": "Minify JavaScript",
+        "score": 0,
+        "displayValue": "Est savings of 6 KiB",
+        "items": 1,
+        "sample": [
+          "http://127.0.0.1:4174/assets/js/main.js?v=d493c8ce"
+        ]
+      },
+      {
+        "id": "unused-css-rules",
+        "title": "Reduce unused CSS",
+        "score": 0,
+        "displayValue": "Est savings of 45 KiB",
+        "items": 1,
+        "sample": [
+          "http://127.0.0.1:4174/assets/css/style.css?v=f604b70c"
+        ]
+      },
+      {
+        "id": "document-latency-insight",
+        "title": "Document request latency",
+        "score": 0.5,
+        "displayValue": "Est savings of 6 KiB",
+        "items": 0,
+        "sample": []
+      },
+      {
+        "id": "image-delivery-insight",
+        "title": "Improve image delivery",
+        "score": 0,
+        "displayValue": "Est savings of 89 KiB",
+        "items": 2,
+        "sample": [
+          "http://127.0.0.1:4174/assets/images/team/christian-michael-lemke.jpg",
+          "http://127.0.0.1:4174/assets/images/team/wiliam-martins-aquino.jpg"
+        ]
+      },
+      {
+        "id": "lcp-discovery-insight",
+        "title": "LCP request discovery",
+        "score": 0,
+        "displayValue": "",
+        "items": 2,
+        "sample": []
+      },
+      {
+        "id": "network-dependency-tree-insight",
+        "title": "Network dependency tree",
+        "score": 0,
+        "displayValue": "",
+        "items": 3,
+        "sample": []
+      },
+      {
+        "id": "render-blocking-insight",
+        "title": "Render-blocking requests",
+        "score": 0,
+        "displayValue": "Est savings of 1,490 ms",
+        "items": 4,
+        "sample": [
+          "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap",
+          "http://127.0.0.1:4174/assets/js/i18n.js?v=49f10d1a",
+          "http://127.0.0.1:4174/assets/js/main.js?v=d493c8ce",
+          "http://127.0.0.1:4174/assets/css/style.css?v=f604b70c"
+        ]
+      }
+    ]
+  },
+  {
+    "page": "about",
+    "mode": "mobile",
+    "chromeLang": "de-DE",
+    "lighthouse": "13.9.0",
+    "runWarnings": [],
+    "finalUrl": "http://127.0.0.1:4174/about.html",
+    "scores": {
+      "performance": 99,
+      "accessibility": 98,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "metrics": {
+      "LCP_ms": 1687,
+      "FCP_ms": 1687,
+      "CLS": 0.031,
+      "TBT_ms": 0,
+      "SI_ms": 1687,
+      "TTI_ms": 1687
+    },
+    "totalBytes": 810442,
+    "requests": 11,
+    "externalHosts": [
+      "fonts.googleapis.com",
+      "fonts.gstatic.com"
+    ],
+    "issues": [
+      {
+        "id": "unsized-images",
+        "title": "Image elements do not have explicit `width` and `height`",
+        "score": 0.5,
+        "displayValue": "",
+        "items": 9,
+        "sample": [
+          "http://127.0.0.1:4174/assets/images/hq/hq-01.jpg",
+          "http://127.0.0.1:4174/assets/images/team/christian-michael-lemke.jpg",
+          "http://127.0.0.1:4174/assets/images/team/wiliam-martins-aquino.jpg",
+          "<img src=\"\" loading=\"lazy\" alt=\"Ein Laptop auf einem Beistelltisch neben einem schwarzen geflochtenen Sess…\">"
+        ]
+      },
+      {
+        "id": "heading-order",
+        "title": "Heading elements are not in a sequentially-descending order",
+        "score": 0,
+        "displayValue": "",
+        "items": 1,
+        "sample": [
+          "<h4>"
+        ]
+      },
+      {
+        "id": "unminified-css",
+        "title": "Minify CSS",
+        "score": 0.5,
+        "displayValue": "Est savings of 18 KiB",
+        "items": 1,
+        "sample": [
+          "http://127.0.0.1:4174/assets/css/style.css?v=f604b70c"
+        ]
+      },
+      {
+        "id": "unminified-javascript",
+        "title": "Minify JavaScript",
+        "score": 0.5,
+        "displayValue": "Est savings of 6 KiB",
+        "items": 1,
+        "sample": [
+          "http://127.0.0.1:4174/assets/js/main.js?v=d493c8ce"
+        ]
+      },
+      {
+        "id": "unused-css-rules",
+        "title": "Reduce unused CSS",
+        "score": 0.5,
+        "displayValue": "Est savings of 35 KiB",
+        "items": 1,
+        "sample": [
+          "http://127.0.0.1:4174/assets/css/style.css?v=f604b70c"
+        ]
+      },
+      {
+        "id": "document-latency-insight",
+        "title": "Document request latency",
+        "score": 0.5,
+        "displayValue": "Est savings of 17 KiB",
+        "items": 0,
+        "sample": []
+      },
+      {
+        "id": "image-delivery-insight",
+        "title": "Improve image delivery",
+        "score": 0.5,
+        "displayValue": "Est savings of 315 KiB",
+        "items": 4,
+        "sample": [
+          "http://127.0.0.1:4174/assets/images/hq/hq-01.jpg",
+          "http://127.0.0.1:4174/assets/images/bilingual.jpg",
+          "http://127.0.0.1:4174/assets/images/team/christian-michael-lemke.jpg",
+          "http://127.0.0.1:4174/assets/images/team/wiliam-martins-aquino.jpg"
+        ]
+      },
+      {
+        "id": "network-dependency-tree-insight",
+        "title": "Network dependency tree",
+        "score": 0,
+        "displayValue": "",
+        "items": 3,
+        "sample": []
+      },
+      {
+        "id": "render-blocking-insight",
+        "title": "Render-blocking requests",
+        "score": 0,
+        "displayValue": "Est savings of 720 ms",
+        "items": 2,
+        "sample": [
+          "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap",
+          "http://127.0.0.1:4174/assets/css/style.css?v=f604b70c"
+        ]
+      }
+    ]
+  },
+  {
+    "page": "contact",
+    "mode": "mobile",
+    "chromeLang": "de-DE",
+    "lighthouse": "13.9.0",
+    "runWarnings": [],
+    "finalUrl": "http://127.0.0.1:4174/contact.html",
+    "scores": {
+      "performance": 96,
+      "accessibility": 98,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "metrics": {
+      "LCP_ms": 2254,
+      "FCP_ms": 2254,
+      "CLS": 0.035,
+      "TBT_ms": 0,
+      "SI_ms": 2254,
+      "TTI_ms": 2254
+    },
+    "totalBytes": 259251,
+    "requests": 7,
+    "externalHosts": [
+      "fonts.googleapis.com",
+      "fonts.gstatic.com"
+    ],
+    "issues": [
+      {
+        "id": "first-contentful-paint",
+        "title": "First Contentful Paint",
+        "score": 0.76,
+        "displayValue": "2.3 s",
+        "items": 0,
+        "sample": []
+      },
+      {
+        "id": "heading-order",
+        "title": "Heading elements are not in a sequentially-descending order",
+        "score": 0,
+        "displayValue": "",
+        "items": 1,
+        "sample": [
+          "<h3>"
+        ]
+      },
+      {
+        "id": "unminified-css",
+        "title": "Minify CSS",
+        "score": 0,
+        "displayValue": "Est savings of 18 KiB",
+        "items": 1,
+        "sample": [
+          "http://127.0.0.1:4174/assets/css/style.css?v=f604b70c"
+        ]
+      },
+      {
+        "id": "unminified-javascript",
+        "title": "Minify JavaScript",
+        "score": 0,
+        "displayValue": "Est savings of 6 KiB",
+        "items": 1,
+        "sample": [
+          "http://127.0.0.1:4174/assets/js/main.js?v=d493c8ce"
+        ]
+      },
+      {
+        "id": "unused-css-rules",
+        "title": "Reduce unused CSS",
+        "score": 0,
+        "displayValue": "Est savings of 46 KiB",
+        "items": 1,
+        "sample": [
+          "http://127.0.0.1:4174/assets/css/style.css?v=f604b70c"
+        ]
+      },
+      {
+        "id": "document-latency-insight",
+        "title": "Document request latency",
+        "score": 0.5,
+        "displayValue": "Est savings of 6 KiB",
+        "items": 0,
+        "sample": []
+      },
+      {
+        "id": "network-dependency-tree-insight",
+        "title": "Network dependency tree",
+        "score": 0,
+        "displayValue": "",
+        "items": 3,
+        "sample": []
+      },
+      {
+        "id": "render-blocking-insight",
+        "title": "Render-blocking requests",
+        "score": 0,
+        "displayValue": "Est savings of 1,520 ms",
+        "items": 4,
+        "sample": [
+          "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap",
+          "http://127.0.0.1:4174/assets/js/i18n.js?v=49f10d1a",
+          "http://127.0.0.1:4174/assets/js/main.js?v=d493c8ce",
+          "http://127.0.0.1:4174/assets/css/style.css?v=f604b70c"
+        ]
+      }
+    ]
+  },
+  {
+    "page": "portfolio",
+    "mode": "mobile",
+    "chromeLang": "de-DE",
+    "lighthouse": "13.9.0",
+    "runWarnings": [],
+    "finalUrl": "http://127.0.0.1:4174/portfolio.html",
+    "scores": {
+      "performance": 95,
+      "accessibility": 98,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "metrics": {
+      "LCP_ms": 2779,
+      "FCP_ms": 1696,
+      "CLS": 0.002,
+      "TBT_ms": 0,
+      "SI_ms": 1696,
+      "TTI_ms": 2861
+    },
+    "totalBytes": 908176,
+    "requests": 20,
+    "externalHosts": [
+      "fonts.googleapis.com",
+      "fonts.gstatic.com"
+    ],
+    "issues": [
+      {
+        "id": "largest-contentful-paint",
+        "title": "Largest Contentful Paint",
+        "score": 0.83,
+        "displayValue": "2.8 s",
+        "items": 0,
+        "sample": []
+      },
+      {
+        "id": "unsized-images",
+        "title": "Image elements do not have explicit `width` and `height`",
+        "score": 0.5,
+        "displayValue": "",
+        "items": 10,
+        "sample": [
+          "http://127.0.0.1:4174/assets/images/projects/previews/ohland-botanica-1.webp",
+          "http://127.0.0.1:4174/assets/images/projects/previews/ohland-botanica-2.webp",
+          "http://127.0.0.1:4174/assets/images/projects/previews/ohland-botanica-3.webp",
+          "http://127.0.0.1:4174/assets/images/projects/previews/ohland-botanica-4.webp"
+        ]
+      },
+      {
+        "id": "heading-order",
+        "title": "Heading elements are not in a sequentially-descending order",
+        "score": 0,
+        "displayValue": "",
+        "items": 2,
+        "sample": [
+          "<h3>",
+          "<h4>"
+        ]
+      },
+      {
+        "id": "unminified-css",
+        "title": "Minify CSS",
+        "score": 0.5,
+        "displayValue": "Est savings of 18 KiB",
+        "items": 1,
+        "sample": [
+          "http://127.0.0.1:4174/assets/css/style.css?v=f604b70c"
+        ]
+      },
+      {
+        "id": "unminified-javascript",
+        "title": "Minify JavaScript",
+        "score": 0.5,
+        "displayValue": "Est savings of 6 KiB",
+        "items": 1,
+        "sample": [
+          "http://127.0.0.1:4174/assets/js/main.js?v=d493c8ce"
+        ]
+      },
+      {
+        "id": "unused-css-rules",
+        "title": "Reduce unused CSS",
+        "score": 0,
+        "displayValue": "Est savings of 43 KiB",
+        "items": 1,
+        "sample": [
+          "http://127.0.0.1:4174/assets/css/style.css?v=f604b70c"
+        ]
+      },
+      {
+        "id": "document-latency-insight",
+        "title": "Document request latency",
+        "score": 0.5,
+        "displayValue": "Est savings of 11 KiB",
+        "items": 0,
+        "sample": []
+      },
+      {
+        "id": "image-delivery-insight",
+        "title": "Improve image delivery",
+        "score": 0,
+        "displayValue": "Est savings of 531 KiB",
+        "items": 12,
+        "sample": [
+          "http://127.0.0.1:4174/assets/images/projects/ohland-botanica-crop.png",
+          "http://127.0.0.1:4174/assets/images/projects/previews/ohland-botanica-1.webp",
+          "http://127.0.0.1:4174/assets/images/projects/previews/ohland-botanica-3.webp",
+          "http://127.0.0.1:4174/assets/images/projects/previews/ohland-botanica-2.webp"
+        ]
+      },
+      {
+        "id": "lcp-discovery-insight",
+        "title": "LCP request discovery",
+        "score": 0,
+        "displayValue": "",
+        "items": 2,
+        "sample": []
+      },
+      {
+        "id": "network-dependency-tree-insight",
+        "title": "Network dependency tree",
+        "score": 0,
+        "displayValue": "",
+        "items": 3,
+        "sample": []
+      },
+      {
+        "id": "render-blocking-insight",
+        "title": "Render-blocking requests",
+        "score": 0,
+        "displayValue": "Est savings of 800 ms",
+        "items": 2,
+        "sample": [
+          "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap",
+          "http://127.0.0.1:4174/assets/css/style.css?v=f604b70c"
+        ]
+      }
+    ]
+  },
+  {
+    "page": "privacy",
+    "mode": "mobile",
+    "chromeLang": "de-DE",
+    "lighthouse": "13.9.0",
+    "runWarnings": [],
+    "finalUrl": "http://127.0.0.1:4174/privacy.html",
+    "scores": {
+      "performance": 92,
+      "accessibility": 98,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "metrics": {
+      "LCP_ms": 2403,
+      "FCP_ms": 2403,
+      "CLS": 0.1,
+      "TBT_ms": 0,
+      "SI_ms": 2403,
+      "TTI_ms": 2403
+    },
+    "totalBytes": 268120,
+    "requests": 7,
+    "externalHosts": [
+      "fonts.googleapis.com",
+      "fonts.gstatic.com"
+    ],
+    "issues": [
+      {
+        "id": "first-contentful-paint",
+        "title": "First Contentful Paint",
+        "score": 0.71,
+        "displayValue": "2.4 s",
+        "items": 0,
+        "sample": []
+      },
+      {
+        "id": "heading-order",
+        "title": "Heading elements are not in a sequentially-descending order",
+        "score": 0,
+        "displayValue": "",
+        "items": 1,
+        "sample": [
+          "<h4>"
+        ]
+      },
+      {
+        "id": "unminified-css",
+        "title": "Minify CSS",
+        "score": 0,
+        "displayValue": "Est savings of 18 KiB",
+        "items": 1,
+        "sample": [
+          "http://127.0.0.1:4174/assets/css/style.css?v=f604b70c"
+        ]
+      },
+      {
+        "id": "unminified-javascript",
+        "title": "Minify JavaScript",
+        "score": 0,
+        "displayValue": "Est savings of 6 KiB",
+        "items": 1,
+        "sample": [
+          "http://127.0.0.1:4174/assets/js/main.js?v=d493c8ce"
+        ]
+      },
+      {
+        "id": "unused-css-rules",
+        "title": "Reduce unused CSS",
+        "score": 0,
+        "displayValue": "Est savings of 46 KiB",
+        "items": 1,
+        "sample": [
+          "http://127.0.0.1:4174/assets/css/style.css?v=f604b70c"
+        ]
+      },
+      {
+        "id": "document-latency-insight",
+        "title": "Document request latency",
+        "score": 0.5,
+        "displayValue": "Est savings of 12 KiB",
+        "items": 0,
+        "sample": []
+      },
+      {
+        "id": "network-dependency-tree-insight",
+        "title": "Network dependency tree",
+        "score": 0,
+        "displayValue": "",
+        "items": 3,
+        "sample": []
+      },
+      {
+        "id": "render-blocking-insight",
+        "title": "Render-blocking requests",
+        "score": 0,
+        "displayValue": "Est savings of 1,480 ms",
+        "items": 4,
+        "sample": [
+          "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap",
+          "http://127.0.0.1:4174/assets/js/i18n.js?v=49f10d1a",
+          "http://127.0.0.1:4174/assets/js/main.js?v=d493c8ce",
+          "http://127.0.0.1:4174/assets/css/style.css?v=f604b70c"
+        ]
+      }
+    ]
+  },
+  {
+    "page": "privacy-social-posting-tool",
+    "mode": "mobile",
+    "chromeLang": "de-DE",
+    "lighthouse": "13.9.0",
+    "runWarnings": [],
+    "finalUrl": "http://127.0.0.1:4174/privacy-social-posting-tool.html",
+    "scores": {
+      "performance": 86,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "metrics": {
+      "LCP_ms": 2253,
+      "FCP_ms": 2253,
+      "CLS": 0.201,
+      "TBT_ms": 0,
+      "SI_ms": 2253,
+      "TTI_ms": 2253
+    },
+    "totalBytes": 263484,
+    "requests": 7,
+    "externalHosts": [
+      "fonts.googleapis.com",
+      "fonts.gstatic.com"
+    ],
+    "issues": [
+      {
+        "id": "first-contentful-paint",
+        "title": "First Contentful Paint",
+        "score": 0.76,
+        "displayValue": "2.3 s",
+        "items": 0,
+        "sample": []
+      },
+      {
+        "id": "cumulative-layout-shift",
+        "title": "Cumulative Layout Shift",
+        "score": 0.61,
+        "displayValue": "0.201",
+        "items": 1,
+        "sample": []
+      },
+      {
+        "id": "layout-shifts",
+        "title": "Avoid large layout shifts",
+        "score": 0,
+        "displayValue": "2 layout shifts found",
+        "items": 2,
+        "sample": [
+          "<section class=\"section\">",
+          "<h1>"
+        ]
+      },
+      {
+        "id": "unminified-css",
+        "title": "Minify CSS",
+        "score": 0,
+        "displayValue": "Est savings of 18 KiB",
+        "items": 1,
+        "sample": [
+          "http://127.0.0.1:4174/assets/css/style.css?v=f604b70c"
+        ]
+      },
+      {
+        "id": "unminified-javascript",
+        "title": "Minify JavaScript",
+        "score": 0,
+        "displayValue": "Est savings of 6 KiB",
+        "items": 1,
+        "sample": [
+          "http://127.0.0.1:4174/assets/js/main.js?v=d493c8ce"
+        ]
+      },
+      {
+        "id": "unused-css-rules",
+        "title": "Reduce unused CSS",
+        "score": 0,
+        "displayValue": "Est savings of 47 KiB",
+        "items": 1,
+        "sample": [
+          "http://127.0.0.1:4174/assets/css/style.css?v=f604b70c"
+        ]
+      },
+      {
+        "id": "cls-culprits-insight",
+        "title": "Layout shift culprits",
+        "score": 0,
+        "displayValue": "",
+        "items": 1,
+        "sample": []
+      },
+      {
+        "id": "document-latency-insight",
+        "title": "Document request latency",
+        "score": 0.5,
+        "displayValue": "Est savings of 9 KiB",
+        "items": 0,
+        "sample": []
+      },
+      {
+        "id": "network-dependency-tree-insight",
+        "title": "Network dependency tree",
+        "score": 0,
+        "displayValue": "",
+        "items": 3,
+        "sample": []
+      },
+      {
+        "id": "render-blocking-insight",
+        "title": "Render-blocking requests",
+        "score": 0,
+        "displayValue": "Est savings of 1,490 ms",
+        "items": 4,
+        "sample": [
+          "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap",
+          "http://127.0.0.1:4174/assets/js/i18n.js?v=49f10d1a",
+          "http://127.0.0.1:4174/assets/js/main.js?v=d493c8ce",
+          "http://127.0.0.1:4174/assets/css/style.css?v=f604b70c"
+        ]
+      }
+    ]
+  }
+]

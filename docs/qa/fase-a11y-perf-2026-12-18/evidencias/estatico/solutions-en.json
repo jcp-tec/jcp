@@ -1,0 +1,298 @@
+{
+  "page": "solutions",
+  "lang": "en",
+  "htmlLang": "en",
+  "title": "Solutions | Just Code People",
+  "desc": "Comprehensive Specialized Salesforce Solutions designed for growth: implementation, integrations, support and training.",
+  "h1": [
+    "Our Solutions"
+  ],
+  "headingSkips": [
+    "h1->h3",
+    "h2->h4"
+  ],
+  "landmarks": {
+    "main": 1,
+    "header": 1,
+    "nav": 1,
+    "footer": 1
+  },
+  "imgs": [
+    {
+      "src": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=",
+      "alt": "Implementation & Development",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": null,
+      "fetchpriority": null,
+      "natW": 900,
+      "natH": 641,
+      "loaded": true,
+      "dispW": 538,
+      "dispH": 360,
+      "top": 766,
+      "fit": "cover",
+      "srcset": false
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=900&q=80",
+      "alt": "Support & Admin",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": null,
+      "fetchpriority": null,
+      "natW": 900,
+      "natH": 506,
+      "loaded": true,
+      "dispW": 538,
+      "dispH": 360,
+      "top": 2068,
+      "fit": "cover",
+      "srcset": false
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=900&q=",
+      "alt": "Training",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": null,
+      "fetchpriority": null,
+      "natW": 900,
+      "natH": 600,
+      "loaded": true,
+      "dispW": 538,
+      "dispH": 360,
+      "top": 2713,
+      "fit": "cover",
+      "srcset": false
+    }
+  ],
+  "imgsSemAlt": 0,
+  "imgsAltVazio": 0,
+  "links": [
+    {
+      "text": "JCP Just Code PeopleSpecialized Salesforce Solutions",
+      "href": "index.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Home",
+      "href": "index.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Solutions",
+      "href": "solutions.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Team",
+      "href": "team.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "About Us",
+      "href": "about.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Contact",
+      "href": "contact.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Get Started",
+      "href": "contact.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Contact Us",
+      "href": "contact.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Contact Us",
+      "href": "contact.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Contact Us",
+      "href": "contact.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Contact Us",
+      "href": "contact.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Contact",
+      "href": "contact.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "JCP Just Code People",
+      "href": "index.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "info@justcodepeople.com",
+      "href": "mailto:info@justcodepeople.com",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "+49 157 54436602",
+      "href": "https://wa.me/4915754436602",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "www.justcodepeople.com",
+      "href": "https://www.justcodepeople.com",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "@just.code.people",
+      "href": "https://www.instagram.com/just.code.people/",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Just Code People",
+      "href": "https://www.linkedin.com/company/just-code-people/",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Privacy Policy",
+      "href": "privacy.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Chat with us on WhatsApp",
+      "href": "https://wa.me/4915754436602?text=Hello!%20I%20would%20like%20to%20know%20more%20about%20Just%20Code%20People's%20Salesforce%20solutions.",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "hasImgOnly": false,
+      "ariaLabel": "Chat with us on WhatsApp",
+      "title": "Chat with us on WhatsApp"
+    }
+  ],
+  "linksSemNome": 0,
+  "blank": [
+    {
+      "text": "Chat with us on WhatsApp",
+      "href": "https://wa.me/4915754436602?text=Hello!%20I%20would%20like%20to%20know%20more%20about%20Just%20Code%20People's%20Salesforce%20solutions.",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "hasImgOnly": false,
+      "ariaLabel": "Chat with us on WhatsApp",
+      "title": "Chat with us on WhatsApp"
+    }
+  ],
+  "blankSemNoopener": [],
+  "externosSemTargetBlank": 3,
+  "formControlsSemLabel": [],
+  "scripts": [
+    {
+      "src": "assets/js/i18n.js?v=49f10d1a",
+      "defer": false,
+      "async": false,
+      "inHead": false
+    },
+    {
+      "src": "assets/js/main.js?v=d493c8ce",
+      "defer": false,
+      "async": false,
+      "inHead": false
+    }
+  ],
+  "linksGenericos": [
+    "Contact Us -> contact.html",
+    "Contact Us -> contact.html",
+    "Contact Us -> contact.html",
+    "Contact Us -> contact.html"
+  ],
+  "console": [],
+  "pageErrors": [],
+  "respostas4xx5xx": [],
+  "requisicoesFalhas": [],
+  "hostsRequisitados": [
+    "images.unsplash.com",
+    "fonts.googleapis.com",
+    "fonts.gstatic.com"
+  ]
+}

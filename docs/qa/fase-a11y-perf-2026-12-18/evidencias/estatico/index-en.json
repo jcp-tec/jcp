@@ -1,0 +1,516 @@
+{
+  "page": "index",
+  "lang": "en",
+  "htmlLang": "en",
+  "title": "Just Code People | Specialized Salesforce Solutions",
+  "desc": "Just Code People empowers European companies with tailored Salesforce solutions, from implementation to custom development.",
+  "h1": [
+    "Specialized Salesforce Solutions for European Comp"
+  ],
+  "headingSkips": [
+    "h2->h4",
+    "h2->h4"
+  ],
+  "landmarks": {
+    "main": 1,
+    "header": 1,
+    "nav": 1,
+    "footer": 1
+  },
+  "imgs": [
+    {
+      "src": "https://images.unsplash.com/photo-1622675205169-901710ac8643?auto=format&fit=crop&w=1000&q",
+      "alt": "Team collaboration",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": null,
+      "fetchpriority": null,
+      "natW": 1000,
+      "natH": 667,
+      "loaded": true,
+      "dispW": 542,
+      "dispH": 420,
+      "top": 1547,
+      "fit": "cover",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/projects/ohland-botanica-crop.png",
+      "alt": "Ohland Botânica logo",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": "lazy",
+      "fetchpriority": null,
+      "natW": 0,
+      "natH": 0,
+      "loaded": false,
+      "dispW": 0,
+      "dispH": 0,
+      "top": 2387,
+      "fit": "contain",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/projects/maria-cafareli.jpg",
+      "alt": "Maria Cafareli Cerâmica logo",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": "lazy",
+      "fetchpriority": null,
+      "natW": 0,
+      "natH": 0,
+      "loaded": false,
+      "dispW": 0,
+      "dispH": 0,
+      "top": 2387,
+      "fit": "contain",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/projects/crm-change-badge.svg",
+      "alt": "CRM Change logo",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": "lazy",
+      "fetchpriority": null,
+      "natW": 0,
+      "natH": 0,
+      "loaded": false,
+      "dispW": 0,
+      "dispH": 0,
+      "top": 2387,
+      "fit": "contain",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/tech/salesforce.svg",
+      "alt": "Salesforce",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": null,
+      "fetchpriority": null,
+      "natW": 150,
+      "natH": 150,
+      "loaded": true,
+      "dispW": 28,
+      "dispH": 28,
+      "top": 2873,
+      "fit": "fill",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/tech/sap.svg",
+      "alt": "SAP",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": null,
+      "fetchpriority": null,
+      "natW": 150,
+      "natH": 150,
+      "loaded": true,
+      "dispW": 28,
+      "dispH": 28,
+      "top": 2873,
+      "fit": "fill",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/tech/salesforce.svg",
+      "alt": "",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": null,
+      "fetchpriority": null,
+      "natW": 150,
+      "natH": 150,
+      "loaded": true,
+      "dispW": 0,
+      "dispH": 0,
+      "top": 0,
+      "fit": "fill",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/tech/sap.svg",
+      "alt": "",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": null,
+      "fetchpriority": null,
+      "natW": 150,
+      "natH": 150,
+      "loaded": true,
+      "dispW": 0,
+      "dispH": 0,
+      "top": 0,
+      "fit": "fill",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/tech/salesforce.svg",
+      "alt": "",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": null,
+      "fetchpriority": null,
+      "natW": 150,
+      "natH": 150,
+      "loaded": true,
+      "dispW": 0,
+      "dispH": 0,
+      "top": 0,
+      "fit": "fill",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/tech/sap.svg",
+      "alt": "",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": null,
+      "fetchpriority": null,
+      "natW": 150,
+      "natH": 150,
+      "loaded": true,
+      "dispW": 0,
+      "dispH": 0,
+      "top": 0,
+      "fit": "fill",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/tech/salesforce.svg",
+      "alt": "",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": null,
+      "fetchpriority": null,
+      "natW": 150,
+      "natH": 150,
+      "loaded": true,
+      "dispW": 0,
+      "dispH": 0,
+      "top": 0,
+      "fit": "fill",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/tech/sap.svg",
+      "alt": "",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": null,
+      "fetchpriority": null,
+      "natW": 150,
+      "natH": 150,
+      "loaded": true,
+      "dispW": 0,
+      "dispH": 0,
+      "top": 0,
+      "fit": "fill",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/team/thorsten-bento-harras.jpg",
+      "alt": "Thorsten Bento Harras",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": "lazy",
+      "fetchpriority": null,
+      "natW": 0,
+      "natH": 0,
+      "loaded": false,
+      "dispW": 86,
+      "dispH": 86,
+      "top": 3387,
+      "fit": "cover",
+      "srcset": false
+    }
+  ],
+  "imgsSemAlt": 0,
+  "imgsAltVazio": 6,
+  "links": [
+    {
+      "text": "JCP Just Code PeopleSpecialized Salesforce Solutions",
+      "href": "index.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Home",
+      "href": "index.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Solutions",
+      "href": "solutions.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Team",
+      "href": "team.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "About Us",
+      "href": "about.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Contact",
+      "href": "contact.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Get Started",
+      "href": "contact.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Explore Our Solutions →",
+      "href": "solutions.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Contact Us",
+      "href": "contact.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Learn more →",
+      "href": "solutions.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Learn more →",
+      "href": "solutions.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Learn more →",
+      "href": "solutions.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Learn more →",
+      "href": "solutions.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "See project →",
+      "href": "portfolio.html#ohland-botanica",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "See project →",
+      "href": "portfolio.html#maria-cafareli",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "See project →",
+      "href": "portfolio.html#crm-change",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "View full portfolio →",
+      "href": "portfolio.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Contact",
+      "href": "contact.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "JCP Just Code People",
+      "href": "index.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "info@justcodepeople.com",
+      "href": "mailto:info@justcodepeople.com",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "+49 157 54436602",
+      "href": "https://wa.me/4915754436602",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "www.justcodepeople.com",
+      "href": "https://www.justcodepeople.com",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "@just.code.people",
+      "href": "https://www.instagram.com/just.code.people/",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Just Code People",
+      "href": "https://www.linkedin.com/company/just-code-people/",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Privacy Policy",
+      "href": "privacy.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Chat with us on WhatsApp",
+      "href": "https://wa.me/4915754436602?text=Hello!%20I%20would%20like%20to%20know%20more%20about%20Just%20Code%20People's%20Salesforce%20solutions.",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "hasImgOnly": false,
+      "ariaLabel": "Chat with us on WhatsApp",
+      "title": "Chat with us on WhatsApp"
+    }
+  ],
+  "linksSemNome": 0,
+  "blank": [
+    {
+      "text": "Chat with us on WhatsApp",
+      "href": "https://wa.me/4915754436602?text=Hello!%20I%20would%20like%20to%20know%20more%20about%20Just%20Code%20People's%20Salesforce%20solutions.",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "hasImgOnly": false,
+      "ariaLabel": "Chat with us on WhatsApp",
+      "title": "Chat with us on WhatsApp"
+    }
+  ],
+  "blankSemNoopener": [],
+  "externosSemTargetBlank": 3,
+  "formControlsSemLabel": [],
+  "scripts": [
+    {
+      "src": "assets/js/i18n.js?v=49f10d1a",
+      "defer": false,
+      "async": false,
+      "inHead": false
+    },
+    {
+      "src": "assets/js/main.js?v=d493c8ce",
+      "defer": false,
+      "async": false,
+      "inHead": false
+    }
+  ],
+  "linksGenericos": [
+    "Contact Us -> contact.html",
+    "Learn more → -> solutions.html",
+    "Learn more → -> solutions.html",
+    "Learn more → -> solutions.html",
+    "Learn more → -> solutions.html",
+    "See project → -> portfolio.html#ohland-botanica",
+    "See project → -> portfolio.html#maria-cafareli",
+    "See project → -> portfolio.html#crm-change"
+  ],
+  "console": [],
+  "pageErrors": [],
+  "respostas4xx5xx": [],
+  "requisicoesFalhas": [],
+  "hostsRequisitados": [
+    "images.unsplash.com",
+    "fonts.googleapis.com",
+    "fonts.gstatic.com"
+  ]
+}

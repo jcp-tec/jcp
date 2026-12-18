@@ -1,0 +1,479 @@
+{
+  "page": "portfolio",
+  "lang": "en",
+  "htmlLang": "en",
+  "title": "Portfolio | Just Code People",
+  "desc": "Reference projects from companies Just Code People has worked with.",
+  "h1": [
+    "Our Reference Projects"
+  ],
+  "headingSkips": [
+    "h1->h3",
+    "h2->h4"
+  ],
+  "landmarks": {
+    "main": 1,
+    "header": 1,
+    "nav": 1,
+    "footer": 1
+  },
+  "imgs": [
+    {
+      "src": "assets/images/projects/previews/ohland-botanica-1.webp",
+      "alt": "Ohland Botânica homepage with a banner of seasonal flower arrangements",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": null,
+      "fetchpriority": null,
+      "natW": 1200,
+      "natH": 675,
+      "loaded": true,
+      "dispW": 299,
+      "dispH": 187,
+      "top": 701,
+      "fit": "cover",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/projects/previews/ohland-botanica-2.webp",
+      "alt": "Ohland Botânica plants page listing potted plants and table centerpieces",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": "lazy",
+      "fetchpriority": null,
+      "natW": 1200,
+      "natH": 675,
+      "loaded": true,
+      "dispW": 299,
+      "dispH": 187,
+      "top": 701,
+      "fit": "cover",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/projects/previews/ohland-botanica-3.webp",
+      "alt": "Ohland Botânica product page for a Philodendron in a ceramic pot",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": "lazy",
+      "fetchpriority": null,
+      "natW": 1200,
+      "natH": 675,
+      "loaded": true,
+      "dispW": 299,
+      "dispH": 187,
+      "top": 701,
+      "fit": "cover",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/projects/previews/ohland-botanica-4.webp",
+      "alt": "Ohland Botânica landscaping page with a glass vase of red flowers",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": "lazy",
+      "fetchpriority": null,
+      "natW": 1200,
+      "natH": 675,
+      "loaded": true,
+      "dispW": 299,
+      "dispH": 187,
+      "top": 701,
+      "fit": "cover",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/projects/ohland-botanica-crop.png",
+      "alt": "Ohland Botânica logo",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": "lazy",
+      "fetchpriority": null,
+      "natW": 1078,
+      "natH": 1058,
+      "loaded": true,
+      "dispW": 64,
+      "dispH": 64,
+      "top": 857,
+      "fit": "contain",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/projects/previews/maria-cafareli-1.webp",
+      "alt": "Maria Cafareli Cerâmica homepage with a ceramic pitcher and bowl on a table",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": null,
+      "fetchpriority": null,
+      "natW": 1200,
+      "natH": 675,
+      "loaded": true,
+      "dispW": 299,
+      "dispH": 187,
+      "top": 701,
+      "fit": "cover",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/projects/previews/maria-cafareli-2.webp",
+      "alt": "Maria Cafareli Cerâmica shop page with category filters and ceramic vases",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": "lazy",
+      "fetchpriority": null,
+      "natW": 1200,
+      "natH": 675,
+      "loaded": true,
+      "dispW": 299,
+      "dispH": 187,
+      "top": 701,
+      "fit": "cover",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/projects/previews/maria-cafareli-3.webp",
+      "alt": "Maria Cafareli Cerâmica product page for the Lotus G vase",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": "lazy",
+      "fetchpriority": null,
+      "natW": 1200,
+      "natH": 675,
+      "loaded": true,
+      "dispW": 299,
+      "dispH": 187,
+      "top": 701,
+      "fit": "cover",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/projects/maria-cafareli.jpg",
+      "alt": "Maria Cafareli Cerâmica logo",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": "lazy",
+      "fetchpriority": null,
+      "natW": 500,
+      "natH": 500,
+      "loaded": true,
+      "dispW": 64,
+      "dispH": 64,
+      "top": 857,
+      "fit": "cover",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/projects/previews/crm-change-1.webp",
+      "alt": "CRM Change homepage with a headline about starting a CRM project before choosing a vendor",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": null,
+      "fetchpriority": null,
+      "natW": 1200,
+      "natH": 675,
+      "loaded": true,
+      "dispW": 299,
+      "dispH": 187,
+      "top": 701,
+      "fit": "cover",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/projects/previews/crm-change-2.webp",
+      "alt": "CRM Change services section with three readiness check packages",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": "lazy",
+      "fetchpriority": null,
+      "natW": 1200,
+      "natH": 675,
+      "loaded": true,
+      "dispW": 299,
+      "dispH": 187,
+      "top": 701,
+      "fit": "cover",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/projects/previews/crm-change-3.webp",
+      "alt": "CRM Change section with three reasons to work together",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": "lazy",
+      "fetchpriority": null,
+      "natW": 1200,
+      "natH": 675,
+      "loaded": true,
+      "dispW": 299,
+      "dispH": 187,
+      "top": 701,
+      "fit": "cover",
+      "srcset": false
+    },
+    {
+      "src": "assets/images/projects/crm-change-badge.svg",
+      "alt": "CRM Change logo",
+      "hasWH": false,
+      "aspectCss": "auto",
+      "loading": "lazy",
+      "fetchpriority": null,
+      "natW": 96,
+      "natH": 96,
+      "loaded": true,
+      "dispW": 64,
+      "dispH": 64,
+      "top": 857,
+      "fit": "contain",
+      "srcset": false
+    }
+  ],
+  "imgsSemAlt": 0,
+  "imgsAltVazio": 0,
+  "links": [
+    {
+      "text": "JCP Just Code PeopleSpecialized Salesforce Solutions",
+      "href": "index.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Home",
+      "href": "index.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Solutions",
+      "href": "solutions.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Team",
+      "href": "team.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "About Us",
+      "href": "about.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Contact",
+      "href": "contact.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Get Started",
+      "href": "contact.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Visit website ↗",
+      "href": "https://www.ohlandbotanica.com/",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Visit website ↗",
+      "href": "https://mariacafareli.com.br/",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Visit website ↗",
+      "href": "https://crm.justcodepeople.com/",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "← Back to home",
+      "href": "index.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Contact",
+      "href": "contact.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "JCP Just Code People",
+      "href": "index.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "info@justcodepeople.com",
+      "href": "mailto:info@justcodepeople.com",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "+49 157 54436602",
+      "href": "https://wa.me/4915754436602",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "www.justcodepeople.com",
+      "href": "https://www.justcodepeople.com",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "@just.code.people",
+      "href": "https://www.instagram.com/just.code.people/",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Just Code People",
+      "href": "https://www.linkedin.com/company/just-code-people/",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Privacy Policy",
+      "href": "privacy.html",
+      "target": null,
+      "rel": null,
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Chat with us on WhatsApp",
+      "href": "https://wa.me/4915754436602?text=Hello!%20I%20would%20like%20to%20know%20more%20about%20Just%20Code%20People's%20Salesforce%20solutions.",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "hasImgOnly": false,
+      "ariaLabel": "Chat with us on WhatsApp",
+      "title": "Chat with us on WhatsApp"
+    }
+  ],
+  "linksSemNome": 0,
+  "blank": [
+    {
+      "text": "Visit website ↗",
+      "href": "https://www.ohlandbotanica.com/",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Visit website ↗",
+      "href": "https://mariacafareli.com.br/",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Visit website ↗",
+      "href": "https://crm.justcodepeople.com/",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "hasImgOnly": false,
+      "ariaLabel": null,
+      "title": null
+    },
+    {
+      "text": "Chat with us on WhatsApp",
+      "href": "https://wa.me/4915754436602?text=Hello!%20I%20would%20like%20to%20know%20more%20about%20Just%20Code%20People's%20Salesforce%20solutions.",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "hasImgOnly": false,
+      "ariaLabel": "Chat with us on WhatsApp",
+      "title": "Chat with us on WhatsApp"
+    }
+  ],
+  "blankSemNoopener": [],
+  "externosSemTargetBlank": 3,
+  "formControlsSemLabel": [],
+  "scripts": [
+    {
+      "src": "assets/js/i18n.js?v=49f10d1a",
+      "defer": false,
+      "async": false,
+      "inHead": false
+    },
+    {
+      "src": "assets/js/main.js?v=d493c8ce",
+      "defer": false,
+      "async": false,
+      "inHead": false
+    }
+  ],
+  "linksGenericos": [],
+  "console": [],
+  "pageErrors": [],
+  "respostas4xx5xx": [],
+  "requisicoesFalhas": [],
+  "hostsRequisitados": [
+    "fonts.googleapis.com",
+    "fonts.gstatic.com"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "page": "portfolio",
+  "lang": "en",
+  "width": 375,
+  "medidos": 39,
+  "falhas": [
+    {
+      "el": "p",
+      "text": "Join hundreds of satisfied European clie",
+      "section": "section.cta-band",
+      "large": false,
+      "fs": 17.6,
+      "ratio": 4.02,
+      "bestRatio": 7.15,
+      "fg": "rgb(219,234,254)",
+      "bg": "rgb(49,107,221)",
+      "req": 4.5
+    }
+  ],
+  "secoesEscuras": 25,
+  "piorEscura": [
+    {
+      "el": "p",
+      "text": "Join hundreds of satisfied European clie",
+      "section": "section.cta-band",
+      "large": false,
+      "fs": 17.6,
+      "ratio": 4.02,
+      "bestRatio": 7.15,
+      "fg": "rgb(219,234,254)",
+      "bg": "rgb(49,107,221)",
+      "req": 4.5
+    },
+    {
+      "el": "h2",
+      "text": "Ready to Transform Your Business?",
+      "section": "section.cta-band",
+      "large": true,
+      "fs": 26.25,
+      "ratio": 4.55,
+      "bestRatio": 8.72,
+      "fg": "rgb(255,255,255)",
+      "bg": "rgb(52,113,227)",
+      "req": 3
+    },
+    {
+      "el": "p.cnpj",
+      "text": "CNPJ: 67.097.293/0001-48",
+      "section": "footer.site-footer",
+      "large": false,
+      "fs": 13.6,
+      "ratio": 4.84,
+      "bestRatio": 4.84,
+      "fg": "rgb(147,197,253)",
+      "bg": "rgb(30,64,175)",
+      "req": 4.5
+    },
+    {
+      "el": "div.footer-bottom",
+      "text": "© 2026 Just Code People. All rights rese",
+      "section": "footer.site-footer",
+      "large": false,
+      "fs": 13.6,
+      "ratio": 4.84,
+      "bestRatio": 4.84,
+      "fg": "rgb(147,197,253)",
+      "bg": "rgb(30,64,175)",
+      "req": 4.5
+    },
+    {
+      "el": "a.btn.btn-white",
+      "text": "Contact",
+      "section": "section.cta-band",
+      "large": false,
+      "fs": 15.2,
+      "ratio": 5.17,
+      "bestRatio": 5.17,
+      "fg": "rgb(37,99,235)",
+      "bg": "rgb(255,255,255)",
+      "req": 4.5
+    }
+  ]
+}

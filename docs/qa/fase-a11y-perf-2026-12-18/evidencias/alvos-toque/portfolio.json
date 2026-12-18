@@ -1,0 +1,962 @@
+{
+  "375-en": {
+    "fechado": [
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 1",
+        "w": 30,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 2",
+        "w": 30,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 3",
+        "w": 30,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 4",
+        "w": 30,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 1",
+        "w": 30,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 2",
+        "w": 30,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 3",
+        "w": 30,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 1",
+        "w": 30,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 2",
+        "w": 30,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 3",
+        "w": 30,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      }
+    ],
+    "menuAberto": [
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 1",
+        "w": 30,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 2",
+        "w": 30,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 3",
+        "w": 30,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 4",
+        "w": 30,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 1",
+        "w": 30,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 2",
+        "w": 30,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 3",
+        "w": 30,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 1",
+        "w": 30,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 2",
+        "w": 30,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 3",
+        "w": 30,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      }
+    ],
+    "idiomaAberto": [
+      {
+        "el": "li",
+        "text": "🇺🇸 English",
+        "w": 176.8,
+        "h": 39.4,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "li",
+        "text": "🇧🇷 Português (BR)",
+        "w": 176.8,
+        "h": 39.4,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "li",
+        "text": "🇩🇪 Deutsch",
+        "w": 176.8,
+        "h": 39.4,
+        "inline": false,
+        "below24": false
+      }
+    ]
+  },
+  "375-de": {
+    "fechado": [
+      {
+        "el": "button.carousel-dot",
+        "text": "Zu Screenshot 1",
+        "w": 30,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Zu Screenshot 2",
+        "w": 30,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Zu Screenshot 3",
+        "w": 30,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Zu Screenshot 4",
+        "w": 30,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Zu Screenshot 1",
+        "w": 30,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Zu Screenshot 2",
+        "w": 30,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Zu Screenshot 3",
+        "w": 30,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Zu Screenshot 1",
+        "w": 30,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Zu Screenshot 2",
+        "w": 30,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Zu Screenshot 3",
+        "w": 30,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      }
+    ],
+    "menuAberto": [
+      {
+        "el": "button.carousel-dot",
+        "text": "Zu Screenshot 1",
+        "w": 30,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Zu Screenshot 2",
+        "w": 30,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Zu Screenshot 3",
+        "w": 30,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Zu Screenshot 4",
+        "w": 30,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Zu Screenshot 1",
+        "w": 30,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Zu Screenshot 2",
+        "w": 30,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Zu Screenshot 3",
+        "w": 30,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Zu Screenshot 1",
+        "w": 30,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Zu Screenshot 2",
+        "w": 30,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Zu Screenshot 3",
+        "w": 30,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      }
+    ],
+    "idiomaAberto": [
+      {
+        "el": "li",
+        "text": "🇺🇸 English",
+        "w": 176.8,
+        "h": 39.4,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "li",
+        "text": "🇧🇷 Português (BR)",
+        "w": 176.8,
+        "h": 39.4,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "li",
+        "text": "🇩🇪 Deutsch",
+        "w": 176.8,
+        "h": 39.4,
+        "inline": false,
+        "below24": false
+      }
+    ]
+  },
+  "414-en": {
+    "fechado": [
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 1",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 2",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 3",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 4",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 1",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 2",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 3",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 1",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 2",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 3",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      }
+    ],
+    "menuAberto": [
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 1",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 2",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 3",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 4",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 1",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 2",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 3",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 1",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 2",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 3",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      }
+    ],
+    "idiomaAberto": [
+      {
+        "el": "li",
+        "text": "🇺🇸 English",
+        "w": 176.8,
+        "h": 39.4,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "li",
+        "text": "🇧🇷 Português (BR)",
+        "w": 176.8,
+        "h": 39.4,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "li",
+        "text": "🇩🇪 Deutsch",
+        "w": 176.8,
+        "h": 39.4,
+        "inline": false,
+        "below24": false
+      }
+    ]
+  },
+  "768-en": {
+    "fechado": [
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 1",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 2",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 3",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 4",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 1",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 2",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 3",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 1",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 2",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 3",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      }
+    ],
+    "menuAberto": [
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 1",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 2",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 3",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 4",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 1",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 2",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 3",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 1",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 2",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 3",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      }
+    ],
+    "idiomaAberto": [
+      {
+        "el": "li",
+        "text": "🇺🇸 English",
+        "w": 176.8,
+        "h": 39.4,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "li",
+        "text": "🇧🇷 Português (BR)",
+        "w": 176.8,
+        "h": 39.4,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "li",
+        "text": "🇩🇪 Deutsch",
+        "w": 176.8,
+        "h": 39.4,
+        "inline": false,
+        "below24": false
+      }
+    ]
+  },
+  "960-en": {
+    "fechado": [
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 1",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 2",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 3",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 4",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 1",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 2",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 3",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 1",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 2",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 3",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      }
+    ],
+    "menuAberto": [
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 1",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 2",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 3",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 4",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 1",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 2",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 3",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 1",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 2",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "button.carousel-dot",
+        "text": "Go to screenshot 3",
+        "w": 36,
+        "h": 44,
+        "inline": false,
+        "below24": false
+      }
+    ],
+    "idiomaAberto": [
+      {
+        "el": "li",
+        "text": "🇺🇸 English",
+        "w": 176.8,
+        "h": 39.4,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "li",
+        "text": "🇧🇷 Português (BR)",
+        "w": 176.8,
+        "h": 39.4,
+        "inline": false,
+        "below24": false
+      },
+      {
+        "el": "li",
+        "text": "🇩🇪 Deutsch",
+        "w": 176.8,
+        "h": 39.4,
+        "inline": false,
+        "below24": false
+      }
+    ]
+  }
+}

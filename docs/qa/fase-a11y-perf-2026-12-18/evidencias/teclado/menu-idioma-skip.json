@@ -1,0 +1,117 @@
+{
+  "menu": {
+    "inicial": {
+      "expanded": "false",
+      "navOpen": false,
+      "active": "BUTTON.nav-toggle \"☰\""
+    },
+    "aposEnter": {
+      "expanded": "true",
+      "navOpen": true,
+      "active": "BUTTON.nav-toggle \"☰\""
+    },
+    "aposEnter2": {
+      "expanded": "false",
+      "navOpen": false,
+      "active": "BUTTON.nav-toggle \"☰\""
+    },
+    "aposEspaco": {
+      "expanded": "true",
+      "navOpen": true,
+      "active": "BUTTON.nav-toggle \"☰\""
+    },
+    "tabAposAbrir": {
+      "expanded": "true",
+      "navOpen": true,
+      "active": "A.btn btn-primary \"Explore Our Solutions →\""
+    },
+    "tab2": {
+      "expanded": "true",
+      "navOpen": true,
+      "active": "A.btn btn-outline-white \"Contact Us\""
+    },
+    "langSwitchVisivelAberto": true,
+    "aposEsc": {
+      "expanded": "true",
+      "navOpen": true,
+      "active": "BUTTON.nav-toggle \"☰\""
+    },
+    "fechadoLinksVisiveis": false,
+    "fechadoLangSwitchVisivel": false
+  },
+  "lang": {
+    "inicial": {
+      "open": false,
+      "expanded": "false",
+      "lang": "en",
+      "stored": "en",
+      "active": "BUTTON.lang-switch \"🇺🇸 EN▾\""
+    },
+    "aposEnter": {
+      "open": true,
+      "expanded": "true",
+      "lang": "en",
+      "stored": "en",
+      "active": "BUTTON.lang-switch \"🇺🇸 EN▾\""
+    },
+    "tab1": {
+      "open": true,
+      "expanded": "true",
+      "lang": "en",
+      "stored": "en",
+      "active": "A.btn-outline \"Get Started\""
+    },
+    "arrowDown": {
+      "open": true,
+      "expanded": "true",
+      "lang": "en",
+      "stored": "en",
+      "active": "BUTTON.lang-switch \"🇺🇸 EN▾\""
+    },
+    "arrowDownEnter": {
+      "open": false,
+      "expanded": "false",
+      "lang": "en",
+      "stored": "en",
+      "active": "BUTTON.lang-switch \"🇺🇸 EN▾\""
+    },
+    "optionsFocusable": [
+      {
+        "text": "🇺🇸  English",
+        "tabindex": null,
+        "role": "option"
+      },
+      {
+        "text": "🇧🇷  Português (BR)",
+        "tabindex": null,
+        "role": "option"
+      },
+      {
+        "text": "🇩🇪  Deutsch",
+        "tabindex": null,
+        "role": "option"
+      }
+    ],
+    "tentativaTrocarSoComTeclado": {
+      "open": true,
+      "expanded": "true",
+      "lang": "en",
+      "stored": "en",
+      "active": "BUTTON.lang-switch \"🇺🇸 EN▾\""
+    },
+    "aposEsc": {
+      "open": false,
+      "expanded": "false",
+      "lang": "en",
+      "stored": "en",
+      "active": "BUTTON.lang-switch \"🇺🇸 EN▾\""
+    },
+    "conseguiuTrocarPorTeclado": false
+  },
+  "skip": {
+    "primeiroFoco": "A \"JCP\n        Just Code PeopleSp\" index.html",
+    "temMain": true,
+    "mainId": null,
+    "linkAncora": []
+  }
+}

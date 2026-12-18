@@ -1,0 +1,138 @@
+{
+  "page": "solutions",
+  "mode": "desktop",
+  "lighthouse": "13.9.0",
+  "runWarnings": [],
+  "finalUrl": "http://127.0.0.1:4174/solutions.html",
+  "scores": {
+    "performance": 100,
+    "accessibility": 94,
+    "best-practices": 100,
+    "seo": 100
+  },
+  "metrics": {
+    "LCP_ms": 581,
+    "FCP_ms": 581,
+    "CLS": 0.036,
+    "TBT_ms": 0,
+    "SI_ms": 581,
+    "TTI_ms": 581
+  },
+  "totalBytes": 469047,
+  "requests": 10,
+  "externalHosts": [
+    "fonts.googleapis.com",
+    "images.unsplash.com",
+    "fonts.gstatic.com"
+  ],
+  "issues": [
+    {
+      "id": "color-contrast",
+      "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+      "score": 0,
+      "displayValue": "",
+      "items": 1,
+      "sample": [
+        "<span class=\"whatsapp-float-label\" translate=\"no\">"
+      ]
+    },
+    {
+      "id": "heading-order",
+      "title": "Heading elements are not in a sequentially-descending order",
+      "score": 0,
+      "displayValue": "",
+      "items": 2,
+      "sample": [
+        "<h3>",
+        "<h4>"
+      ]
+    },
+    {
+      "id": "label-content-name-mismatch",
+      "title": "Elements with visible text labels do not have matching accessible names.",
+      "score": 0,
+      "displayValue": "",
+      "items": 1,
+      "sample": [
+        "<button class=\"lang-switch\" type=\"button\" aria-haspopup=\"listbox\" aria-expanded=\"false\" aria-label=\"Language / Idioma / Sprache\">"
+      ]
+    },
+    {
+      "id": "unminified-css",
+      "title": "Minify CSS",
+      "score": 0.5,
+      "displayValue": "Est savings of 18 KiB",
+      "items": 1,
+      "sample": [
+        "http://127.0.0.1:4174/assets/css/style.css?v=f604b70c"
+      ]
+    },
+    {
+      "id": "unminified-javascript",
+      "title": "Minify JavaScript",
+      "score": 0.5,
+      "displayValue": "Est savings of 6 KiB",
+      "items": 1,
+      "sample": [
+        "http://127.0.0.1:4174/assets/js/main.js?v=d493c8ce"
+      ]
+    },
+    {
+      "id": "unused-css-rules",
+      "title": "Reduce unused CSS",
+      "score": 0.5,
+      "displayValue": "Est savings of 43 KiB",
+      "items": 1,
+      "sample": [
+        "http://127.0.0.1:4174/assets/css/style.css?v=f604b70c"
+      ]
+    },
+    {
+      "id": "document-latency-insight",
+      "title": "Document request latency",
+      "score": 0.5,
+      "displayValue": "Est savings of 15 KiB",
+      "items": 0,
+      "sample": []
+    },
+    {
+      "id": "image-delivery-insight",
+      "title": "Improve image delivery",
+      "score": 0.5,
+      "displayValue": "Est savings of 122 KiB",
+      "items": 3,
+      "sample": [
+        "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80"
+      ]
+    },
+    {
+      "id": "lcp-discovery-insight",
+      "title": "LCP request discovery",
+      "score": 0,
+      "displayValue": "",
+      "items": 2,
+      "sample": []
+    },
+    {
+      "id": "network-dependency-tree-insight",
+      "title": "Network dependency tree",
+      "score": 0,
+      "displayValue": "",
+      "items": 3,
+      "sample": []
+    },
+    {
+      "id": "render-blocking-insight",
+      "title": "Render-blocking requests",
+      "score": 0,
+      "displayValue": "Est savings of 320 ms",
+      "items": 2,
+      "sample": [
+        "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap",
+        "http://127.0.0.1:4174/assets/css/style.css?v=f604b70c"
+      ]
+    }
+  ]
+}
