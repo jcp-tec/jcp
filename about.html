@@ -1,15 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- @partial head-start -->
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- @end head-start -->
   <title>About Us | Just Code People</title>
   <meta name="description" content="Just Code People is a Brazilian technology company based in Curitiba, specialized in Salesforce solutions and built to work without borders." />
+  <!-- @partial head-end -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22><rect width=%2224%22 height=%2224%22 rx=%225%22 fill=%22%232563eb%22/><text x=%2212%22 y=%2216.5%22 font-family=%22Arial%22 font-size=%228%22 font-weight=%22700%22 fill=%22white%22 text-anchor=%22middle%22>JCP</text></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" />
-  <link rel="stylesheet" href="assets/css/style.css?v=fb6d0991" />
+  <link rel="stylesheet" href="assets/css/style.css?v=e855887b" />
+  <!-- @end head-end -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -42,6 +46,7 @@
 </head>
 <body>
 
+  <!-- @partial header -->
   <header class="site-header">
     <div class="container header-inner">
       <a href="index.html" class="logo">
@@ -62,6 +67,7 @@
       <button class="nav-toggle" type="button" aria-label="Toggle menu">☰</button>
     </div>
   </header>
+  <!-- @end header -->
 
   <main class="about-page">
     <section class="hero" id="hero">
@@ -168,27 +174,21 @@
             <div class="carousel-track" tabindex="0">
               <figure class="carousel-slide">
                 <img src="assets/images/hq/hq-01.jpg" alt="Three wooden bar stools at a kitchen counter, with sliding glass doors opening to the garden." />
-                <figcaption class="media-caption"><strong>Open kitchen counter</strong></figcaption>
               </figure>
               <figure class="carousel-slide">
                 <img src="assets/images/hq/hq-02.jpg" loading="lazy" alt="A laptop on a side table next to a black woven armchair and potted plants on the terrace." />
-                <figcaption class="media-caption"><strong>Work corner on the terrace</strong></figcaption>
               </figure>
               <figure class="carousel-slide">
                 <img src="assets/images/hq/hq-03.jpg" loading="lazy" alt="Terrace with a black armchair, side table and potted plants beside a glass railing." />
-                <figcaption class="media-caption"><strong>Terrace</strong></figcaption>
               </figure>
               <figure class="carousel-slide">
                 <img src="assets/images/hq/hq-04.jpg" loading="lazy" alt="Lounge area with a tan sofa, a small white side table and a textured grey wall." />
-                <figcaption class="media-caption"><strong>Lounge area</strong></figcaption>
               </figure>
               <figure class="carousel-slide">
                 <img src="assets/images/hq/hq-05.jpg" loading="lazy" alt="Wooden slats and a stone staircase leading toward the lounge." />
-                <figcaption class="media-caption"><strong>Staircase</strong></figcaption>
               </figure>
               <figure class="carousel-slide">
                 <img src="assets/images/hq/hq-06.jpg" loading="lazy" alt="Stone staircase with wooden slats beside a glass-walled room with an armchair." />
-                <figcaption class="media-caption"><strong>Stairs and glass</strong></figcaption>
               </figure>
             </div>
             <button class="carousel-btn carousel-prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg></button>
@@ -393,6 +393,7 @@
     </section>
   </main>
 
+  <!-- @partial footer -->
   <footer class="site-footer">
     <div class="container footer-top">
       <div class="footer-brand">
@@ -414,140 +415,27 @@
         </ul>
       </div>
       <div>
-        <h4>Language / Idioma / Sprache</h4>
-        <div class="lang-options">
-          <label><input type="radio" name="lang" data-lang-select value="en" checked /> 🇺🇸 English</label>
-          <label><input type="radio" name="lang" data-lang-select value="pt" /> 🇧🇷 Portuguese (BR)</label>
-          <label><input type="radio" name="lang" data-lang-select value="de" /> 🇩🇪 German</label>
-        </div>
+        <h4>Legal &amp; Privacy</h4>
+        <ul class="footer-list">
+          <li>🔒 <a href="privacy.html">Privacy Policy</a></li>
+        </ul>
       </div>
     </div>
     <div class="footer-bottom">© 2026 Just Code People. All rights reserved.</div>
   </footer>
+  <!-- @end footer -->
 
   <!-- Floating WhatsApp button (same block on every page). The company number appears in 2 places:
-       the footer link and this button's href (assets/js/main.js?v=ff0e9f71 rebuilds the href per language
+       the footer link and this button's href (assets/js/main.js?v=747834a1 rebuilds the href per language
        from this one; keep both in sync when changing the number). -->
+  <!-- @partial whatsapp -->
   <a class="whatsapp-float" href="https://wa.me/4915754436602?text=Hello%21%20I%20would%20like%20to%20know%20more%20about%20Just%20Code%20People%27s%20Salesforce%20solutions." data-wa-number="4915754436602" data-wa-text="Hello! I would like to know more about Just Code People's Salesforce solutions." target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp" title="Chat with us on WhatsApp">
     <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.23-8.22 8.23zm4.52-6.16c-.25-.12-1.47-.73-1.7-.82-.23-.08-.39-.12-.56.12-.17.25-.64.82-.78.98-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.23-.16-.48-.29z"/></svg>
     <span class="whatsapp-float-label" translate="no">WhatsApp</span>
   </a>
+  <!-- @end whatsapp -->
 
-  <script src="assets/js/i18n.js?v=2c0ad064"></script>
-  <!-- About page: PT/DE strings for the redesigned sections. Merged into window.JCP_I18N
-       before main.js reads it; keys already in i18n.js are never overwritten. -->
-  <script>
-  (function () {
-    var I = window.JCP_I18N;
-    if (!I) return;
-    // [English source text, PT-BR, DE]
-    var rows = [
-      ['Get to know Just Code People', 'Conheça a Just Code People', 'Lernen Sie Just Code People kennen'],
-      ['Brazilian technology company specialized in Salesforce, built to work without borders.', 'Empresa brasileira de tecnologia especializada em Salesforce, pensada para atuar sem fronteiras.', 'Brasilianisches Technologieunternehmen, spezialisiert auf Salesforce und grenzenlos ausgerichtet.'],
-      ['01 · Who we are', '01 · Quem somos', '01 · Wer wir sind'],
-      ['We are a Brazilian technology company based in Curitiba, Paraná, specialized in Salesforce solutions and committed to the digital transformation of businesses in Brazil and abroad. We combine technical expertise, innovation and a bilingual team to deliver tailored solutions that meet each client\'s needs.', 'Somos uma empresa brasileira de tecnologia, com sede em Curitiba, Paraná, especializada em soluções Salesforce e comprometida com a transformação digital de negócios no Brasil e no exterior. Combinamos conhecimento técnico, inovação e uma equipe bilíngue para oferecer soluções personalizadas que atendam às necessidades de cada cliente.', 'Wir sind ein brasilianisches Technologieunternehmen mit Sitz in Curitiba, Paraná, spezialisiert auf Salesforce-Lösungen und der digitalen Transformation von Unternehmen in Brasilien und im Ausland verpflichtet. Wir verbinden technisches Know-how, Innovation und ein zweisprachiges Team, um maßgeschneiderte Lösungen für die Bedürfnisse jedes Kunden zu liefern.'],
-      ['Our work ranges from implementing Salesforce solutions to custom development, always focused on efficiency, scalability and results. More than implementing technology, we build lasting partnerships and drive the sustainable growth of your business.', 'Nossa atuação abrange desde a implementação de soluções Salesforce até o desenvolvimento sob medida, sempre com foco em eficiência, escalabilidade e resultados. Mais do que implementar tecnologia, buscamos construir parcerias duradouras e impulsionar o crescimento sustentável do seu negócio.', 'Unsere Arbeit reicht von der Implementierung von Salesforce-Lösungen bis zur individuellen Entwicklung, stets mit Fokus auf Effizienz, Skalierbarkeit und Ergebnisse. Mehr als nur Technologie einzuführen, bauen wir langfristige Partnerschaften auf und fördern das nachhaltige Wachstum Ihres Unternehmens.'],
-      ['Headquarters in Paraná', 'Sede física no Paraná', 'Hauptsitz in Paraná'],
-      ['Technical specialization', 'Especialização técnica', 'Technische Spezialisierung'],
-      ['Without borders', 'Sem fronteiras', 'Ohne Grenzen'],
-      ['Brazil and abroad', 'Brasil e exterior', 'Brasilien und Ausland'],
-      ['Who leads us', 'Quem nos lidera', 'Wer uns führt'],
-      ['Go to photo', 'Ir para a foto', 'Gehe zu Foto'],
-      ['Our leadership', 'Nossa liderança', 'Unsere Führung'],
-      ['Our leadership connects our clients\' needs with the company\'s organization and evolution.', 'Nossa liderança atua para conectar as necessidades de nossos clientes à organização e à evolução da empresa.', 'Unsere Führung verbindet die Bedürfnisse unserer Kunden mit der Organisation und Weiter\u00ADentwicklung des Unternehmens.'],
-      ['Responsible for operational management, process efficiency and strategic alignment of Just Code People\'s activities. Focuses on organizing operations and the quality of execution.', 'Responsável pela gestão operacional, eficiência dos processos e alinhamento estratégico das atividades da Just Code People. Sua atuação concentra-se na organização da operação e na qualidade da execução.', 'Verantwortlich für das operative Management, die Prozesseffizienz und die strategische Ausrichtung der Aktivitäten von Just Code People. Fokus auf Organisation des Betriebs und Qualität der Umsetzung.'],
-      ['Responsible for marketing strategy, brand positioning and market expansion, helping bring the company closer to international clients and partners.', 'Responsável pela estratégia de marketing, posicionamento da marca e expansão de mercado, contribuindo para aproximar a empresa de clientes e parceiros internacionais.', 'Verantwortlich für Marketingstrategie, Markenpositionierung und Marktexpansion und trägt dazu bei, das Unternehmen internationalen Kunden und Partnern näherzubringen.'],
-      ['Borderless service', 'Atendimento sem fronteiras', 'Service ohne Grenzen'],
-      ['A bilingual team, close to your business.', 'Uma equipe bilíngue, próxima do seu negócio.', 'Ein zweisprachiges Team, nah an Ihrem Geschäft.'],
-      ['We have a bilingual team to make communication with international clients easier. This closeness helps us understand requirements, keep decisions transparent and follow deliveries from start to finish.', 'Contamos com uma equipe bilíngue para facilitar a comunicação com clientes internacionais. Essa proximidade contribui para o entendimento dos requisitos, a transparência nas decisões e o acompanhamento das entregas do início ao fim.', 'Unser zweisprachiges Team erleichtert die Kommunikation mit internationalen Kunden. Diese Nähe hilft uns, Anforderungen zu verstehen, Entscheidungen transparent zu halten und Lieferungen von Anfang bis Ende zu begleiten.'],
-      ['Borderless communication', 'Comunicação sem fronteiras', 'Kommunikation ohne Grenzen'],
-      ['Portuguese and English throughout the whole project.', 'Português e inglês ao longo de todo o projeto.', 'Portugiesisch und Englisch während des gesamten Projekts.'],
-      ['Closeness and transparency', 'Proximidade e transparência', 'Nähe und Transparenz'],
-      ['Shared decisions and continuous follow-up.', 'Decisões compartilhadas e acompanhamento contínuo.', 'Gemeinsame Entscheidungen und kontinuierliche Begleitung.'],
-      ['Two speech bubbles on a desk, one blue saying "Hello" and one yellow saying "Hallo!", next to notebooks and a coffee cup.', 'Dois balões de fala sobre uma mesa, um azul dizendo "Hello" e um amarelo dizendo "Hallo!", ao lado de cadernos e uma xícara de café.', 'Zwei Sprechblasen auf einem Schreibtisch, eine blaue mit „Hello“ und eine gelbe mit „Hallo!“, neben Notizbüchern und einer Kaffeetasse.'],
-      ['Get to know our workplace', 'Conheça nosso ambiente', 'Lernen Sie unser Umfeld kennen'],
-      ['Collaboration and professionalism are part of how we work.', 'Colaboração e profissionalismo fazem parte da nossa forma de trabalhar.', 'Zusammen\u00ADarbeit und Profes\u00ADsionalität gehören zu unserer Arbeitsweise.'],
-      ['We value knowledge sharing, teamwork and clear communication. Our environment is oriented to collaboration across specialties, continuous learning and care for the quality of every delivery.', 'Valorizamos a troca de conhecimento, o trabalho em equipe e a comunicação clara. Nosso ambiente é orientado à colaboração entre especialidades, ao aprendizado contínuo e ao cuidado com a qualidade de cada entrega.', 'Wir schätzen Wissensaustausch, Teamarbeit und klare Kommunikation. Unser Umfeld ist auf Zusammen\u00ADarbeit zwischen den Fachbereichen, kontinuierliches Lernen und Sorgfalt bei jeder Lieferung ausgerichtet.'],
-      ['Knowledge exchange', 'Troca de conhecimento', 'Wissensaustausch'],
-      ['Continuous learning across specialties.', 'Aprendizado contínuo entre especialidades.', 'Kontinuierliches Lernen zwischen Fachbereichen.'],
-      ['Quality in every delivery', 'Qualidade em cada entrega', 'Qualität in jeder Lieferung'],
-      ['Organization, clarity and accountability.', 'Organização, clareza e responsabilidade.', 'Organisation, Klarheit und Verantwortung.'],
-      ['Our headquarters', 'Nossa sede', 'Unser Hauptsitz'],
-      ['Headquarters', 'Sede física', 'Hauptsitz'],
-      ['PR • Brazil', 'PR • Brasil', 'PR • Brasilien'],
-      ['Photo of our headquarters coming soon', 'Foto da nossa sede em breve', 'Foto unseres Hauptsitzes folgt'],
-      ['Previous photo', 'Foto anterior', 'Vorheriges Foto'],
-      ['Next photo', 'Próxima foto', 'Nächstes Foto'],
-      ['Choose a photo', 'Escolha uma foto', 'Foto auswählen'],
-      ['Our development team', 'Nosso time de desenvolvimento', 'Unser Entwicklungsteam'],
-      ['Different specialties. One goal: delivering the right solution.', 'Diferentes especialidades. Um único objetivo: entregar a solução certa.', 'Verschiedene Fachgebiete. Ein Ziel: die richtige Lösung liefern.'],
-      ['Development team member (photo coming soon)', 'Integrante do time de desenvolvimento (foto em breve)', 'Mitglied des Entwicklungsteams (Foto folgt)'],
-      ['Project Manager / Product Owner', 'Project Manager / Product Owner', 'Project Manager / Product Owner'],
-      ['Project Management', 'Gestão de Projetos', 'Projektmanagement'],
-      ['Organizes priorities, deadlines and deliveries.', 'Organiza prioridades, prazos e entregas.', 'Organisiert Prioritäten, Fristen und Lieferungen.'],
-      ['Business Analysis', 'Análise de Negócios', 'Geschäftsanalyse'],
-      ['Translates challenges into clear requirements.', 'Traduz desafios em requisitos claros.', 'Übersetzt Heraus\u00ADforderungen in klare Anforderungen.'],
-      ['Software Architecture', 'Arquitetura de Software', 'Software\u00ADarchitektur'],
-      ['Structures sustainable, scalable solutions.', 'Estrutura soluções sustentáveis e escaláveis.', 'Strukturiert nachhaltige, skalierbare Lösungen.'],
-      ['Salesforce Development', 'Desenvolvimento Salesforce', 'Salesforce-Entwicklung'],
-      ['Builds features, customizations and integrations.', 'Cria funcionalidades, personalizações e integrações.', 'Entwickelt Funktionen, Anpassungen und Integrationen.'],
-      ['Quality Assurance', 'Quality Assurance', 'Qualitäts\u00ADsicherung'],
-      ['Tests and validates deliveries.', 'Testa e valida as entregas.', 'Testet und validiert Lieferungen.'],
-      ['DevOps and Infrastructure', 'DevOps e Infraestrutura', 'DevOps und Infrastruktur'],
-      ['Supports deployment and environment stability.', 'Apoia implantação e estabilidade dos ambientes.', 'Unterstützt Bereitstellung und Stabilität der Umgebungen.'],
-      ['What we do', 'O que fazemos', 'Was wir tun'],
-      ['End-to-end Salesforce solutions.', 'Soluções Salesforce de ponta a ponta.', 'Salesforce-Lösungen von A bis Z.'],
-      ['We adapt technology to each client\'s processes and goals.', 'Adaptamos a tecnologia aos processos e objetivos de cada cliente.', 'Wir passen die Technologie an die Prozesse und Ziele jedes Kunden an.'],
-      ['Implementation & customization', 'Implementação e personalização', 'Implementierung & Anpassung'],
-      ['Custom configuration and development for the client\'s processes.', 'Configuração e desenvolvimento sob medida para os processos do cliente.', 'Maßgeschneiderte Konfiguration und Entwicklung für die Prozesse des Kunden.'],
-      ['Systems integration', 'Integração de sistemas', 'Systemintegration'],
-      ['Connecting Salesforce with existing tools and platforms.', 'Conexão do Salesforce com ferramentas e plataformas existentes.', 'Anbindung von Salesforce an bestehende Tools und Plattformen.'],
-      ['Support & administration', 'Suporte e administração', 'Support & Administration'],
-      ['Maintenance, follow-up and continuous evolution of the Salesforce environment.', 'Manutenção, acompanhamento e evolução contínua do ambiente Salesforce.', 'Wartung, Betreuung und kontinuierliche Weiter\u00ADentwicklung der Salesforce-Umgebung.'],
-      ['Training & capacity building', 'Treinamento e capacitação', 'Schulung & Befähigung'],
-      ['Training teams to make better use of the platform.', 'Capacitação das equipes para utilizar melhor a plataforma.', 'Schulung der Teams für eine bessere Nutzung der Plattform.'],
-      ['Feature development', 'Desenvolvimento de funcionalidades', 'Funktions\u00ADentwicklung'],
-      ['Creating features, customizations, automations and integrations that turn specific needs into efficient, scalable Salesforce solutions.', 'Criação de funcionalidades, personalizações, automações e integrações que transformam necessidades específicas em soluções Salesforce eficientes e escaláveis.', 'Entwicklung von Funktionen, Anpassungen, Automatisierungen und Integrationen, die spezifische Anforderungen in effiziente, skalierbare Salesforce-Lösungen verwandeln.'],
-      ['How we work', 'Como trabalhamos', 'Wie wir arbeiten'],
-      ['A clear, collaborative, quality-driven process.', 'Um processo claro, colaborativo e orientado à qualidade.', 'Ein klarer, kollaborativer und qualitätsorientierter Prozess.'],
-      ['We understand the challenge', 'Entendemos o desafio', 'Wir verstehen die Heraus\u00ADforderung'],
-      ['Understanding the needs.', 'Entendimento das necessidades.', 'Verständnis der Anforderungen.'],
-      ['We plan the solution', 'Planejamos a solução', 'Wir planen die Lösung'],
-      ['Scope, priorities and architecture.', 'Escopo, prioridades e arquitetura.', 'Umfang, Prioritäten und Architektur.'],
-      ['We build', 'Desenvolvemos', 'Wir entwickeln'],
-      ['Features and integrations.', 'Funcionalidades e integrações.', 'Funktionen und Integrationen.'],
-      ['We validate', 'Validamos', 'Wir validieren'],
-      ['Testing and validation of deliveries.', 'Testes e validação das entregas.', 'Tests und Validierung der Lieferungen.'],
-      ['We support the evolution', 'Apoiamos a evolução', 'Wir begleiten die Weiter\u00ADentwicklung'],
-      ['Delivery, support and continuous improvement.', 'Entrega, suporte e melhoria contínua.', 'Lieferung, Support und kontinuierliche Verbesserung.'],
-      ['Why Just Code People?', 'Por que a Just Code People?', 'Warum Just Code People?'],
-      ['Technical specialization with human closeness.', 'Especialização técnica com proximidade humana.', 'Technische Spezialisierung mit menschlicher Nähe.'],
-      ['We combine Salesforce focus, diverse technical skills, bilingual service and an agile, collaborative approach. We aim to build relationships of trust and solutions consistent with each client\'s real needs.', 'Combinamos foco em Salesforce, diferentes competências técnicas, atendimento bilíngue e uma abordagem ágil e colaborativa. Buscamos construir relações de confiança e soluções coerentes com as necessidades reais de cada cliente.', 'Wir verbinden Salesforce-Fokus, vielfältige technische Kompetenzen, zweisprachigen Service und einen agilen, kollaborativen Ansatz. Wir möchten Vertrauensbeziehungen und Lösungen aufbauen, die den tatsächlichen Bedürfnissen jedes Kunden entsprechen.'],
-      ['Salesforce specialization', 'Especialização Salesforce', 'Salesforce-Spezialisierung'],
-      ['Technical knowledge focused on the platform.', 'Conhecimento técnico focado na plataforma.', 'Technisches Wissen mit Fokus auf die Plattform.'],
-      ['Multidisciplinary team', 'Equipe multidisciplinar', 'Multi\u00ADdisziplinäres Team'],
-      ['Management, analysis, architecture, development and quality.', 'Gestão, análise, arquitetura, desenvolvimento e qualidade.', 'Management, Analyse, Architektur, Entwicklung und Qualität.'],
-      ['Bilingual service', 'Atendimento bilíngue', 'Zweisprachiger Service'],
-      ['Close communication with international clients.', 'Comunicação próxima com clientes internacionais.', 'Enge Kommunikation mit internationalen Kunden.'],
-      ['Quality and goals', 'Qualidade e objetivos', 'Qualität und Ziele'],
-      ['Solutions consistent with real business needs.', 'Soluções coerentes com necessidades reais do negócio.', 'Lösungen, die zu den tatsächlichen Geschäfts\u00ADanforderungen passen.'],
-      ['Our commitment to you', 'Nosso compromisso com você', 'Unser Versprechen an Sie'],
-      ['Your challenge is the starting point. The solution is built together.', 'Seu desafio é o ponto de partida. A solução é construída em conjunto.', 'Ihre Heraus\u00ADforderung ist der Ausgangspunkt. Die Lösung entsteht gemeinsam.'],
-      ['Our commitment is to deliver technology with purpose, transparent communication and attention to quality, developing solutions that contribute to your business\'s efficiency and growth.', 'Nosso compromisso é oferecer tecnologia com propósito, comunicação transparente e atenção à qualidade, desenvolvendo soluções que contribuam para a eficiência e o crescimento do seu negócio.', 'Unser Versprechen ist Technologie mit Sinn, transparente Kommunikation und Liebe zur Qualität – Lösungen, die zur Effizienz und zum Wachstum Ihres Unternehmens beitragen.'],
-      ['Talk to our team', 'Fale com nosso time', 'Sprechen Sie mit unserem Team']
-    ];
-    rows.forEach(function (r) {
-      if (!(r[0] in I.pt)) I.pt[r[0]] = r[1];
-      if (!(r[0] in I.de)) I.de[r[0]] = r[2];
-    });
-    I.meta = I.meta || {};
-    var d = 'Just Code People is a Brazilian technology company based in Curitiba, specialized in Salesforce solutions and built to work without borders.';
-    if (!I.meta[d]) I.meta[d] = {
-      pt: 'A Just Code People é uma empresa brasileira de tecnologia sediada em Curitiba, especializada em soluções Salesforce e pensada para atuar sem fronteiras.',
-      de: 'Just Code People ist ein brasilianisches Technologieunternehmen mit Sitz in Curitiba, spezialisiert auf Salesforce-Lösungen und grenzenlos ausgerichtet.'
-    };
-  })();
-  </script>
-  <script src="assets/js/main.js?v=ff0e9f71"></script>
+  <script src="assets/js/i18n.js?v=7e9824e4"></script>
+  <script src="assets/js/main.js?v=747834a1"></script>
 </body>
 </html>
