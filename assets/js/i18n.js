@@ -272,17 +272,11 @@ window.JCP_I18N = {
     'Opening your email app...': 'Abrindo o seu aplicativo de e-mail...',
 
     /* About page: headquarters carousel */
-    'Open kitchen counter': 'Balcão da cozinha',
     'Three wooden bar stools at a kitchen counter, with sliding glass doors opening to the garden.': 'Três bancos altos de madeira em um balcão de cozinha, com portas de vidro de correr para o jardim.',
-    'Work corner on the terrace': 'Cantinho de trabalho no terraço',
     'A laptop on a side table next to a black woven armchair and potted plants on the terrace.': 'Um notebook sobre uma mesa lateral ao lado de uma poltrona preta trançada e vasos de plantas no terraço.',
-    'Terrace': 'Terraço',
     'Terrace with a black armchair, side table and potted plants beside a glass railing.': 'Terraço com poltrona preta, mesa lateral e vasos de plantas ao lado de um guarda-corpo de vidro.',
-    'Lounge area': 'Área de descanso',
     'Lounge area with a tan sofa, a small white side table and a textured grey wall.': 'Área de descanso com sofá bege, uma pequena mesa lateral branca e parede cinza texturizada.',
-    'Staircase': 'Escada',
     'Wooden slats and a stone staircase leading toward the lounge.': 'Ripas de madeira e uma escada de pedra que leva à área de descanso.',
-    'Stairs and glass': 'Escada e vidro',
     'Stone staircase with wooden slats beside a glass-walled room with an armchair.': 'Escada de pedra com ripas de madeira ao lado de uma sala com paredes de vidro e uma poltrona.',
 
     /* Privacy Policy page */
@@ -639,17 +633,11 @@ window.JCP_I18N = {
     'Opening your email app...': 'Ihre E-Mail-App wird geöffnet...',
 
     /* About page: headquarters carousel */
-    'Open kitchen counter': 'Offene Küchentheke',
     'Three wooden bar stools at a kitchen counter, with sliding glass doors opening to the garden.': 'Drei Barhocker aus Holz an einer Küchentheke, mit Glasschiebetüren zum Garten.',
-    'Work corner on the terrace': 'Arbeitsecke auf der Terrasse',
     'A laptop on a side table next to a black woven armchair and potted plants on the terrace.': 'Ein Laptop auf einem Beistelltisch neben einem schwarzen geflochtenen Sessel und Topfpflanzen auf der Terrasse.',
-    'Terrace': 'Terrasse',
     'Terrace with a black armchair, side table and potted plants beside a glass railing.': 'Terrasse mit schwarzem Sessel, Beistelltisch und Topfpflanzen neben einem Glasgeländer.',
-    'Lounge area': 'Lounge-Bereich',
     'Lounge area with a tan sofa, a small white side table and a textured grey wall.': 'Lounge-Bereich mit beigem Sofa, einem kleinen weißen Beistelltisch und einer strukturierten grauen Wand.',
-    'Staircase': 'Treppe',
     'Wooden slats and a stone staircase leading toward the lounge.': 'Holzlamellen und eine Steintreppe, die zum Lounge-Bereich führt.',
-    'Stairs and glass': 'Treppe und Glas',
     'Stone staircase with wooden slats beside a glass-walled room with an armchair.': 'Steintreppe mit Holzlamellen neben einem Raum mit Glaswänden und einem Sessel.',
 
     /* Privacy Policy page */
