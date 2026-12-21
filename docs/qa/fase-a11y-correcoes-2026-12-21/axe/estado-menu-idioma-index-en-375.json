@@ -1,0 +1,287 @@
+{
+  "page": "index",
+  "lang": "en",
+  "width": 375,
+  "state": "menu-mobile+seletor-idioma-aberto",
+  "axeVersion": "4.14.1",
+  "url": "http://127.0.0.1:4173/index.html",
+  "violations": [
+    {
+      "id": "heading-order",
+      "impact": "moderate",
+      "help": "Heading levels should only increase by one",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=playwright",
+      "tags": [
+        "best-practice"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".feature-item:nth-child(1) > div > h4"
+          ],
+          "html": "<h4>Brazil-Based Experts</h4>",
+          "summary": "Fix any of the following:\n  Heading order invalid",
+          "data": null
+        },
+        {
+          "target": [
+            ".footer-top > div:nth-child(2) > h4"
+          ],
+          "html": "<h4>Contact Information</h4>",
+          "summary": "Fix any of the following:\n  Heading order invalid",
+          "data": null
+        }
+      ]
+    },
+    {
+      "id": "region",
+      "impact": "moderate",
+      "help": "All page content should be contained by landmarks",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=playwright",
+      "tags": [
+        "best-practice"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".whatsapp-float"
+          ],
+          "html": "<a class=\"whatsapp-float\" href=\"https://wa.me/491575...\" data-wa-number=\"4915754436602\" data-wa-text=\"Hello! I would like ...\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Chat with us on What...\" title=\"Chat wi",
+          "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        }
+      ]
+    }
+  ],
+  "incomplete": [
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+      "tags": [
+        "wcag2aa",
+        "wcag143"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".header-inner > .logo[href=\"index.html\"] > .logo-text > strong"
+          ],
+          "html": "<strong>Just Code People</strong>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+        },
+        {
+          "target": [
+            "small"
+          ],
+          "html": "<small>Specialized Salesforce Solutions</small>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+        },
+        {
+          "target": [
+            ".active"
+          ],
+          "html": "<a href=\"index.html\" class=\"active\">Home</a>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+        },
+        {
+          "target": [
+            ".lang-caret"
+          ],
+          "html": "<span class=\"lang-caret\" aria-hidden=\"true\">▾</span>",
+          "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+        },
+        {
+          "target": [
+            ".nav-toggle"
+          ],
+          "html": "<button class=\"nav-toggle\" type=\"button\" aria-label=\"Toggle menu\" aria-expanded=\"true\">☰</button>",
+          "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+        },
+        {
+          "target": [
+            "h1"
+          ],
+          "html": "<h1>Specialized Salesforce Solutions for European Companies</h1>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "target": [
+            ".section-aura > .container > .section-head > h2"
+          ],
+          "html": "<h2>Our Solutions</h2>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "target": [
+            ".section-head > p"
+          ],
+          "html": "<p>Comprehensive Specialized Salesforce Solutions designed for growth.</p>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "target": [
+            ".grid-4 > .card:nth-child(1) > h3"
+          ],
+          "html": "<h3>Implementation &amp; Customization</h3>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "target": [
+            ".grid-4 > .card:nth-child(1) > p"
+          ],
+          "html": "<p>Tailored Salesforce setup to match your unique business processes.</p>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "target": [
+            ".card:nth-child(1) > .btn-link[href$=\"solutions.html\"]"
+          ],
+          "html": "<a href=\"solutions.html\" class=\"btn-link\">Learn more&nbsp;→</a>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "target": [
+            ".grid-4 > .card:nth-child(2) > h3"
+          ],
+          "html": "<h3>System Integrations</h3>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "target": [
+            ".grid-4 > .card:nth-child(2) > p"
+          ],
+          "html": "<p>Seamlessly connect Salesforce with your existing tools and platforms.</p>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "target": [
+            ".card:nth-child(2) > .btn-link[href$=\"solutions.html\"]"
+          ],
+          "html": "<a href=\"solutions.html\" class=\"btn-link\">Learn more&nbsp;→</a>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "target": [
+            ".grid-4 > .card:nth-child(3) > h3"
+          ],
+          "html": "<h3>Support &amp; Administration</h3>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "target": [
+            ".grid-4 > .card:nth-child(3) > p"
+          ],
+          "html": "<p>Ongoing maintenance and user support to ensure system health.</p>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "target": [
+            ".card:nth-child(3) > .btn-link[href$=\"solutions.html\"]"
+          ],
+          "html": "<a href=\"solutions.html\" class=\"btn-link\">Learn more&nbsp;→</a>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "target": [
+            ".card:nth-child(4) > h3"
+          ],
+          "html": "<h3>Training &amp; Capacity Building</h3>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "target": [
+            ".card:nth-child(4) > p"
+          ],
+          "html": "<p>Empowering your team to maximize Salesforce adoption and ROI.</p>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "target": [
+            ".card:nth-child(4) > .btn-link[href$=\"solutions.html\"]"
+          ],
+          "html": "<a href=\"solutions.html\" class=\"btn-link\">Learn more&nbsp;→</a>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "target": [
+            ".media-caption > strong"
+          ],
+          "html": "<strong>Excellence Delivered</strong>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "target": [
+            ".media-caption > span"
+          ],
+          "html": "<span>Bridging Brazil to Europe</span>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "target": [
+            ".tech-list:nth-child(1) > .tech-item:nth-child(3) > .tech-word[translate=\"no\"]"
+          ],
+          "html": "<span class=\"tech-word\" translate=\"no\">Apex</span>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "target": [
+            ".tech-list:nth-child(1) > .tech-item:nth-child(4) > .tech-word[aria-hidden=\"true\"][translate=\"no\"]"
+          ],
+          "html": "<span class=\"tech-word\" translate=\"no\" aria-hidden=\"true\">LWC</span>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "target": [
+            ".tech-list:nth-child(1) > .tech-item:nth-child(5) > .tech-word[translate=\"no\"]"
+          ],
+          "html": "<span class=\"tech-word\" translate=\"no\">Nuvemshop</span>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "target": [
+            ".container > h2"
+          ],
+          "html": "<h2>Ready to Transform Your Business?</h2>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "target": [
+            ".cta-band > .container > p"
+          ],
+          "html": "<p>Join hundreds of satisfied European clients leveraging our Specialized Salesforce Solutions.</p>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "target": [
+            ".btn-white"
+          ],
+          "html": "<a href=\"contact.html\" class=\"btn btn-white\">Contact</a>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        }
+      ]
+    },
+    {
+      "id": "label-content-name-mismatch",
+      "impact": "serious",
+      "help": "Elements must have their visible text as part of their accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+      "tags": [
+        "wcag21a",
+        "wcag253"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".nav-toggle"
+          ],
+          "html": "<button class=\"nav-toggle\" type=\"button\" aria-label=\"Toggle menu\" aria-expanded=\"true\">☰</button>",
+          "summary": "Fix any of the following:\n  Unable to determine if the visible text is part of the accessible name",
+          "data": null
+        }
+      ]
+    }
+  ],
+  "passes": 45,
+  "inapplicable": 45
+}

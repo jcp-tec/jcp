@@ -1,0 +1,9194 @@
+{
+ "resumo": [
+  {
+   "page": "index",
+   "lang": "en",
+   "vp": 375,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "index",
+   "lang": "en",
+   "vp": 768,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "index",
+   "lang": "en",
+   "vp": 1280,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "index",
+   "lang": "pt",
+   "vp": 375,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "index",
+   "lang": "pt",
+   "vp": 768,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "index",
+   "lang": "pt",
+   "vp": 1280,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "index",
+   "lang": "de",
+   "vp": 375,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "index",
+   "lang": "de",
+   "vp": 768,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "index",
+   "lang": "de",
+   "vp": 1280,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "solutions",
+   "lang": "en",
+   "vp": 375,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "solutions",
+   "lang": "en",
+   "vp": 768,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "solutions",
+   "lang": "en",
+   "vp": 1280,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "solutions",
+   "lang": "pt",
+   "vp": 375,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "solutions",
+   "lang": "pt",
+   "vp": 768,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "solutions",
+   "lang": "pt",
+   "vp": 1280,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "solutions",
+   "lang": "de",
+   "vp": 375,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "solutions",
+   "lang": "de",
+   "vp": 768,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "solutions",
+   "lang": "de",
+   "vp": 1280,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "team",
+   "lang": "en",
+   "vp": 375,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "team",
+   "lang": "en",
+   "vp": 768,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "team",
+   "lang": "en",
+   "vp": 1280,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "team",
+   "lang": "pt",
+   "vp": 375,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "team",
+   "lang": "pt",
+   "vp": 768,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "team",
+   "lang": "pt",
+   "vp": 1280,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "team",
+   "lang": "de",
+   "vp": 375,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "team",
+   "lang": "de",
+   "vp": 768,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "team",
+   "lang": "de",
+   "vp": 1280,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "about",
+   "lang": "en",
+   "vp": 375,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "about",
+   "lang": "en",
+   "vp": 768,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "about",
+   "lang": "en",
+   "vp": 1280,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "about",
+   "lang": "pt",
+   "vp": 375,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "about",
+   "lang": "pt",
+   "vp": 768,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "about",
+   "lang": "pt",
+   "vp": 1280,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "about",
+   "lang": "de",
+   "vp": 375,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "about",
+   "lang": "de",
+   "vp": 768,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "about",
+   "lang": "de",
+   "vp": 1280,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "contact",
+   "lang": "en",
+   "vp": 375,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "contact",
+   "lang": "en",
+   "vp": 768,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "contact",
+   "lang": "en",
+   "vp": 1280,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "contact",
+   "lang": "pt",
+   "vp": 375,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "contact",
+   "lang": "pt",
+   "vp": 768,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "contact",
+   "lang": "pt",
+   "vp": 1280,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "contact",
+   "lang": "de",
+   "vp": 375,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "contact",
+   "lang": "de",
+   "vp": 768,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "contact",
+   "lang": "de",
+   "vp": 1280,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "portfolio",
+   "lang": "en",
+   "vp": 375,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "portfolio",
+   "lang": "en",
+   "vp": 768,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "portfolio",
+   "lang": "en",
+   "vp": 1280,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "portfolio",
+   "lang": "pt",
+   "vp": 375,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "portfolio",
+   "lang": "pt",
+   "vp": 768,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "portfolio",
+   "lang": "pt",
+   "vp": 1280,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "portfolio",
+   "lang": "de",
+   "vp": 375,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "portfolio",
+   "lang": "de",
+   "vp": 768,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "portfolio",
+   "lang": "de",
+   "vp": 1280,
+   "total": 6,
+   "foraDoWhatsapp": 5,
+   "amostra": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "privacy",
+   "lang": "en",
+   "vp": 375,
+   "total": 14,
+   "foraDoWhatsapp": 14,
+   "amostra": [
+    {
+     "tipo": "numero-de-elementos",
+     "a": 199,
+     "b": 194
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "privacy",
+   "lang": "en",
+   "vp": 768,
+   "total": 14,
+   "foraDoWhatsapp": 14,
+   "amostra": [
+    {
+     "tipo": "numero-de-elementos",
+     "a": 199,
+     "b": 194
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "privacy",
+   "lang": "en",
+   "vp": 1280,
+   "total": 14,
+   "foraDoWhatsapp": 14,
+   "amostra": [
+    {
+     "tipo": "numero-de-elementos",
+     "a": 199,
+     "b": 194
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "privacy",
+   "lang": "pt",
+   "vp": 375,
+   "total": 14,
+   "foraDoWhatsapp": 14,
+   "amostra": [
+    {
+     "tipo": "numero-de-elementos",
+     "a": 199,
+     "b": 194
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "privacy",
+   "lang": "pt",
+   "vp": 768,
+   "total": 14,
+   "foraDoWhatsapp": 14,
+   "amostra": [
+    {
+     "tipo": "numero-de-elementos",
+     "a": 199,
+     "b": 194
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "privacy",
+   "lang": "pt",
+   "vp": 1280,
+   "total": 15,
+   "foraDoWhatsapp": 15,
+   "amostra": [
+    {
+     "tipo": "numero-de-elementos",
+     "a": 199,
+     "b": 194
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "privacy",
+   "lang": "de",
+   "vp": 375,
+   "total": 14,
+   "foraDoWhatsapp": 14,
+   "amostra": [
+    {
+     "tipo": "numero-de-elementos",
+     "a": 199,
+     "b": 194
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "privacy",
+   "lang": "de",
+   "vp": 768,
+   "total": 14,
+   "foraDoWhatsapp": 14,
+   "amostra": [
+    {
+     "tipo": "numero-de-elementos",
+     "a": 199,
+     "b": 194
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "privacy",
+   "lang": "de",
+   "vp": 1280,
+   "total": 14,
+   "foraDoWhatsapp": 14,
+   "amostra": [
+    {
+     "tipo": "numero-de-elementos",
+     "a": 199,
+     "b": 194
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "privacy-social-posting-tool",
+   "lang": "en",
+   "vp": 375,
+   "total": 37,
+   "foraDoWhatsapp": 37,
+   "amostra": [
+    {
+     "tipo": "numero-de-elementos",
+     "a": 136,
+     "b": 135
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "privacy-social-posting-tool",
+   "lang": "en",
+   "vp": 768,
+   "total": 37,
+   "foraDoWhatsapp": 37,
+   "amostra": [
+    {
+     "tipo": "numero-de-elementos",
+     "a": 136,
+     "b": 135
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "privacy-social-posting-tool",
+   "lang": "en",
+   "vp": 1280,
+   "total": 37,
+   "foraDoWhatsapp": 37,
+   "amostra": [
+    {
+     "tipo": "numero-de-elementos",
+     "a": 136,
+     "b": 135
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "privacy-social-posting-tool",
+   "lang": "pt",
+   "vp": 375,
+   "total": 37,
+   "foraDoWhatsapp": 37,
+   "amostra": [
+    {
+     "tipo": "numero-de-elementos",
+     "a": 136,
+     "b": 135
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "privacy-social-posting-tool",
+   "lang": "pt",
+   "vp": 768,
+   "total": 37,
+   "foraDoWhatsapp": 37,
+   "amostra": [
+    {
+     "tipo": "numero-de-elementos",
+     "a": 136,
+     "b": 135
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "privacy-social-posting-tool",
+   "lang": "pt",
+   "vp": 1280,
+   "total": 37,
+   "foraDoWhatsapp": 37,
+   "amostra": [
+    {
+     "tipo": "numero-de-elementos",
+     "a": 136,
+     "b": 135
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "privacy-social-posting-tool",
+   "lang": "de",
+   "vp": 375,
+   "total": 37,
+   "foraDoWhatsapp": 37,
+   "amostra": [
+    {
+     "tipo": "numero-de-elementos",
+     "a": 136,
+     "b": 135
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "privacy-social-posting-tool",
+   "lang": "de",
+   "vp": 768,
+   "total": 37,
+   "foraDoWhatsapp": 37,
+   "amostra": [
+    {
+     "tipo": "numero-de-elementos",
+     "a": 136,
+     "b": 135
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  },
+  {
+   "page": "privacy-social-posting-tool",
+   "lang": "de",
+   "vp": 1280,
+   "total": 37,
+   "foraDoWhatsapp": 37,
+   "amostra": [
+    {
+     "tipo": "numero-de-elementos",
+     "a": 136,
+     "b": 135
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    }
+   ]
+  }
+ ],
+ "detalhe": [
+  {
+   "page": "index",
+   "lang": "en",
+   "vp": 375,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "index",
+   "lang": "en",
+   "vp": 768,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "index",
+   "lang": "en",
+   "vp": 1280,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "index",
+   "lang": "pt",
+   "vp": 375,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "index",
+   "lang": "pt",
+   "vp": 768,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "index",
+   "lang": "pt",
+   "vp": 1280,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "index",
+   "lang": "de",
+   "vp": 375,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "index",
+   "lang": "de",
+   "vp": 768,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "index",
+   "lang": "de",
+   "vp": 1280,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "solutions",
+   "lang": "en",
+   "vp": 375,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "solutions",
+   "lang": "en",
+   "vp": 768,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "solutions",
+   "lang": "en",
+   "vp": 1280,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "solutions",
+   "lang": "pt",
+   "vp": 375,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "solutions",
+   "lang": "pt",
+   "vp": 768,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "solutions",
+   "lang": "pt",
+   "vp": 1280,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "solutions",
+   "lang": "de",
+   "vp": 375,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "solutions",
+   "lang": "de",
+   "vp": 768,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "solutions",
+   "lang": "de",
+   "vp": 1280,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "team",
+   "lang": "en",
+   "vp": 375,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "team",
+   "lang": "en",
+   "vp": 768,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "team",
+   "lang": "en",
+   "vp": 1280,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "team",
+   "lang": "pt",
+   "vp": 375,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "team",
+   "lang": "pt",
+   "vp": 768,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "team",
+   "lang": "pt",
+   "vp": 1280,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "team",
+   "lang": "de",
+   "vp": 375,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "team",
+   "lang": "de",
+   "vp": 768,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "team",
+   "lang": "de",
+   "vp": 1280,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "about",
+   "lang": "en",
+   "vp": 375,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "about",
+   "lang": "en",
+   "vp": 768,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "about",
+   "lang": "en",
+   "vp": 1280,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "about",
+   "lang": "pt",
+   "vp": 375,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "about",
+   "lang": "pt",
+   "vp": 768,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "about",
+   "lang": "pt",
+   "vp": 1280,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "about",
+   "lang": "de",
+   "vp": 375,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "about",
+   "lang": "de",
+   "vp": 768,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "about",
+   "lang": "de",
+   "vp": 1280,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "contact",
+   "lang": "en",
+   "vp": 375,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "contact",
+   "lang": "en",
+   "vp": 768,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "contact",
+   "lang": "en",
+   "vp": 1280,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "contact",
+   "lang": "pt",
+   "vp": 375,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "contact",
+   "lang": "pt",
+   "vp": 768,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "contact",
+   "lang": "pt",
+   "vp": 1280,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "contact",
+   "lang": "de",
+   "vp": 375,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "contact",
+   "lang": "de",
+   "vp": 768,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "contact",
+   "lang": "de",
+   "vp": 1280,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "portfolio",
+   "lang": "en",
+   "vp": 375,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "portfolio",
+   "lang": "en",
+   "vp": 768,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "portfolio",
+   "lang": "en",
+   "vp": 1280,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "portfolio",
+   "lang": "pt",
+   "vp": 375,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "portfolio",
+   "lang": "pt",
+   "vp": 768,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "portfolio",
+   "lang": "pt",
+   "vp": 1280,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "portfolio",
+   "lang": "de",
+   "vp": 375,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "portfolio",
+   "lang": "de",
+   "vp": 768,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "portfolio",
+   "lang": "de",
+   "vp": 1280,
+   "diffs": [
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.whatsapp-float",
+     "t": "  ",
+     "campos": [
+      "backgroundColor: \"rgb(18, 140, 126)\" -> \"rgb(14, 122, 109)\""
+     ]
+    }
+   ]
+  },
+  {
+   "page": "privacy",
+   "lang": "en",
+   "vp": 375,
+   "diffs": [
+    {
+     "tipo": "numero-de-elementos",
+     "a": 199,
+     "b": 194
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "main",
+     "t": "  ",
+     "campos": [
+      "r: [0,73,375,9842] -> [0,73,375,8915]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section.section",
+     "t": " ",
+     "campos": [
+      "r: [0,432,375,9482] -> [0,432,375,8555]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "div.container.policy",
+     "t": "          ",
+     "campos": [
+      "r: [0,488,375,9314] -> [0,488,375,8387]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section#dados-coletados.policy-section",
+     "t": "   ",
+     "campos": [
+      "r: [24,1930,327,980] -> [24,1930,327,898]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "ul",
+     "t": "       ",
+     "campos": [
+      "t: \"       \" -> \"      \"",
+      "r: [24,2053,327,857] -> [24,2053,327,775]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "li",
+     "t": "Server logs: [PREENCHER: se a hospedagem",
+     "campos": [
+      "t: \"Server logs: [PREENCHER: se a hospedagem guarda logs de acesso e quais dados]\" -> \"Hidden anti-spam field: a hidden "
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "li",
+     "t": "Hidden anti-spam field: a hidden field i",
+     "campos": [
+      "t: \"Hidden anti-spam field: a hidden field in the contact form to catch bots. It is \" -> \"People shown on the site: name",
+      "r: [42,2724,309,78] -> [42,2724,309,104]"
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 81,
+     "a": "li",
+     "b": "section#finalidades-bases-legais.policy-section"
+    }
+   ]
+  },
+  {
+   "page": "privacy",
+   "lang": "en",
+   "vp": 768,
+   "diffs": [
+    {
+     "tipo": "numero-de-elementos",
+     "a": 199,
+     "b": 194
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "main",
+     "t": "  ",
+     "campos": [
+      "r: [0,73,768,6319] -> [0,73,768,5861]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section.section",
+     "t": " ",
+     "campos": [
+      "r: [0,439,768,5954] -> [0,439,768,5495]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "div.container.policy",
+     "t": "          ",
+     "campos": [
+      "r: [0,527,768,5762] -> [0,527,768,5303]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section#dados-coletados.policy-section",
+     "t": "   ",
+     "campos": [
+      "r: [24,1650,720,542] -> [24,1650,720,512]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "ul",
+     "t": "       ",
+     "campos": [
+      "t: \"       \" -> \"      \"",
+      "r: [24,1752,720,441] -> [24,1752,720,410]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "li",
+     "t": "Server logs: [PREENCHER: se a hospedagem",
+     "campos": [
+      "t: \"Server logs: [PREENCHER: se a hospedagem guarda logs de acesso e quais dados]\" -> \"Hidden anti-spam field: a hidden ",
+      "r: [42,2054,702,26] -> [42,2054,702,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "li",
+     "t": "Hidden anti-spam field: a hidden field i",
+     "campos": [
+      "t: \"Hidden anti-spam field: a hidden field in the contact form to catch bots. It is \" -> \"People shown on the site: name",
+      "r: [42,2084,702,52] -> [42,2110,702,52]"
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 81,
+     "a": "li",
+     "b": "section#finalidades-bases-legais.policy-section"
+    }
+   ]
+  },
+  {
+   "page": "privacy",
+   "lang": "en",
+   "vp": 1280,
+   "diffs": [
+    {
+     "tipo": "numero-de-elementos",
+     "a": 199,
+     "b": 194
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "main",
+     "t": "  ",
+     "campos": [
+      "r: [0,75,1280,6336] -> [0,75,1280,5930]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section.section",
+     "t": " ",
+     "campos": [
+      "r: [0,579,1280,5832] -> [0,579,1280,5425]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "div.container.policy",
+     "t": "          ",
+     "campos": [
+      "r: [230,667,820,5640] -> [230,667,820,5233]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section#dados-coletados.policy-section",
+     "t": "   ",
+     "campos": [
+      "r: [254,1666,772,532] -> [254,1666,772,502]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "ul",
+     "t": "       ",
+     "campos": [
+      "t: \"       \" -> \"      \"",
+      "r: [254,1784,772,414] -> [254,1784,772,384]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "li",
+     "t": "Server logs: [PREENCHER: se a hospedagem",
+     "campos": [
+      "t: \"Server logs: [PREENCHER: se a hospedagem guarda logs de acesso e quais dados]\" -> \"Hidden anti-spam field: a hidden ",
+      "r: [272,2060,754,26] -> [272,2060,754,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "li",
+     "t": "Hidden anti-spam field: a hidden field i",
+     "campos": [
+      "t: \"Hidden anti-spam field: a hidden field in the contact form to catch bots. It is \" -> \"People shown on the site: name",
+      "r: [272,2091,754,52] -> [272,2117,754,52]"
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 81,
+     "a": "li",
+     "b": "section#finalidades-bases-legais.policy-section"
+    }
+   ]
+  },
+  {
+   "page": "privacy",
+   "lang": "pt",
+   "vp": 375,
+   "diffs": [
+    {
+     "tipo": "numero-de-elementos",
+     "a": 199,
+     "b": 194
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "main",
+     "t": "  ",
+     "campos": [
+      "r: [0,91,375,10744] -> [0,91,375,9843]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section.section",
+     "t": " ",
+     "campos": [
+      "r: [0,460,375,10374] -> [0,460,375,9473]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "div.container.policy",
+     "t": "          ",
+     "campos": [
+      "r: [0,516,375,10206] -> [0,516,375,9305]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section#dados-coletados.policy-section",
+     "t": "   ",
+     "campos": [
+      "r: [24,2040,327,1150] -> [24,2040,327,1068]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "ul",
+     "t": "       ",
+     "campos": [
+      "t: \"       \" -> \"      \"",
+      "r: [24,2229,327,961] -> [24,2229,327,879]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "li",
+     "t": "Registros do servidor (logs): [PREENCHER",
+     "campos": [
+      "t: \"Registros do servidor (logs): [PREENCHER: se a hospedagem guarda logs de acesso \" -> \"Campo oculto antispam: um camp",
+      "r: [42,2896,309,78] -> [42,2896,309,104]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "li",
+     "t": "Campo oculto antispam: um campo escondid",
+     "campos": [
+      "t: \"Campo oculto antispam: um campo escondido no formulário para barrar robôs. Ele é\" -> \"Pessoas exibidas no site: nome",
+      "r: [42,2978,309,104] -> [42,3004,309,104]"
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 81,
+     "a": "li",
+     "b": "section#finalidades-bases-legais.policy-section"
+    }
+   ]
+  },
+  {
+   "page": "privacy",
+   "lang": "pt",
+   "vp": 768,
+   "diffs": [
+    {
+     "tipo": "numero-de-elementos",
+     "a": 199,
+     "b": 194
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "main",
+     "t": "  ",
+     "campos": [
+      "r: [0,73,768,6570] -> [0,73,768,6086]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section.section",
+     "t": " ",
+     "campos": [
+      "r: [0,439,768,6205] -> [0,439,768,5720]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "div.container.policy",
+     "t": "          ",
+     "campos": [
+      "r: [0,527,768,6013] -> [0,527,768,5528]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section#dados-coletados.policy-section",
+     "t": "   ",
+     "campos": [
+      "r: [24,1676,720,594] -> [24,1676,720,538]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "ul",
+     "t": "       ",
+     "campos": [
+      "t: \"       \" -> \"      \"",
+      "r: [24,1778,720,493] -> [24,1778,720,437]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "li",
+     "t": "Registros do servidor (logs): [PREENCHER",
+     "campos": [
+      "t: \"Registros do servidor (logs): [PREENCHER: se a hospedagem guarda logs de acesso \" -> \"Campo oculto antispam: um camp"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "li",
+     "t": "Campo oculto antispam: um campo escondid",
+     "campos": [
+      "t: \"Campo oculto antispam: um campo escondido no formulário para barrar robôs. Ele é\" -> \"Pessoas exibidas no site: nome"
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 81,
+     "a": "li",
+     "b": "section#finalidades-bases-legais.policy-section"
+    }
+   ]
+  },
+  {
+   "page": "privacy",
+   "lang": "pt",
+   "vp": 1280,
+   "diffs": [
+    {
+     "tipo": "numero-de-elementos",
+     "a": 199,
+     "b": 194
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "main",
+     "t": "  ",
+     "campos": [
+      "r: [0,75,1280,6677] -> [0,75,1280,6245]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section.section",
+     "t": " ",
+     "campos": [
+      "r: [0,579,1280,6172] -> [0,579,1280,5740]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "div.container.policy",
+     "t": "          ",
+     "campos": [
+      "r: [230,667,820,5980] -> [230,667,820,5548]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.btn-link",
+     "t": "4. Com quem compartilhamos dados e trans",
+     "campos": [
+      "r: [287,827,527,20] -> [287,827,526,20]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section#dados-coletados.policy-section",
+     "t": "   ",
+     "campos": [
+      "r: [254,1692,772,610] -> [254,1692,772,554]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "ul",
+     "t": "       ",
+     "campos": [
+      "t: \"       \" -> \"      \"",
+      "r: [254,1810,772,493] -> [254,1810,772,437]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "li",
+     "t": "Registros do servidor (logs): [PREENCHER",
+     "campos": [
+      "t: \"Registros do servidor (logs): [PREENCHER: se a hospedagem guarda logs de acesso \" -> \"Campo oculto antispam: um camp"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "li",
+     "t": "Campo oculto antispam: um campo escondid",
+     "campos": [
+      "t: \"Campo oculto antispam: um campo escondido no formulário para barrar robôs. Ele é\" -> \"Pessoas exibidas no site: nome"
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 81,
+     "a": "li",
+     "b": "section#finalidades-bases-legais.policy-section"
+    }
+   ]
+  },
+  {
+   "page": "privacy",
+   "lang": "de",
+   "vp": 375,
+   "diffs": [
+    {
+     "tipo": "numero-de-elementos",
+     "a": 199,
+     "b": 194
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "main",
+     "t": "  ",
+     "campos": [
+      "r: [0,73,375,11383] -> [0,73,375,10404]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section.section",
+     "t": " ",
+     "campos": [
+      "r: [0,469,375,10987] -> [0,469,375,10008]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "div.container.policy",
+     "t": "          ",
+     "campos": [
+      "r: [0,525,375,10819] -> [0,525,375,9840]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section#dados-coletados.policy-section",
+     "t": "   ",
+     "campos": [
+      "r: [24,2077,327,1228] -> [24,2077,327,1146]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "ul",
+     "t": "       ",
+     "campos": [
+      "t: \"       \" -> \"      \"",
+      "r: [24,2266,327,1039] -> [24,2266,327,957]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "li",
+     "t": "Server-Protokolle (Logs): [PREENCHER: se",
+     "campos": [
+      "t: \"Server-Protokolle (Logs): [PREENCHER: se a hospedagem guarda logs de acesso e qu\" -> \"Verstecktes Anti-Spam-Feld: ei",
+      "r: [42,2985,309,78] -> [42,2985,309,104]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "li",
+     "t": "Verstecktes Anti-Spam-Feld: ein versteck",
+     "campos": [
+      "t: \"Verstecktes Anti-Spam-Feld: ein verstecktes Feld im Kontaktformular, um Bots zu \" -> \"Auf der Website gezeigte Perso",
+      "r: [42,3067,309,104] -> [42,3093,309,130]"
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 81,
+     "a": "li",
+     "b": "section#finalidades-bases-legais.policy-section"
+    }
+   ]
+  },
+  {
+   "page": "privacy",
+   "lang": "de",
+   "vp": 768,
+   "diffs": [
+    {
+     "tipo": "numero-de-elementos",
+     "a": 199,
+     "b": 194
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "main",
+     "t": "  ",
+     "campos": [
+      "r: [0,73,768,6873] -> [0,73,768,6441]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section.section",
+     "t": " ",
+     "campos": [
+      "r: [0,439,768,6508] -> [0,439,768,6075]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "div.container.policy",
+     "t": "          ",
+     "campos": [
+      "r: [0,527,768,6316] -> [0,527,768,5883]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section#dados-coletados.policy-section",
+     "t": "   ",
+     "campos": [
+      "r: [24,1650,720,620] -> [24,1650,720,564]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "ul",
+     "t": "       ",
+     "campos": [
+      "t: \"       \" -> \"      \"",
+      "r: [24,1778,720,493] -> [24,1778,720,437]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "li",
+     "t": "Server-Protokolle (Logs): [PREENCHER: se",
+     "campos": [
+      "t: \"Server-Protokolle (Logs): [PREENCHER: se a hospedagem guarda logs de acesso e qu\" -> \"Verstecktes Anti-Spam-Feld: ei"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "li",
+     "t": "Verstecktes Anti-Spam-Feld: ein versteck",
+     "campos": [
+      "t: \"Verstecktes Anti-Spam-Feld: ein verstecktes Feld im Kontaktformular, um Bots zu \" -> \"Auf der Website gezeigte Perso"
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 81,
+     "a": "li",
+     "b": "section#finalidades-bases-legais.policy-section"
+    }
+   ]
+  },
+  {
+   "page": "privacy",
+   "lang": "de",
+   "vp": 1280,
+   "diffs": [
+    {
+     "tipo": "numero-de-elementos",
+     "a": 199,
+     "b": 194
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "main",
+     "t": "  ",
+     "campos": [
+      "r: [0,75,1280,6888] -> [0,75,1280,6481]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section.section",
+     "t": " ",
+     "campos": [
+      "r: [0,579,1280,6383] -> [0,579,1280,5977]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "div.container.policy",
+     "t": "          ",
+     "campos": [
+      "r: [230,667,820,6191] -> [230,667,820,5785]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section#dados-coletados.policy-section",
+     "t": "   ",
+     "campos": [
+      "r: [254,1666,772,610] -> [254,1666,772,554]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "ul",
+     "t": "       ",
+     "campos": [
+      "t: \"       \" -> \"      \"",
+      "r: [254,1784,772,493] -> [254,1784,772,437]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "li",
+     "t": "Server-Protokolle (Logs): [PREENCHER: se",
+     "campos": [
+      "t: \"Server-Protokolle (Logs): [PREENCHER: se a hospedagem guarda logs de acesso e qu\" -> \"Verstecktes Anti-Spam-Feld: ei"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "li",
+     "t": "Verstecktes Anti-Spam-Feld: ein versteck",
+     "campos": [
+      "t: \"Verstecktes Anti-Spam-Feld: ein verstecktes Feld im Kontaktformular, um Bots zu \" -> \"Auf der Website gezeigte Perso"
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 81,
+     "a": "li",
+     "b": "section#finalidades-bases-legais.policy-section"
+    }
+   ]
+  },
+  {
+   "page": "privacy-social-posting-tool",
+   "lang": "en",
+   "vp": 375,
+   "diffs": [
+    {
+     "tipo": "numero-de-elementos",
+     "a": 136,
+     "b": 135
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "main",
+     "t": "  ",
+     "campos": [
+      "r: [0,73,375,6476] -> [0,73,375,6148]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section.section",
+     "t": " ",
+     "campos": [
+      "r: [0,497,375,6053] -> [0,497,375,5724]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "div.container.policy",
+     "t": "        ",
+     "campos": [
+      "r: [0,553,375,5901] -> [0,553,375,5572]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section#sharing.policy-section",
+     "t": "     ",
+     "campos": [
+      "r: [24,3150,327,926] -> [24,3150,327,796]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "International transfer and agreements wi",
+     "campos": [
+      "t: \"International transfer and agreements with these providers: [PREENCHER: país/reg\" -> \"Some of these providers may pr",
+      "r: [24,3894,327,182] -> [24,3894,327,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section#retention.policy-section",
+     "t": "     ",
+     "campos": [
+      "r: [24,4124,327,572] -> [24,3994,327,572]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "h2",
+     "t": "Retention and deletion",
+     "campos": [
+      "r: [24,4124,327,40] -> [24,3994,327,40]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "The tool does not delete anything automa",
+     "campos": [
+      "r: [24,4179,327,104] -> [24,4049,327,104]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Retention period for executions: about 1",
+     "campos": [
+      "r: [24,4299,327,104] -> [24,4169,327,104]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Deletion policy: deletion is manual, in ",
+     "campos": [
+      "r: [24,4420,327,182] -> [24,4289,327,182]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Posts already published are public and a",
+     "campos": [
+      "r: [24,4618,327,78] -> [24,4488,327,78]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section#security.policy-section",
+     "t": "     ",
+     "campos": [
+      "r: [24,4744,327,546] -> [24,4614,327,546]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "h2",
+     "t": "Security and access",
+     "campos": [
+      "r: [24,4744,327,40] -> [24,4614,327,40]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Publication depends on approval by three",
+     "campos": [
+      "r: [24,4799,327,130] -> [24,4669,327,130]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "We use access credentials to connect the",
+     "campos": [
+      "r: [24,4945,327,182] -> [24,4815,327,182]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Access to the data in n8n is restricted ",
+     "campos": [
+      "r: [24,5143,327,52] -> [24,5013,327,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Whoever signs in to the n8n project can ",
+     "campos": [
+      "r: [24,5211,327,78] -> [24,5081,327,78]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section#rights-contact.policy-section",
+     "t": "            ",
+     "campos": [
+      "t: \"            \" -> \"           \"",
+      "r: [24,5337,327,1024] -> [24,5207,327,826]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "h2",
+     "t": "Your rights, contact and updates",
+     "campos": [
+      "r: [24,5337,327,79] -> [24,5207,327,79]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Under the LGPD, you have rights over you",
+     "campos": [
+      "r: [24,5432,327,78] -> [24,5302,327,78]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Our General Privacy Policy explains all ",
+     "campos": [
+      "r: [24,5526,327,52] -> [24,5396,327,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "",
+     "campos": [
+      "r: [24,5594,327,44] -> [24,5464,327,44]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.btn-link",
+     "t": "Read the General Privacy Policy.",
+     "campos": [
+      "r: [24,5594,262,44] -> [24,5464,262,44]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "To exercise your rights or ask questions",
+     "campos": [
+      "r: [24,5654,327,78] -> [24,5524,327,78]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Data Protection Officer (DPO): Wiliam Aq",
+     "campos": [
+      "r: [24,5748,327,78] -> [24,5618,327,78]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Controller: Just Code People, CNPJ 67.09",
+     "campos": [
+      "r: [24,5842,327,156] -> [24,5712,327,156]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "h3#updates",
+     "t": "Updates to this policy",
+     "campos": [
+      "r: [24,6015,327,29] -> [24,5885,327,29]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "We may update this policy.",
+     "campos": [
+      "r: [24,6053,327,26] -> [24,5923,327,26]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Effective date: December 16, 2026",
+     "campos": [
+      "r: [24,6095,327,26] -> [24,5965,327,26]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Last update: December 16, 2026",
+     "campos": [
+      "r: [24,6137,327,26] -> [24,6007,327,26]"
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 101,
+     "a": "p",
+     "b": "p.policy-back"
+    }
+   ]
+  },
+  {
+   "page": "privacy-social-posting-tool",
+   "lang": "en",
+   "vp": 768,
+   "diffs": [
+    {
+     "tipo": "numero-de-elementos",
+     "a": 136,
+     "b": 135
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "main",
+     "t": "  ",
+     "campos": [
+      "r: [0,73,768,4246] -> [0,73,768,4100]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section.section",
+     "t": " ",
+     "campos": [
+      "r: [0,520,768,3800] -> [0,520,768,3654]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "div.container.policy",
+     "t": "        ",
+     "campos": [
+      "r: [0,608,768,3624] -> [0,608,768,3478]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section#sharing.policy-section",
+     "t": "     ",
+     "campos": [
+      "r: [24,2070,720,566] -> [24,2070,720,514]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "International transfer and agreements wi",
+     "campos": [
+      "t: \"International transfer and agreements with these providers: [PREENCHER: país/reg\" -> \"Some of these providers may pr",
+      "r: [24,2558,720,78] -> [24,2558,720,26]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section#retention.policy-section",
+     "t": "     ",
+     "campos": [
+      "r: [24,2684,720,342] -> [24,2632,720,342]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "h2",
+     "t": "Retention and deletion",
+     "campos": [
+      "r: [24,2684,720,43] -> [24,2632,720,43]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "The tool does not delete anything automa",
+     "campos": [
+      "r: [24,2743,720,52] -> [24,2691,720,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Retention period for executions: about 1",
+     "campos": [
+      "r: [24,2811,720,52] -> [24,2759,720,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Deletion policy: deletion is manual, in ",
+     "campos": [
+      "r: [24,2879,720,78] -> [24,2827,720,78]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Posts already published are public and a",
+     "campos": [
+      "r: [24,2974,720,52] -> [24,2921,720,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section#security.policy-section",
+     "t": "     ",
+     "campos": [
+      "r: [24,3074,720,342] -> [24,3022,720,342]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "h2",
+     "t": "Security and access",
+     "campos": [
+      "r: [24,3074,720,43] -> [24,3022,720,43]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Publication depends on approval by three",
+     "campos": [
+      "r: [24,3133,720,78] -> [24,3081,720,78]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "We use access credentials to connect the",
+     "campos": [
+      "r: [24,3227,720,78] -> [24,3175,720,78]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Access to the data in n8n is restricted ",
+     "campos": [
+      "r: [24,3321,720,26] -> [24,3269,720,26]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Whoever signs in to the n8n project can ",
+     "campos": [
+      "r: [24,3363,720,52] -> [24,3311,720,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section#rights-contact.policy-section",
+     "t": "            ",
+     "campos": [
+      "t: \"            \" -> \"           \"",
+      "r: [24,3463,720,676] -> [24,3411,720,582]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "h2",
+     "t": "Your rights, contact and updates",
+     "campos": [
+      "r: [24,3463,720,43] -> [24,3411,720,43]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Under the LGPD, you have rights over you",
+     "campos": [
+      "r: [24,3523,720,52] -> [24,3471,720,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Our General Privacy Policy explains all ",
+     "campos": [
+      "r: [24,3591,720,26] -> [24,3539,720,26]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "",
+     "campos": [
+      "r: [24,3633,720,44] -> [24,3581,720,44]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.btn-link",
+     "t": "Read the General Privacy Policy.",
+     "campos": [
+      "r: [24,3633,262,44] -> [24,3581,262,44]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "To exercise your rights or ask questions",
+     "campos": [
+      "r: [24,3693,720,52] -> [24,3641,720,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Data Protection Officer (DPO): Wiliam Aq",
+     "campos": [
+      "r: [24,3761,720,26] -> [24,3709,720,26]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Controller: Just Code People, CNPJ 67.09",
+     "campos": [
+      "r: [24,3803,720,78] -> [24,3751,720,78]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "h3#updates",
+     "t": "Updates to this policy",
+     "campos": [
+      "r: [24,3897,720,29] -> [24,3845,720,29]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "We may update this policy.",
+     "campos": [
+      "r: [24,3935,720,26] -> [24,3883,720,26]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Effective date: December 16, 2026",
+     "campos": [
+      "r: [24,3977,720,26] -> [24,3925,720,26]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Last update: December 16, 2026",
+     "campos": [
+      "r: [24,4019,720,26] -> [24,3967,720,26]"
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 101,
+     "a": "p",
+     "b": "p.policy-back"
+    }
+   ]
+  },
+  {
+   "page": "privacy-social-posting-tool",
+   "lang": "en",
+   "vp": 1280,
+   "diffs": [
+    {
+     "tipo": "numero-de-elementos",
+     "a": 136,
+     "b": 135
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"EN, Language\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "main",
+     "t": "  ",
+     "campos": [
+      "r: [0,75,1280,4235] -> [0,75,1280,4089]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section.section",
+     "t": " ",
+     "campos": [
+      "r: [0,678,1280,3632] -> [0,678,1280,3485]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "div.container.policy",
+     "t": "        ",
+     "campos": [
+      "r: [230,766,820,3456] -> [230,766,820,3309]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section#sharing.policy-section",
+     "t": "     ",
+     "campos": [
+      "r: [254,2162,772,556] -> [254,2162,772,504]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "International transfer and agreements wi",
+     "campos": [
+      "t: \"International transfer and agreements with these providers: [PREENCHER: país/reg\" -> \"Some of these providers may pr",
+      "r: [254,2640,772,78] -> [254,2640,772,26]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section#retention.policy-section",
+     "t": "     ",
+     "campos": [
+      "r: [254,2766,772,332] -> [254,2714,772,332]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "h2",
+     "t": "Retention and deletion",
+     "campos": [
+      "r: [254,2766,772,55] -> [254,2714,772,55]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "The tool does not delete anything automa",
+     "campos": [
+      "r: [254,2842,772,52] -> [254,2790,772,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Retention period for executions: about 1",
+     "campos": [
+      "r: [254,2910,772,52] -> [254,2858,772,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Deletion policy: deletion is manual, in ",
+     "campos": [
+      "r: [254,2978,772,78] -> [254,2926,772,78]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Posts already published are public and a",
+     "campos": [
+      "r: [254,3072,772,26] -> [254,3020,772,26]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section#security.policy-section",
+     "t": "     ",
+     "campos": [
+      "r: [254,3146,772,306] -> [254,3094,772,306]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "h2",
+     "t": "Security and access",
+     "campos": [
+      "r: [254,3146,772,55] -> [254,3094,772,55]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Publication depends on approval by three",
+     "campos": [
+      "r: [254,3222,772,52] -> [254,3170,772,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "We use access credentials to connect the",
+     "campos": [
+      "r: [254,3290,772,78] -> [254,3238,772,78]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Access to the data in n8n is restricted ",
+     "campos": [
+      "r: [254,3384,772,26] -> [254,3332,772,26]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Whoever signs in to the n8n project can ",
+     "campos": [
+      "r: [254,3426,772,26] -> [254,3374,772,26]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section#rights-contact.policy-section",
+     "t": "            ",
+     "campos": [
+      "t: \"            \" -> \"           \"",
+      "r: [254,3500,772,649] -> [254,3448,772,554]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "h2",
+     "t": "Your rights, contact and updates",
+     "campos": [
+      "r: [254,3500,772,55] -> [254,3448,772,55]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Under the LGPD, you have rights over you",
+     "campos": [
+      "r: [254,3576,772,52] -> [254,3524,772,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Our General Privacy Policy explains all ",
+     "campos": [
+      "r: [254,3644,772,26] -> [254,3592,772,26]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "",
+     "campos": [
+      "r: [254,3686,772,26] -> [254,3634,772,26]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.btn-link",
+     "t": "Read the General Privacy Policy.",
+     "campos": [
+      "r: [254,3689,262,20] -> [254,3637,262,20]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "To exercise your rights or ask questions",
+     "campos": [
+      "r: [254,3728,772,26] -> [254,3676,772,26]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Data Protection Officer (DPO): Wiliam Aq",
+     "campos": [
+      "r: [254,3770,772,26] -> [254,3718,772,26]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Controller: Just Code People, CNPJ 67.09",
+     "campos": [
+      "r: [254,3812,772,78] -> [254,3760,772,78]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "h3#updates",
+     "t": "Updates to this policy",
+     "campos": [
+      "r: [254,3906,772,29] -> [254,3854,772,29]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "We may update this policy.",
+     "campos": [
+      "r: [254,3944,772,26] -> [254,3892,772,26]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Effective date: December 16, 2026",
+     "campos": [
+      "r: [254,3986,772,26] -> [254,3934,772,26]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Last update: December 16, 2026",
+     "campos": [
+      "r: [254,4029,772,26] -> [254,3976,772,26]"
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 101,
+     "a": "p",
+     "b": "p.policy-back"
+    }
+   ]
+  },
+  {
+   "page": "privacy-social-posting-tool",
+   "lang": "pt",
+   "vp": 375,
+   "diffs": [
+    {
+     "tipo": "numero-de-elementos",
+     "a": 136,
+     "b": 135
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "main",
+     "t": "  ",
+     "campos": [
+      "r: [0,91,375,6973] -> [0,91,375,6644]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section.section",
+     "t": " ",
+     "campos": [
+      "r: [0,589,375,6475] -> [0,589,375,6146]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "div.container.policy",
+     "t": "        ",
+     "campos": [
+      "r: [0,645,375,6323] -> [0,645,375,5994]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section#sharing.policy-section",
+     "t": "     ",
+     "campos": [
+      "r: [24,3416,327,1018] -> [24,3416,327,888]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Transferência internacional e contratos ",
+     "campos": [
+      "t: \"Transferência internacional e contratos com esses fornecedores: [PREENCHER: país\" -> \"Alguns desses provedores podem",
+      "r: [24,4252,327,182] -> [24,4252,327,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section#retention.policy-section",
+     "t": "     ",
+     "campos": [
+      "r: [24,4482,327,624] -> [24,4352,327,624]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "h2",
+     "t": "Retenção e exclusão",
+     "campos": [
+      "r: [24,4482,327,40] -> [24,4352,327,40]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "A ferramenta não exclui nada automaticam",
+     "campos": [
+      "r: [24,4537,327,104] -> [24,4407,327,104]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Prazo de retenção das execuções: cerca d",
+     "campos": [
+      "r: [24,4657,327,130] -> [24,4527,327,130]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Política de exclusão: a exclusão é manua",
+     "campos": [
+      "r: [24,4803,327,208] -> [24,4673,327,208]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Os posts já publicados são públicos e fi",
+     "campos": [
+      "r: [24,5028,327,78] -> [24,4898,327,78]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section#security.policy-section",
+     "t": "     ",
+     "campos": [
+      "r: [24,5154,327,572] -> [24,5024,327,572]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "h2",
+     "t": "Segurança e acesso",
+     "campos": [
+      "r: [24,5154,327,40] -> [24,5024,327,40]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "A publicação depende de aprovação de trê",
+     "campos": [
+      "r: [24,5209,327,130] -> [24,5079,327,130]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Usamos credenciais de acesso para conect",
+     "campos": [
+      "r: [24,5355,327,208] -> [24,5225,327,208]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "O acesso aos dados no n8n é restrito à e",
+     "campos": [
+      "r: [24,5579,327,52] -> [24,5449,327,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Quem entra no projeto do n8n pode ver as",
+     "campos": [
+      "r: [24,5647,327,78] -> [24,5517,327,78]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section#rights-contact.policy-section",
+     "t": "            ",
+     "campos": [
+      "t: \"            \" -> \"           \"",
+      "r: [24,5773,327,1102] -> [24,5643,327,904]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "h2",
+     "t": "Seus direitos, contato e atualizações",
+     "campos": [
+      "r: [24,5773,327,79] -> [24,5643,327,79]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Pela LGPD, você tem direitos sobre os se",
+     "campos": [
+      "r: [24,5868,327,78] -> [24,5738,327,78]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Nossa Política de Privacidade Geral expl",
+     "campos": [
+      "r: [24,5962,327,78] -> [24,5832,327,78]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "",
+     "campos": [
+      "r: [24,6056,327,44] -> [24,5926,327,44]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.btn-link",
+     "t": "Leia a Política de Privacidade Geral.",
+     "campos": [
+      "r: [24,6056,289,44] -> [24,5926,289,44]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Para exercer seus direitos ou tirar dúvi",
+     "campos": [
+      "r: [24,6116,327,78] -> [24,5986,327,78]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Encarregado pelo tratamento de dados pes",
+     "campos": [
+      "r: [24,6210,327,78] -> [24,6080,327,78]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Controlador: Just Code People, CNPJ 67.0",
+     "campos": [
+      "r: [24,6304,327,156] -> [24,6174,327,156]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "h3#updates",
+     "t": "Atualizações desta política",
+     "campos": [
+      "r: [24,6477,327,29] -> [24,6346,327,29]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Podemos atualizar esta política.",
+     "campos": [
+      "r: [24,6515,327,26] -> [24,6385,327,26]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Data de vigência: 16 de dezembro de 2026",
+     "campos": [
+      "r: [24,6557,327,52] -> [24,6427,327,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Última atualização: 16 de dezembro de 20",
+     "campos": [
+      "r: [24,6625,327,52] -> [24,6495,327,52]"
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 101,
+     "a": "p",
+     "b": "p.policy-back"
+    }
+   ]
+  },
+  {
+   "page": "privacy-social-posting-tool",
+   "lang": "pt",
+   "vp": 768,
+   "diffs": [
+    {
+     "tipo": "numero-de-elementos",
+     "a": 136,
+     "b": 135
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "main",
+     "t": "  ",
+     "campos": [
+      "r: [0,73,768,4325] -> [0,73,768,4178]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section.section",
+     "t": " ",
+     "campos": [
+      "r: [0,520,768,3878] -> [0,520,768,3732]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "div.container.policy",
+     "t": "        ",
+     "campos": [
+      "r: [0,608,768,3702] -> [0,608,768,3556]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section#sharing.policy-section",
+     "t": "     ",
+     "campos": [
+      "r: [24,2070,720,540] -> [24,2070,720,488]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Transferência internacional e contratos ",
+     "campos": [
+      "t: \"Transferência internacional e contratos com esses fornecedores: [PREENCHER: país\" -> \"Alguns desses provedores podem",
+      "r: [24,2532,720,78] -> [24,2532,720,26]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section#retention.policy-section",
+     "t": "     ",
+     "campos": [
+      "r: [24,2658,720,394] -> [24,2606,720,394]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "h2",
+     "t": "Retenção e exclusão",
+     "campos": [
+      "r: [24,2658,720,43] -> [24,2606,720,43]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "A ferramenta não exclui nada automaticam",
+     "campos": [
+      "r: [24,2717,720,52] -> [24,2665,720,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Prazo de retenção das execuções: cerca d",
+     "campos": [
+      "r: [24,2785,720,78] -> [24,2733,720,78]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Política de exclusão: a exclusão é manua",
+     "campos": [
+      "r: [24,2879,720,104] -> [24,2827,720,104]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Os posts já publicados são públicos e fi",
+     "campos": [
+      "r: [24,3000,720,52] -> [24,2947,720,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section#security.policy-section",
+     "t": "     ",
+     "campos": [
+      "r: [24,3100,720,368] -> [24,3048,720,368]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "h2",
+     "t": "Segurança e acesso",
+     "campos": [
+      "r: [24,3100,720,43] -> [24,3048,720,43]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "A publicação depende de aprovação de trê",
+     "campos": [
+      "r: [24,3159,720,78] -> [24,3107,720,78]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Usamos credenciais de acesso para conect",
+     "campos": [
+      "r: [24,3253,720,104] -> [24,3201,720,104]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "O acesso aos dados no n8n é restrito à e",
+     "campos": [
+      "r: [24,3373,720,26] -> [24,3321,720,26]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Quem entra no projeto do n8n pode ver as",
+     "campos": [
+      "r: [24,3415,720,52] -> [24,3363,720,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section#rights-contact.policy-section",
+     "t": "            ",
+     "campos": [
+      "t: \"            \" -> \"           \"",
+      "r: [24,3515,720,702] -> [24,3463,720,608]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "h2",
+     "t": "Seus direitos, contato e atualizações",
+     "campos": [
+      "r: [24,3515,720,43] -> [24,3463,720,43]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Pela LGPD, você tem direitos sobre os se",
+     "campos": [
+      "r: [24,3575,720,52] -> [24,3523,720,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Nossa Política de Privacidade Geral expl",
+     "campos": [
+      "r: [24,3643,720,26] -> [24,3591,720,26]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "",
+     "campos": [
+      "r: [24,3685,720,44] -> [24,3633,720,44]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.btn-link",
+     "t": "Leia a Política de Privacidade Geral.",
+     "campos": [
+      "r: [24,3685,289,44] -> [24,3633,289,44]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Para exercer seus direitos ou tirar dúvi",
+     "campos": [
+      "r: [24,3745,720,52] -> [24,3693,720,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Encarregado pelo tratamento de dados pes",
+     "campos": [
+      "r: [24,3813,720,52] -> [24,3761,720,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Controlador: Just Code People, CNPJ 67.0",
+     "campos": [
+      "r: [24,3881,720,78] -> [24,3829,720,78]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "h3#updates",
+     "t": "Atualizações desta política",
+     "campos": [
+      "r: [24,3975,720,29] -> [24,3923,720,29]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Podemos atualizar esta política.",
+     "campos": [
+      "r: [24,4013,720,26] -> [24,3961,720,26]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Data de vigência: 16 de dezembro de 2026",
+     "campos": [
+      "r: [24,4055,720,26] -> [24,4003,720,26]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Última atualização: 16 de dezembro de 20",
+     "campos": [
+      "r: [24,4097,720,26] -> [24,4045,720,26]"
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 101,
+     "a": "p",
+     "b": "p.policy-back"
+    }
+   ]
+  },
+  {
+   "page": "privacy-social-posting-tool",
+   "lang": "pt",
+   "vp": 1280,
+   "diffs": [
+    {
+     "tipo": "numero-de-elementos",
+     "a": 136,
+     "b": 135
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"PT, Idioma\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "main",
+     "t": "  ",
+     "campos": [
+      "r: [0,75,1280,4405] -> [0,75,1280,4259]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section.section",
+     "t": " ",
+     "campos": [
+      "r: [0,744,1280,3736] -> [0,744,1280,3590]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "div.container.policy",
+     "t": "        ",
+     "campos": [
+      "r: [230,832,820,3560] -> [230,832,820,3414]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section#sharing.policy-section",
+     "t": "     ",
+     "campos": [
+      "r: [254,2280,772,530] -> [254,2280,772,478]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Transferência internacional e contratos ",
+     "campos": [
+      "t: \"Transferência internacional e contratos com esses fornecedores: [PREENCHER: país\" -> \"Alguns desses provedores podem",
+      "r: [254,2732,772,78] -> [254,2732,772,26]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section#retention.policy-section",
+     "t": "     ",
+     "campos": [
+      "r: [254,2858,772,358] -> [254,2806,772,358]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "h2",
+     "t": "Retenção e exclusão",
+     "campos": [
+      "r: [254,2858,772,55] -> [254,2806,772,55]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "A ferramenta não exclui nada automaticam",
+     "campos": [
+      "r: [254,2934,772,52] -> [254,2882,772,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Prazo de retenção das execuções: cerca d",
+     "campos": [
+      "r: [254,3002,772,52] -> [254,2950,772,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Política de exclusão: a exclusão é manua",
+     "campos": [
+      "r: [254,3070,772,78] -> [254,3018,772,78]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Os posts já publicados são públicos e fi",
+     "campos": [
+      "r: [254,3164,772,52] -> [254,3112,772,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section#security.policy-section",
+     "t": "     ",
+     "campos": [
+      "r: [254,3264,772,306] -> [254,3212,772,306]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "h2",
+     "t": "Segurança e acesso",
+     "campos": [
+      "r: [254,3264,772,55] -> [254,3212,772,55]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "A publicação depende de aprovação de trê",
+     "campos": [
+      "r: [254,3340,772,52] -> [254,3288,772,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Usamos credenciais de acesso para conect",
+     "campos": [
+      "r: [254,3408,772,78] -> [254,3356,772,78]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "O acesso aos dados no n8n é restrito à e",
+     "campos": [
+      "r: [254,3502,772,26] -> [254,3450,772,26]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Quem entra no projeto do n8n pode ver as",
+     "campos": [
+      "r: [254,3544,772,26] -> [254,3492,772,26]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section#rights-contact.policy-section",
+     "t": "            ",
+     "campos": [
+      "t: \"            \" -> \"           \"",
+      "r: [254,3618,772,701] -> [254,3566,772,606]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "h2",
+     "t": "Seus direitos, contato e atualizações",
+     "campos": [
+      "r: [254,3618,772,55] -> [254,3566,772,55]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Pela LGPD, você tem direitos sobre os se",
+     "campos": [
+      "r: [254,3694,772,52] -> [254,3642,772,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Nossa Política de Privacidade Geral expl",
+     "campos": [
+      "r: [254,3762,772,26] -> [254,3710,772,26]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "",
+     "campos": [
+      "r: [254,3804,772,26] -> [254,3752,772,26]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.btn-link",
+     "t": "Leia a Política de Privacidade Geral.",
+     "campos": [
+      "r: [254,3807,289,20] -> [254,3755,289,20]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Para exercer seus direitos ou tirar dúvi",
+     "campos": [
+      "r: [254,3846,772,52] -> [254,3794,772,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Encarregado pelo tratamento de dados pes",
+     "campos": [
+      "r: [254,3914,772,52] -> [254,3862,772,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Controlador: Just Code People, CNPJ 67.0",
+     "campos": [
+      "r: [254,3982,772,78] -> [254,3930,772,78]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "h3#updates",
+     "t": "Atualizações desta política",
+     "campos": [
+      "r: [254,4076,772,29] -> [254,4024,772,29]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Podemos atualizar esta política.",
+     "campos": [
+      "r: [254,4115,772,26] -> [254,4063,772,26]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Data de vigência: 16 de dezembro de 2026",
+     "campos": [
+      "r: [254,4157,772,26] -> [254,4105,772,26]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Última atualização: 16 de dezembro de 20",
+     "campos": [
+      "r: [254,4199,772,26] -> [254,4147,772,26]"
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 101,
+     "a": "p",
+     "b": "p.policy-back"
+    }
+   ]
+  },
+  {
+   "page": "privacy-social-posting-tool",
+   "lang": "de",
+   "vp": 375,
+   "diffs": [
+    {
+     "tipo": "numero-de-elementos",
+     "a": 136,
+     "b": 135
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "main",
+     "t": "  ",
+     "campos": [
+      "r: [0,73,375,7512] -> [0,73,375,7184]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section.section",
+     "t": " ",
+     "campos": [
+      "r: [0,534,375,7051] -> [0,534,375,6723]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "div.container.policy",
+     "t": "        ",
+     "campos": [
+      "r: [0,590,375,6899] -> [0,590,375,6571]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section#sharing.policy-section",
+     "t": "     ",
+     "campos": [
+      "r: [24,3618,327,1134] -> [24,3618,327,1004]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Internationale Übermittlung und Verträge",
+     "campos": [
+      "t: \"Internationale Übermittlung und Verträge mit diesen Dienstleistern: [PREENCHER: \" -> \"Einige dieser Anbieter können ",
+      "r: [24,4570,327,182] -> [24,4570,327,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section#retention.policy-section",
+     "t": "     ",
+     "campos": [
+      "r: [24,4800,327,715] -> [24,4670,327,715]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "h2",
+     "t": "Aufbewahrung und Löschung",
+     "campos": [
+      "r: [24,4800,327,79] -> [24,4670,327,79]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Das Tool löscht nichts automatisch. Die ",
+     "campos": [
+      "r: [24,4895,327,104] -> [24,4764,327,104]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Aufbewahrungsdauer der Ausführungen: etw",
+     "campos": [
+      "r: [24,5015,327,130] -> [24,4884,327,130]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Löschkonzept: Die Löschung erfolgt manue",
+     "campos": [
+      "r: [24,5161,327,234] -> [24,5031,327,234]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Bereits veröffentlichte Beiträge sind öf",
+     "campos": [
+      "r: [24,5411,327,104] -> [24,5281,327,104]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section#security.policy-section",
+     "t": "     ",
+     "campos": [
+      "r: [24,5563,327,676] -> [24,5433,327,676]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "h2",
+     "t": "Sicherheit und Zugriff",
+     "campos": [
+      "r: [24,5563,327,40] -> [24,5433,327,40]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Die Veröffentlichung hängt von der Freig",
+     "campos": [
+      "r: [24,5618,327,182] -> [24,5488,327,182]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Wir verwenden Zugangsdaten, um das Tool ",
+     "campos": [
+      "r: [24,5816,327,234] -> [24,5686,327,234]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Der Zugriff auf die Daten in n8n ist auf",
+     "campos": [
+      "r: [24,6067,327,52] -> [24,5937,327,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Wer sich im n8n-Projekt anmeldet, kann d",
+     "campos": [
+      "r: [24,6135,327,104] -> [24,6005,327,104]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section#rights-contact.policy-section",
+     "t": "            ",
+     "campos": [
+      "t: \"            \" -> \"           \"",
+      "r: [24,6287,327,1110] -> [24,6157,327,912]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "h2",
+     "t": "Ihre Rechte, Kontakt und Aktualisierunge",
+     "campos": [
+      "r: [24,6287,327,79] -> [24,6157,327,79]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Nach der LGPD haben Sie Rechte an Ihren ",
+     "campos": [
+      "r: [24,6382,327,104] -> [24,6251,327,104]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Unsere Allgemeine Datenschutzerklärung e",
+     "campos": [
+      "r: [24,6502,327,78] -> [24,6372,327,78]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "",
+     "campos": [
+      "r: [24,6596,327,52] -> [24,6466,327,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.btn-link",
+     "t": "Allgemeine Datenschutzerklärung lesen.",
+     "campos": [
+      "r: [24,6596,327,52] -> [24,6466,327,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Um Ihre Rechte auszuüben oder Fragen zu ",
+     "campos": [
+      "r: [24,6664,327,78] -> [24,6534,327,78]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Datenschutzbeauftragter (DPO): Wiliam Aq",
+     "campos": [
+      "r: [24,6758,327,78] -> [24,6628,327,78]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Verantwortlicher: Just Code People, CNPJ",
+     "campos": [
+      "r: [24,6852,327,156] -> [24,6722,327,156]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "h3#updates",
+     "t": "Aktualisierungen dieser Richtlinie",
+     "campos": [
+      "r: [24,7024,327,29] -> [24,6894,327,29]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Wir können diese Richtlinie aktualisiere",
+     "campos": [
+      "r: [24,7063,327,26] -> [24,6932,327,26]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Gültig ab: 16. Dezember 2026",
+     "campos": [
+      "r: [24,7105,327,26] -> [24,6974,327,26]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Letzte Aktualisierung: 16. Dezember 2026",
+     "campos": [
+      "r: [24,7147,327,52] -> [24,7017,327,52]"
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 101,
+     "a": "p",
+     "b": "p.policy-back"
+    }
+   ]
+  },
+  {
+   "page": "privacy-social-posting-tool",
+   "lang": "de",
+   "vp": 768,
+   "diffs": [
+    {
+     "tipo": "numero-de-elementos",
+     "a": 136,
+     "b": 135
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "main",
+     "t": "  ",
+     "campos": [
+      "r: [0,73,768,4576] -> [0,73,768,4430]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section.section",
+     "t": " ",
+     "campos": [
+      "r: [0,520,768,4129] -> [0,520,768,3983]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "div.container.policy",
+     "t": "        ",
+     "campos": [
+      "r: [0,608,768,3953] -> [0,608,768,3807]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section#sharing.policy-section",
+     "t": "     ",
+     "campos": [
+      "r: [24,2295,720,566] -> [24,2295,720,514]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Internationale Übermittlung und Verträge",
+     "campos": [
+      "t: \"Internationale Übermittlung und Verträge mit diesen Dienstleistern: [PREENCHER: \" -> \"Einige dieser Anbieter können ",
+      "r: [24,2783,720,78] -> [24,2783,720,26]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section#retention.policy-section",
+     "t": "     ",
+     "campos": [
+      "r: [24,2909,720,394] -> [24,2857,720,394]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "h2",
+     "t": "Aufbewahrung und Löschung",
+     "campos": [
+      "r: [24,2909,720,43] -> [24,2857,720,43]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Das Tool löscht nichts automatisch. Die ",
+     "campos": [
+      "r: [24,2968,720,52] -> [24,2916,720,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Aufbewahrungsdauer der Ausführungen: etw",
+     "campos": [
+      "r: [24,3036,720,78] -> [24,2984,720,78]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Löschkonzept: Die Löschung erfolgt manue",
+     "campos": [
+      "r: [24,3130,720,104] -> [24,3078,720,104]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Bereits veröffentlichte Beiträge sind öf",
+     "campos": [
+      "r: [24,3251,720,52] -> [24,3199,720,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section#security.policy-section",
+     "t": "     ",
+     "campos": [
+      "r: [24,3351,720,368] -> [24,3299,720,368]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "h2",
+     "t": "Sicherheit und Zugriff",
+     "campos": [
+      "r: [24,3351,720,43] -> [24,3299,720,43]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Die Veröffentlichung hängt von der Freig",
+     "campos": [
+      "r: [24,3410,720,78] -> [24,3358,720,78]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Wir verwenden Zugangsdaten, um das Tool ",
+     "campos": [
+      "r: [24,3504,720,104] -> [24,3452,720,104]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Der Zugriff auf die Daten in n8n ist auf",
+     "campos": [
+      "r: [24,3624,720,26] -> [24,3572,720,26]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Wer sich im n8n-Projekt anmeldet, kann d",
+     "campos": [
+      "r: [24,3666,720,52] -> [24,3614,720,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section#rights-contact.policy-section",
+     "t": "            ",
+     "campos": [
+      "t: \"            \" -> \"           \"",
+      "r: [24,3766,720,702] -> [24,3714,720,608]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "h2",
+     "t": "Ihre Rechte, Kontakt und Aktualisierunge",
+     "campos": [
+      "r: [24,3766,720,43] -> [24,3714,720,43]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Nach der LGPD haben Sie Rechte an Ihren ",
+     "campos": [
+      "r: [24,3826,720,52] -> [24,3774,720,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Unsere Allgemeine Datenschutzerklärung e",
+     "campos": [
+      "r: [24,3894,720,52] -> [24,3842,720,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "",
+     "campos": [
+      "r: [24,3962,720,44] -> [24,3910,720,44]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.btn-link",
+     "t": "Allgemeine Datenschutzerklärung lesen.",
+     "campos": [
+      "r: [24,3962,329,44] -> [24,3910,329,44]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Um Ihre Rechte auszuüben oder Fragen zu ",
+     "campos": [
+      "r: [24,4022,720,52] -> [24,3970,720,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Datenschutzbeauftragter (DPO): Wiliam Aq",
+     "campos": [
+      "r: [24,4090,720,26] -> [24,4038,720,26]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Verantwortlicher: Just Code People, CNPJ",
+     "campos": [
+      "r: [24,4132,720,78] -> [24,4080,720,78]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "h3#updates",
+     "t": "Aktualisierungen dieser Richtlinie",
+     "campos": [
+      "r: [24,4226,720,29] -> [24,4174,720,29]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Wir können diese Richtlinie aktualisiere",
+     "campos": [
+      "r: [24,4264,720,26] -> [24,4212,720,26]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Gültig ab: 16. Dezember 2026",
+     "campos": [
+      "r: [24,4307,720,26] -> [24,4254,720,26]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Letzte Aktualisierung: 16. Dezember 2026",
+     "campos": [
+      "r: [24,4349,720,26] -> [24,4296,720,26]"
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 101,
+     "a": "p",
+     "b": "p.policy-back"
+    }
+   ]
+  },
+  {
+   "page": "privacy-social-posting-tool",
+   "lang": "de",
+   "vp": 1280,
+   "diffs": [
+    {
+     "tipo": "numero-de-elementos",
+     "a": 136,
+     "b": 135
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "button.lang-switch",
+     "t": "",
+     "campos": [
+      "al: \"Language / Idioma / Sprache\" -> \"DE, Sprache\""
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 18,
+     "a": "ul.lang-menu",
+     "b": "ul#lang-menu.lang-menu"
+    },
+    {
+     "tipo": "seletor",
+     "i": 19,
+     "a": "li",
+     "b": "li#lang-option-en"
+    },
+    {
+     "tipo": "seletor",
+     "i": 20,
+     "a": "li",
+     "b": "li#lang-option-pt"
+    },
+    {
+     "tipo": "seletor",
+     "i": 21,
+     "a": "li",
+     "b": "li#lang-option-de"
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "main",
+     "t": "  ",
+     "campos": [
+      "r: [0,75,1280,4720] -> [0,75,1280,4574]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section.section",
+     "t": " ",
+     "campos": [
+      "r: [0,744,1280,4051] -> [0,744,1280,3904]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "div.container.policy",
+     "t": "        ",
+     "campos": [
+      "r: [230,832,820,3875] -> [230,832,820,3728]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section#sharing.policy-section",
+     "t": "     ",
+     "campos": [
+      "r: [254,2465,772,582] -> [254,2465,772,530]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Internationale Übermittlung und Verträge",
+     "campos": [
+      "t: \"Internationale Übermittlung und Verträge mit diesen Dienstleistern: [PREENCHER: \" -> \"Einige dieser Anbieter können ",
+      "r: [254,2969,772,78] -> [254,2969,772,26]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section#retention.policy-section",
+     "t": "     ",
+     "campos": [
+      "r: [254,3095,772,384] -> [254,3043,772,384]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "h2",
+     "t": "Aufbewahrung und Löschung",
+     "campos": [
+      "r: [254,3095,772,55] -> [254,3043,772,55]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Das Tool löscht nichts automatisch. Die ",
+     "campos": [
+      "r: [254,3171,772,52] -> [254,3119,772,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Aufbewahrungsdauer der Ausführungen: etw",
+     "campos": [
+      "r: [254,3239,772,52] -> [254,3187,772,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Löschkonzept: Die Löschung erfolgt manue",
+     "campos": [
+      "r: [254,3307,772,104] -> [254,3255,772,104]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Bereits veröffentlichte Beiträge sind öf",
+     "campos": [
+      "r: [254,3427,772,52] -> [254,3375,772,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section#security.policy-section",
+     "t": "     ",
+     "campos": [
+      "r: [254,3527,772,384] -> [254,3475,772,384]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "h2",
+     "t": "Sicherheit und Zugriff",
+     "campos": [
+      "r: [254,3527,772,55] -> [254,3475,772,55]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Die Veröffentlichung hängt von der Freig",
+     "campos": [
+      "r: [254,3603,772,78] -> [254,3551,772,78]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Wir verwenden Zugangsdaten, um das Tool ",
+     "campos": [
+      "r: [254,3697,772,104] -> [254,3645,772,104]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Der Zugriff auf die Daten in n8n ist auf",
+     "campos": [
+      "r: [254,3817,772,26] -> [254,3765,772,26]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Wer sich im n8n-Projekt anmeldet, kann d",
+     "campos": [
+      "r: [254,3859,772,52] -> [254,3807,772,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "section#rights-contact.policy-section",
+     "t": "            ",
+     "campos": [
+      "t: \"            \" -> \"           \"",
+      "r: [254,3959,772,675] -> [254,3907,772,580]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "h2",
+     "t": "Ihre Rechte, Kontakt und Aktualisierunge",
+     "campos": [
+      "r: [254,3959,772,55] -> [254,3907,772,55]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Nach der LGPD haben Sie Rechte an Ihren ",
+     "campos": [
+      "r: [254,4035,772,52] -> [254,3983,772,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Unsere Allgemeine Datenschutzerklärung e",
+     "campos": [
+      "r: [254,4103,772,26] -> [254,4051,772,26]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "",
+     "campos": [
+      "r: [254,4145,772,26] -> [254,4093,772,26]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "a.btn-link",
+     "t": "Allgemeine Datenschutzerklärung lesen.",
+     "campos": [
+      "r: [254,4148,329,20] -> [254,4096,329,20]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Um Ihre Rechte auszuüben oder Fragen zu ",
+     "campos": [
+      "r: [254,4187,772,52] -> [254,4135,772,52]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Datenschutzbeauftragter (DPO): Wiliam Aq",
+     "campos": [
+      "r: [254,4255,772,26] -> [254,4203,772,26]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Verantwortlicher: Just Code People, CNPJ",
+     "campos": [
+      "r: [254,4297,772,78] -> [254,4245,772,78]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "h3#updates",
+     "t": "Aktualisierungen dieser Richtlinie",
+     "campos": [
+      "r: [254,4391,772,29] -> [254,4339,772,29]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Wir können diese Richtlinie aktualisiere",
+     "campos": [
+      "r: [254,4429,772,26] -> [254,4377,772,26]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Gültig ab: 16. Dezember 2026",
+     "campos": [
+      "r: [254,4471,772,26] -> [254,4419,772,26]"
+     ]
+    },
+    {
+     "tipo": "estilo/texto",
+     "el": "p",
+     "t": "Letzte Aktualisierung: 16. Dezember 2026",
+     "campos": [
+      "r: [254,4514,772,26] -> [254,4461,772,26]"
+     ]
+    },
+    {
+     "tipo": "seletor",
+     "i": 101,
+     "a": "p",
+     "b": "p.policy-back"
+    }
+   ]
+  }
+ ]
+}

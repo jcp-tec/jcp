@@ -84,6 +84,7 @@ window.JCP_I18N = {
     'Contact': 'Contato',
     'Get Started': 'Começar',
     'Toggle menu': 'Abrir menu',
+    'Language': 'Idioma',
     'Contact Information': 'Informações de Contato',
     '🇺🇸 English': '🇺🇸 Inglês',
     '🇧🇷 Portuguese (BR)': '🇧🇷 Português (BR)',
@@ -444,6 +445,7 @@ window.JCP_I18N = {
     /* Header / nav / footer (shared by every page) */
     'Specialized Salesforce Solutions': 'Spezialisierte Salesforce-Lösungen',
     'Home': 'Startseite',
+    'Language': 'Sprache',
     'Solutions': 'Lösungen',
     'Team': 'Team',
     'About Us': 'Über uns',

@@ -1,0 +1,252 @@
+{
+  "page": "contact",
+  "lang": "pt",
+  "width": 1280,
+  "state": "padrao",
+  "axeVersion": "4.14.1",
+  "url": "http://127.0.0.1:4173/contact.html",
+  "violations": [
+    {
+      "id": "heading-order",
+      "impact": "moderate",
+      "help": "Heading levels should only increase by one",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=playwright",
+      "tags": [
+        "best-practice"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".contact-card:nth-child(1) > h3"
+          ],
+          "html": "<h3>Visite-nos</h3>",
+          "summary": "Fix any of the following:\n  Heading order invalid",
+          "data": null
+        }
+      ]
+    },
+    {
+      "id": "region",
+      "impact": "moderate",
+      "help": "All page content should be contained by landmarks",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=playwright",
+      "tags": [
+        "best-practice"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".whatsapp-float"
+          ],
+          "html": "<a class=\"whatsapp-float\" href=\"https://wa.me/491575...\" data-wa-number=\"4915754436602\" data-wa-text=\"Hello! I would like ...\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Fale conosco pelo Wh...\" title=\"Fale co",
+          "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        }
+      ]
+    }
+  ],
+  "incomplete": [
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+      "tags": [
+        "wcag2aa",
+        "wcag143"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".header-inner > .logo[href=\"index.html\"] > .logo-text > strong"
+          ],
+          "html": "<strong>Just Code People</strong>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "target": [
+            "small"
+          ],
+          "html": "<small>Soluções Salesforce Especializadas</small>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "target": [
+            "nav > a[href=\"index.html\"]"
+          ],
+          "html": "<a href=\"index.html\">Início</a>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "target": [
+            "a[href$=\"solutions.html\"]"
+          ],
+          "html": "<a href=\"solutions.html\">Soluções</a>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "target": [
+            "a[href$=\"team.html\"]"
+          ],
+          "html": "<a href=\"team.html\">Time</a>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "target": [
+            "a[href$=\"about.html\"]"
+          ],
+          "html": "<a href=\"about.html\">Sobre Nós</a>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "target": [
+            ".active"
+          ],
+          "html": "<a href=\"contact.html\" class=\"active\">Contato</a>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "target": [
+            ".lang-caret"
+          ],
+          "html": "<span class=\"lang-caret\" aria-hidden=\"true\">▾</span>",
+          "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+        },
+        {
+          "target": [
+            ".hero-eyebrow"
+          ],
+          "html": "<span class=\"hero-eyebrow\">Curitiba, Paraná</span>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "target": [
+            "h1"
+          ],
+          "html": "<h1>Fale Conosco</h1>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "target": [
+            ".lead"
+          ],
+          "html": "<p class=\"lead\">Pronto para começar o seu projeto? Fale com a gente hoje mesmo.</p>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "target": [
+            "label[for=\"name\"]"
+          ],
+          "html": "<label for=\"name\">Nome</label>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "target": [
+            "#name"
+          ],
+          "html": "<input type=\"text\" id=\"name\" name=\"name\" placeholder=\"João da Silva\" required=\"\">",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "target": [
+            "label[for=\"email\"]"
+          ],
+          "html": "<label for=\"email\">E-mail</label>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "target": [
+            "#email"
+          ],
+          "html": "<input type=\"email\" id=\"email\" name=\"email\" placeholder=\"joao@empresa.com\" required=\"\">",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "target": [
+            "label[for=\"subject\"]"
+          ],
+          "html": "<label for=\"subject\">Assunto</label>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "target": [
+            "#subject"
+          ],
+          "html": "<input type=\"text\" id=\"subject\" name=\"subject\" placeholder=\"Consulta sobre projeto\" required=\"\">",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "target": [
+            "label[for=\"message\"]"
+          ],
+          "html": "<label for=\"message\">Mensagem</label>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "target": [
+            "#message"
+          ],
+          "html": "<textarea id=\"message\" name=\"message\" placeholder=\"Conte-nos sobre o seu projeto...\" required=\"\"></textarea>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "target": [
+            ".btn"
+          ],
+          "html": "<button type=\"submit\" class=\"btn btn-primary\">Enviar Mensagem</button>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "target": [
+            ".contact-card:nth-child(1) > h3"
+          ],
+          "html": "<h3>Visite-nos</h3>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "target": [
+            ".contact-card:nth-child(1) > p:nth-child(2)"
+          ],
+          "html": "<p>R. Heitor Stockler de França, 396 — sala 411, Centro Cívico</p>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "target": [
+            ".contact-card:nth-child(1) > p:nth-child(3)"
+          ],
+          "html": "<p>Curitiba, Paraná — 80030-030, Brasil</p>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "target": [
+            ".contact-card:nth-child(2) > h3"
+          ],
+          "html": "<h3>Telefone / WhatsApp</h3>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "target": [
+            ".btn-link[href=\"https://wa.me/4915754436602\"]"
+          ],
+          "html": "<a href=\"https://wa.me/4915754436602\" class=\"btn-link\">+49 157 54436602</a>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "target": [
+            ".contact-card:nth-child(3) > h3"
+          ],
+          "html": "<h3>Envie um E-mail</h3>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "target": [
+            ".btn-link[href=\"mailto:info@justcodepeople.com\"]"
+          ],
+          "html": "<a href=\"mailto:info@justcodepeople.com\" class=\"btn-link\">info@justcodepeople.com</a>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        }
+      ]
+    }
+  ],
+  "passes": 37,
+  "inapplicable": 53
+}

@@ -1,0 +1,111 @@
+{
+  "page": "privacy",
+  "lang": "de",
+  "width": 375,
+  "state": "menu-mobile-aberto",
+  "axeVersion": "4.14.1",
+  "url": "http://127.0.0.1:4173/privacy.html",
+  "violations": [
+    {
+      "id": "heading-order",
+      "impact": "moderate",
+      "help": "Heading levels should only increase by one",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=playwright",
+      "tags": [
+        "best-practice"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "div:nth-child(2) > h4"
+          ],
+          "html": "<h4>Kontaktinformationen</h4>",
+          "summary": "Fix any of the following:\n  Heading order invalid",
+          "data": null
+        }
+      ]
+    },
+    {
+      "id": "region",
+      "impact": "moderate",
+      "help": "All page content should be contained by landmarks",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=playwright",
+      "tags": [
+        "best-practice"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".whatsapp-float"
+          ],
+          "html": "<a class=\"whatsapp-float\" href=\"https://wa.me/491575...\" data-wa-number=\"4915754436602\" data-wa-text=\"Hello! I would like ...\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Schreiben Sie uns pe...\" title=\"Schreib",
+          "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        }
+      ]
+    }
+  ],
+  "incomplete": [
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+      "tags": [
+        "wcag2aa",
+        "wcag143"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".lang-caret"
+          ],
+          "html": "<span class=\"lang-caret\" aria-hidden=\"true\">▾</span>",
+          "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+        },
+        {
+          "target": [
+            ".nav-toggle"
+          ],
+          "html": "<button class=\"nav-toggle\" type=\"button\" aria-label=\"Menü öffnen\" aria-expanded=\"true\">☰</button>",
+          "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+        },
+        {
+          "target": [
+            ".hero-eyebrow"
+          ],
+          "html": "<span class=\"hero-eyebrow\">Datenschutz</span>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "target": [
+            "h1"
+          ],
+          "html": "<h1>Datenschutzerklärung</h1>",
+          "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        }
+      ]
+    },
+    {
+      "id": "label-content-name-mismatch",
+      "impact": "serious",
+      "help": "Elements must have their visible text as part of their accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+      "tags": [
+        "wcag21a",
+        "wcag253"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".nav-toggle"
+          ],
+          "html": "<button class=\"nav-toggle\" type=\"button\" aria-label=\"Menü öffnen\" aria-expanded=\"true\">☰</button>",
+          "summary": "Fix any of the following:\n  Unable to determine if the visible text is part of the accessible name",
+          "data": null
+        }
+      ]
+    }
+  ],
+  "passes": 35,
+  "inapplicable": 55
+}

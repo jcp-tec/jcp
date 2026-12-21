@@ -23,9 +23,8 @@
   --accent-purple: #9333ea;
   --accent-green: #16a34a;
   --accent-orange: #ea580c;
-  /* Botao flutuante do WhatsApp: verde escuro da marca (glifo branco >= 4.1:1; hover 5.2:1) */
-  --color-whatsapp: #128c7e;
-  --color-whatsapp-hover: #0e7a6d;
+  /* Botao flutuante do WhatsApp: verde escuro da marca (texto/glifo branco 5.2:1, AA) */
+  --color-whatsapp: #0e7a6d;
 
   /* Typography */
   --font-sans: "Inter", -apple-system, "system-ui", "Segoe UI", Roboto, Oxygen, Ubuntu,
@@ -735,7 +734,7 @@ h1, h2, h3 { overflow-wrap: break-word; }
   cursor: pointer;
   white-space: nowrap;
 }
-.lang-menu li:hover { background: #f1f5f9; }
+.lang-menu li:hover, .lang-menu li.is-active { background: #f1f5f9; } /* is-active: opcao do teclado (aria-activedescendant) */
 .lang-menu li[aria-selected="true"] { color: var(--color-primary); font-weight: 600; }
 
 /* Contact form status states --------------------------------------------- */
@@ -1172,9 +1171,9 @@ h1, h2, h3 { overflow-wrap: break-word; }
   font-size: 0.95rem;
   box-shadow: var(--shadow-lift);
   animation: jcpWhatsappIn 0.5s ease-out 0.6s both;
-  transition: background-color 0.2s ease, transform 0.2s ease;
+  transition: transform 0.2s ease;
 }
-.whatsapp-float:hover, .whatsapp-float:focus-visible { background: var(--color-whatsapp-hover); transform: scale(1.06); }
+.whatsapp-float:hover, .whatsapp-float:focus-visible { transform: scale(1.06); }
 .whatsapp-float:focus-visible { outline: 3px solid var(--color-navy); outline-offset: 3px; }
 .whatsapp-float-label { display: none; }
 @keyframes jcpWhatsappIn {

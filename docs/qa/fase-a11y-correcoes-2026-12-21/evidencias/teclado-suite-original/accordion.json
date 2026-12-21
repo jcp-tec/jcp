@@ -1,0 +1,22 @@
+{
+  "inicial": false,
+  "focoSummary": "SUMMARY",
+  "enter1": true,
+  "enter2": false,
+  "espaco1": true,
+  "espaco2": false,
+  "links": [
+    {
+      "t": "Social Posting Tool",
+      "href": "privacy-social-posting-tool.html"
+    }
+  ],
+  "ariaExpandedOuSummary": {
+    "role": null,
+    "ariaExpanded": null
+  },
+  "tabAposAbrir": "A privacy-social-posting-tool.html",
+  "hashNoLoad": true,
+  "fechadoAntes": false,
+  "hashchange": true
+}

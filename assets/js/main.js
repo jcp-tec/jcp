@@ -35,6 +35,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const STORAGE_KEY = 'jcp-lang';
   const I18N_ATTRS = ['placeholder', 'alt', 'aria-label', 'title'];
   const SKIP_TAGS = new Set(['SCRIPT', 'STYLE', 'NOSCRIPT', 'SVG']);
+  const LANG_MENU_ID = 'lang-menu';
+  const LANG_OPTION_ID_PREFIX = 'lang-option-';
 
   // Snapshot of the page in its original language: what apply() restores.
   const textNodes = [];   // { node, original, before, after }
@@ -110,6 +112,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Keep both switchers showing the same thing.
     if (switchLabel) switchLabel.textContent = meta.flag + ' ' + meta.short;
+    // Accessible names: the button's starts with its visible text (WCAG 2.5.3).
+    if (switchBtn) switchBtn.setAttribute('aria-label', meta.short + ', ' + t('Language', lang));
+    if (langMenu) langMenu.setAttribute('aria-label', t('Language', lang));
     document.querySelectorAll('.lang-menu [data-lang]').forEach((item) => {
       item.setAttribute('aria-selected', String(item.dataset.lang === lang));
     });
@@ -141,6 +146,7 @@ document.addEventListener('DOMContentLoaded', () => {
      no page markup needs to change. */
   const switchBtn = document.querySelector('.lang-switch');
   let switchLabel = null;
+  let langMenu = null;
   let currentLang = 'en';
 
   snapshot();
@@ -155,43 +161,87 @@ document.addEventListener('DOMContentLoaded', () => {
     switchBtn.append(switchLabel, caret);
     switchBtn.setAttribute('aria-haspopup', 'listbox');
     switchBtn.setAttribute('aria-expanded', 'false');
-    switchBtn.setAttribute('aria-label', 'Language / Idioma / Sprache');
+    // aria-label (starts with the visible text, WCAG 2.5.3) is set in applyLanguage.
 
     const wrapper = document.createElement('div');
     wrapper.className = 'lang-switcher';
     switchBtn.parentNode.insertBefore(wrapper, switchBtn);
     wrapper.appendChild(switchBtn);
 
+    /* Keyboard model (ARIA listbox popup): opening moves focus to the list;
+       focus stays on the <ul> and aria-activedescendant points at the option. */
     const menu = document.createElement('ul');
+    langMenu = menu;
     menu.className = 'lang-menu';
+    menu.id = LANG_MENU_ID;
     menu.setAttribute('role', 'listbox');
-    LANGS.forEach((l) => {
+    menu.setAttribute('tabindex', '-1');
+    switchBtn.setAttribute('aria-controls', LANG_MENU_ID);
+    const options = LANGS.map((l, i) => {
       const li = document.createElement('li');
       li.setAttribute('role', 'option');
+      li.id = LANG_OPTION_ID_PREFIX + l.code;
       li.dataset.lang = l.code;
       li.textContent = l.flag + '  ' + l.label;
-      li.addEventListener('click', () => {
-        applyLanguage(l.code);
-        closeMenu();
-      });
+      li.addEventListener('click', () => selectOption(i));
       menu.appendChild(li);
+      return li;
     });
     wrapper.appendChild(menu);
 
-    function closeMenu() {
+    let activeIndex = 0;
+    function setActive(index) {
+      activeIndex = Math.max(0, Math.min(options.length - 1, index));
+      options.forEach((li, i) => li.classList.toggle('is-active', i === activeIndex));
+      menu.setAttribute('aria-activedescendant', options[activeIndex].id);
+    }
+    function openMenu() {
+      wrapper.classList.add('open');
+      switchBtn.setAttribute('aria-expanded', 'true');
+      setActive(LANGS.findIndex((l) => l.code === currentLang));
+      menu.focus();
+    }
+    function closeMenu(returnFocus) {
       wrapper.classList.remove('open');
       switchBtn.setAttribute('aria-expanded', 'false');
+      menu.removeAttribute('aria-activedescendant');
+      if (returnFocus) switchBtn.focus();
     }
+    function selectOption(index) {
+      applyLanguage(LANGS[index].code);
+      closeMenu(true);
+    }
+
     switchBtn.addEventListener('click', (event) => {
       event.stopPropagation();
-      const open = wrapper.classList.toggle('open');
-      switchBtn.setAttribute('aria-expanded', String(open));
+      if (wrapper.classList.contains('open')) closeMenu(); else openMenu();
+    });
+    switchBtn.addEventListener('keydown', (event) => {
+      if (event.key !== 'ArrowDown' && event.key !== 'ArrowUp') return;
+      event.preventDefault();
+      if (!wrapper.classList.contains('open')) openMenu();
+    });
+    menu.addEventListener('keydown', (event) => {
+      const moves = { ArrowDown: activeIndex + 1, ArrowUp: activeIndex - 1, Home: 0, End: options.length - 1 };
+      if (event.key in moves) {
+        event.preventDefault();
+        setActive(moves[event.key]);
+      } else if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault(); // also stops the Enter keypress reaching the button we refocus
+        selectOption(activeIndex);
+      }
+    });
+    // Tabbing out of the switcher closes the menu.
+    wrapper.addEventListener('focusout', (event) => {
+      if (event.relatedTarget && !wrapper.contains(event.relatedTarget)) closeMenu();
     });
     document.addEventListener('click', (event) => {
       if (!wrapper.contains(event.target)) closeMenu();
     });
     document.addEventListener('keydown', (event) => {
-      if (event.key === 'Escape') closeMenu();
+      if (event.key !== 'Escape' || !wrapper.classList.contains('open')) return;
+      event.preventDefault(); // tells the mobile-nav Escape handler this one was already used
+      closeMenu(wrapper.contains(document.activeElement));
     });
   }
 
@@ -284,6 +334,13 @@ document.addEventListener('DOMContentLoaded', () => {
     navToggle.addEventListener('click', () => {
       const open = header.classList.toggle('nav-open');
       navToggle.setAttribute('aria-expanded', String(open));
+    });
+    // Escape closes the open menu and gives focus back to the toggle.
+    document.addEventListener('keydown', (event) => {
+      if (event.key !== 'Escape' || event.defaultPrevented || !header.classList.contains('nav-open')) return;
+      header.classList.remove('nav-open');
+      navToggle.setAttribute('aria-expanded', 'false');
+      if (header.contains(document.activeElement)) navToggle.focus();
     });
   }
 

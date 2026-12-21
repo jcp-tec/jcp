@@ -1,0 +1,94 @@
+{
+  "375": {
+    "total": 22,
+    "cycled": true,
+    "reachedBody": true,
+    "trap": false,
+    "noIndicator": [],
+    "hiddenFocus": [],
+    "positiveTab": 0,
+    "backJumps": [
+      {
+        "from": "Chat with us on WhatsApp",
+        "to": "JCP Just Code PeopleSpecialized Salesfor",
+        "dy": -581
+      }
+    ],
+    "sequence": [
+      "a \"JCP Just Code PeopleSpecialized Salesfor\" index.html",
+      "button \"Toggle menu\" ",
+      "a \"1. Who we are and how to contact us\" #quem-somos",
+      "a \"2. Data we collect and how\" #dados-coletados",
+      "a \"3. Why we use data, and the legal basis\" #finalidades-bases-legais",
+      "a \"4. Who we share data with, and internati\" #compartilhamento",
+      "a \"5. Cookies and local storage\" #cookies",
+      "a \"6. How long we keep data, and security\" #retencao",
+      "a \"7. Your rights\" #direitos-do-titular",
+      "a \"8. Children, changes and dates\" #atualizacoes",
+      "a \"9. Specific policies\" #politicas-especificas",
+      "summary \"Privacy Policy for Internal Tools\" ",
+      "a \"JCP Just Code People\" index.html",
+      "a \"info@justcodepeople.com\" mailto:info@justcodepeople.com",
+      "a \"+49 157 54436602\" https://wa.me/4915754436602",
+      "a \"www.justcodepeople.com\" https://www.justcodepeople.com",
+      "a \"@just.code.people\" https://www.instagram.com/just.code.people/",
+      "a \"Just Code People\" https://www.linkedin.com/company/just-code-people/",
+      "a \"Privacy Policy\" privacy.html",
+      "a \"Chat with us on WhatsApp\" https://wa.me/4915754436602?text=Hello!%20I%20would%20like%20to%20know%20more%20about%20Just%20Code%20People's%20Salesforce%20solutions.",
+      "a \"JCP Just Code PeopleSpecialized Salesfor\" index.html",
+      "button \"Toggle menu\" "
+    ]
+  },
+  "1280": {
+    "total": 34,
+    "cycled": true,
+    "reachedBody": true,
+    "trap": false,
+    "noIndicator": [],
+    "hiddenFocus": [],
+    "positiveTab": 0,
+    "backJumps": [
+      {
+        "from": "Chat with us on WhatsApp",
+        "to": "JCP Just Code PeopleSpecialized Salesfor",
+        "dy": -705
+      }
+    ],
+    "sequence": [
+      "a \"JCP Just Code PeopleSpecialized Salesfor\" index.html",
+      "a \"Home\" index.html",
+      "a \"Solutions\" solutions.html",
+      "a \"Team\" team.html",
+      "a \"About Us\" about.html",
+      "a \"Contact\" contact.html",
+      "button \"EN, Language\" ",
+      "a \"Get Started\" contact.html",
+      "a \"1. Who we are and how to contact us\" #quem-somos",
+      "a \"2. Data we collect and how\" #dados-coletados",
+      "a \"3. Why we use data, and the legal basis\" #finalidades-bases-legais",
+      "a \"4. Who we share data with, and internati\" #compartilhamento",
+      "a \"5. Cookies and local storage\" #cookies",
+      "a \"6. How long we keep data, and security\" #retencao",
+      "a \"7. Your rights\" #direitos-do-titular",
+      "a \"8. Children, changes and dates\" #atualizacoes",
+      "a \"9. Specific policies\" #politicas-especificas",
+      "summary \"Privacy Policy for Internal Tools\" ",
+      "a \"JCP Just Code People\" index.html",
+      "a \"info@justcodepeople.com\" mailto:info@justcodepeople.com",
+      "a \"+49 157 54436602\" https://wa.me/4915754436602",
+      "a \"www.justcodepeople.com\" https://www.justcodepeople.com",
+      "a \"@just.code.people\" https://www.instagram.com/just.code.people/",
+      "a \"Just Code People\" https://www.linkedin.com/company/just-code-people/",
+      "a \"Privacy Policy\" privacy.html",
+      "a \"Chat with us on WhatsApp\" https://wa.me/4915754436602?text=Hello!%20I%20would%20like%20to%20know%20more%20about%20Just%20Code%20People's%20Salesforce%20solutions.",
+      "a \"JCP Just Code PeopleSpecialized Salesfor\" index.html",
+      "a \"Home\" index.html",
+      "a \"Solutions\" solutions.html",
+      "a \"Team\" team.html",
+      "a \"About Us\" about.html",
+      "a \"Contact\" contact.html",
+      "button \"EN, Language\" ",
+      "a \"Get Started\" contact.html"
+    ]
+  }
+}
