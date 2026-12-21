@@ -726,6 +726,10 @@ h1, h2, h3 { overflow-wrap: break-word; }
   box-shadow: 0 12px 28px rgba(15, 23, 42, 0.14);
 }
 .lang-switcher.open .lang-menu { display: block; }
+/* No painel do menu mobile o botao fica a esquerda: ancora pela borda esquerda, senao o menu sai da tela. */
+@media (max-width: 1010px) {
+  .lang-menu { left: 0; right: auto; }
+}
 .lang-menu li {
   padding: 0.55rem 0.75rem;
   border-radius: 0.5rem;

@@ -331,9 +331,14 @@ document.addEventListener('DOMContentLoaded', () => {
   const navToggle = document.querySelector('.nav-toggle');
   if (header && navToggle) {
     navToggle.setAttribute('aria-expanded', 'false');
-    navToggle.addEventListener('click', () => {
+    navToggle.addEventListener('click', (event) => {
       const open = header.classList.toggle('nav-open');
       navToggle.setAttribute('aria-expanded', String(open));
+      // The toggle comes after the links in the DOM, so Tab would skip the open menu.
+      // Opened by keyboard (or assistive tech): click.detail is 0 -> focus the first
+      // link. Mouse/touch keep the focus where it is (:focus-visible shows no ring).
+      const firstLink = header.querySelector('.main-nav a');
+      if (open && event.detail === 0 && firstLink) firstLink.focus();
     });
     // Escape closes the open menu and gives focus back to the toggle.
     document.addEventListener('keydown', (event) => {
