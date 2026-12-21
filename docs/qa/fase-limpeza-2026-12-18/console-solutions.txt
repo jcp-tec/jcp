@@ -1,1 +1,0 @@
-[4832:16740:1218/135714.223:WARNING:chrome\browser\extensions\external_registry_loader_win.cc:236] Error observing HKLM: Acesso negado. (0x5)

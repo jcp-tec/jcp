@@ -10,3 +10,6 @@ node_modules/
 
 # Agentes
 .claude
+
+# Documentacao interna (planos, QA, discovery): so local, nao vai ao git nem ao site
+docs/
